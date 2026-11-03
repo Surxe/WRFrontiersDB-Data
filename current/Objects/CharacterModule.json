@@ -13230,7 +13230,8 @@
                 "AbilityChargePointsOnHit": 0.1
             },
             "ChargingBehavior": {
-                "TimeToCharge": 1.2
+                "TimeToCharge": 1.2,
+                "bAutoFireWhileCharged": true
             }
         },
         "module_scaler": {
