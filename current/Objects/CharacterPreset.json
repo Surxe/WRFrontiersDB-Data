@@ -10055,6 +10055,77 @@
         "character_type": "Mech",
         "weapon_module_ref": "OBJID_Module::DA_Module_Weapon_RelicOrkan.0"
     },
+    "DA_Preset_DevbotRelicFenrir.0": {
+        "id": "DA_Preset_DevbotRelicFenrir.0",
+        "icon": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_DevbotRelicFenrir",
+        "name": {
+            "Key": "CMP_name_RelicFenrir_Torso",
+            "TableNamespace": "Component_name",
+            "en": "Relic Fenrir"
+        },
+        "modules": [
+            {
+                "module_ref": "OBJID_Module::DA_Module_ChassisRelicFenrir.2",
+                "socket_name": "None",
+                "parent_socket_index": -1,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_TorsoRelicFenrir.1",
+                "socket_name": "Root",
+                "parent_socket_index": 0,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_ShoulderRelicFenrir.0",
+                "socket_name": "Shoulder_L",
+                "parent_socket_index": 1,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_Weapon_RelicPunisherT.0",
+                "socket_name": "Shoulder_Weapon_0",
+                "parent_socket_index": 2,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_ShoulderRelicFenrir.0",
+                "socket_name": "Shoulder_R",
+                "parent_socket_index": 1,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_Weapon_RelicPunisherT.0",
+                "socket_name": "Shoulder_Weapon_0",
+                "parent_socket_index": 4,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_Ability_HeatSeeker.1",
+                "socket_name": "Ability",
+                "parent_socket_index": 1,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_Ability_SupplySurge.1",
+                "socket_name": "UltAbility",
+                "parent_socket_index": 1,
+                "level": 1
+            },
+            {
+                "module_ref": "OBJID_Module::DA_Module_Weapon_RelicPunisherT.0",
+                "socket_name": "Torso_Weapon_0",
+                "parent_socket_index": 1,
+                "level": 1
+            }
+        ],
+        "pilot": {
+            "pilot_ref": "OBJID_Pilot::DA_Pilot_Common31.0"
+        },
+        "is_factory_preset": true,
+        "character_type": "Mech",
+        "weapon_module_ref": "OBJID_Module::DA_Module_Weapon_RelicPunisherT.0"
+    },
     "DA_Preset_DevbotRelicLancelot.0": {
         "id": "DA_Preset_DevbotRelicLancelot.0",
         "icon": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_DevbotRelicLancelot",

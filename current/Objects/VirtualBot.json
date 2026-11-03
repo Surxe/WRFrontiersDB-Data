@@ -668,6 +668,25 @@
         "has_distinct_shoulders": true,
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_DevbotRelicBulgasari"
     },
+    "relic-fenrir": {
+        "id": "relic-fenrir",
+        "name": {
+            "Key": "CMP_name_RelicFenrir_Chassis",
+            "TableNamespace": "Component_name",
+            "en": "Relic Fenrir"
+        },
+        "character_type": "Mech",
+        "core_module_refs": [
+            "OBJID_Module::DA_Module_ChassisRelicFenrir.2",
+            "OBJID_Module::DA_Module_TorsoRelicFenrir.1",
+            "OBJID_Module::DA_Module_ShoulderRelicFenrir.0"
+        ],
+        "factory_preset_refs": [
+            "OBJID_CharacterPreset::DA_Preset_DevbotRelicFenrir.0"
+        ],
+        "has_distinct_shoulders": false,
+        "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_DevbotRelicFenrir"
+    },
     "relic-lancelot": {
         "id": "relic-lancelot",
         "name": {

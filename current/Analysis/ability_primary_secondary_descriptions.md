@@ -62,6 +62,7 @@
 * Angler's テスラ・フィード: 味方ロボットにマークを付ける。{**メイン.x**}秒の間、マークされたロボットは毎秒自身のシールドの4%を回復し、120m以内にいる最も近い敵に毎秒{**サブ.x**}ダメージを与える。クールダウン：{CD}。
 * Raven's 鋼鉄の羽根: 前方にミサイルの弾幕を発射する。それぞれのミサイルは{**サブ.x**}mの爆発半径で{**メイン.x**}ダメージを与える。
 * Scorpion's むち打ち: 誘導式発射体は着弾時に{**メイン.x**}ダメージを与え、すべてのモジュールに1秒あたり{**サブ.x**}ダメージを与える。アクティブな間、ターゲットが破壊された場合はリチャージされる。
+* Relic Fenrir's ラビナス・ガード: “{**サブ.x**}秒の間、破壊不可能なバリアを展開する。バリアは受ける敵のダメージを吸収し、吸収した量の{**メイン.x**}%を胴体アーマーとして、その半分を他のロボットパーツに修復する。クールダウン：{CD}。”
 * Relic Tyr's リペアリング・ショット: 弾を発射する。味方に命中すると、その味方の最大アーマーの{**メイン.x**}%を修復する。Tyrはその味方に修復された量の{**サブ.x**}%に相当するアーマーを修復する。クールダウン：{CD}。
 * デッカー's 連鎖オーバーロード: 敵機をウイルスに感染させ、毎秒{**メイン.x**}ダメージを6秒間与える。効果中に別の敵機が{**サブ.x**}m以内に入るとウイルスが伝染し、最大8回まで連鎖する。
 * Loki's ホログラフィックデコイ: {**メイン.x**}秒デコイの装甲とシールドは{**サブ.x**}%高い。デコイの装甲とシールドは{**サブ.x**}%増加し、ギアモジュールを含むすべてのアクティイブな効果がデコイに移行される。
@@ -143,6 +144,7 @@
 * Angler's 테슬라 피드: 아군 로봇을 표식합니다. {**주.x**}초 동안 표식된 대상은 초당 실드의 4%를 복구하고 120m 내의 가장 가까운 적에게 초당 {**보조.x**} 피해를 줍니다. 재사용 대기시간: {CD}。
 * 레이븐's 강철 깃털: 전방에 미사일을 연발로 발사하여, 각각 {**보조.x**}m 폭발 반경으로 {**주.x**} 피해를 입힙니다.
 * 스콜피언's 채찍: 유도 투사체 명중 시 {**주.x**}의 피해를 주고 모든 모듈에 초당 {**보조.x**}의 피해를 입힙니다. 대상이 활성화된 상태에서 파괴되면 재충전됩니다.
+* Relic Fenrir's 래비너스 가드: {**보조.x**}초 동안 파괴되지 않는 장벽을 전개합니다. 장벽은 받는 적 피해를 흡수하여 흡수된 양의 {**주.x**}%를 몸체 장갑으로 복구하고 그 절반을 다른 로봇 부품에 복구합니다. 재사용 대기시간: {CD}。
 * Relic Tyr's 리페어링 샷: 투사체를 발사합니다. 아군에게 적중 시 아군 최대 장갑의 {**주.x**}%를 복구합니다. Tyr은 해당 아군에게 복구된 양의 {**보조.x**}%에 해당하는 장갑을 복구합니다. 재사용 대기시간: {CD}.
 * 데커's 연쇄 과부하: 적 로봇을 바이러스로 감염시켜 6초 동안 초당 {**주.x**} 피해를 입힙니다. 효과가 지속되는 동안 다른 적이 {**보조.x**}m 범위 내로 들어오면 바이러스가 전이됩니다. 최대 8번까지 연쇄됩니다.
 * 로키's 홀로그램 미끼: {**주.x**}초 동안 은신 상태가 되며 로봇의 복제체를 생성합니다. 복제체는 아머와 실드가 {**보조.x**}% 더 높고, 기어 모듈을 포함한 모든 활성화된 효과가 복제체로 이전됩니다.
@@ -224,6 +226,7 @@
 * Angler's Tesla-Einspeisung: Markiert einen verbündeten Roboter. Für {**Primär.x**}s regeneriert der markierte Roboter 4 % seines Schildes pro Sekunde und fügt dem nächsten Gegner innerhalb von 120 m {**Sekundär.x**} Schaden pro Sekunde zu. Abklingzeit: {CD}.
 * Raven's Stahlfedern: Entfesselt ein Raketen-Sperrfeuer direkt voraus. Jede Rakete verursacht {**Primär.x**} Schaden und hat einen Explosionsradius von {**Sekundär.x**}m.
 * Scorpion's Peitschenschlag: Ein Zielsuchprojektil verursacht beim Aufprall {**Primär.x**} Schaden und fügt anschließend allen Modulen {**Sekundär.x**} pro Sekunde zu. Wird aufgeladen, wenn das Ziel während der Aktivität zerstört wird.
+* Relic Fenrir's Unersättlicher Wächter: Entfaltet für {**Sekundär.x**}s eine unzerstörbare Barriere. Die Barriere absorbiert eingehenden gegnerischen Schaden und stellt {**Primär.x**}% des absorbierten Betrags als Rumpfpanzerung und die Hälfte davon für die anderen Roboterkomponenten wieder her. Abklingzeit: {CD}.
 * Relic Tyr's Reparaturschuss: Feuert ein Projektil ab. Bei einem Treffer auf einen Verbündeten wird {**Primär.x**}% der maximalen Panzerung des Verbündeten wiederhergestellt. Tyr stellt Panzerung in Höhe von {**Sekundär.x**}% des dem Verbündeten wiederhergestellten Betrags wieder her. Abklingzeit: {CD}.
 * Decker's Kettenüberlastung: Infiziert einen gegnerischen Roboter mit einem Virus, der 6 Sekunden lang {**Primär.x**} Schaden pro Sekunde verursacht. Gelangt ein anderer Gegner während der Wirkungsdauer in den {**Sekundär.x**}m-Bereich, springt der Virus auf ihn über. Der Effekt kann sich bis zu 8-mal verketten.
 * Loki's Holografischer Köder: Lässt dich unsichtbar werden und projiziert {**Primär.x**}s lang eine Kopie von dir. Der Köder besitzt {**Sekundär.x**}% mehr Panzer- und Schildpunkte. Alle aktiven Effekte, auch die von Ausrüstungsmodulen, werden darauf übertragen.
@@ -305,6 +308,7 @@
 * Angler's 特斯拉補給: 標記一台盟友機器人。持續 {**主要.x**}秒，被標記的目標每秒恢復其 4% 的護盾，並對 120 公尺內最近的敵人每秒造成 {**次要.x**} 傷害。冷卻時間：{CD}。
 * Raven's 鐵翼彈雨: 朝正前方發射一大批飛彈，每一枚飛彈造成 {**主要.x**} 傷害，爆破半徑為 {**次要.x**}公尺。
 * Scorpion's 鞭撻: 命中時造成 {**主要.x**} 點傷害的追蹤投射物，接著每秒對所有模組造成 {**次要.x**} 點傷害。若目標在此技能生效時死亡，此技能會立即再次充能。
+* Relic Fenrir's 貪婪守衛: 部署一道堅不可摧的護欄，持續 {**次要.x**}秒。護欄會吸收受到的敵方傷害，將吸收量的 {**主要.x**}% 轉化為軀幹裝甲恢復，並為其他機器人部件恢復其一半的量。冷卻時間：{CD}。
 * Relic Tyr's 修復射擊: 發射一枚炮彈。命中盟友時，為其恢復最大裝甲值的{**主要.x**}%。Tyr 恢復相當於給該盟友恢復量 {**次要.x**}% 的裝甲。冷卻時間：{CD}。
 * Decker's 鏈式超載: 使敵方機甲感染病毒，在 6 秒內每秒造成 {**主要.x**} 傷害。效果期間，若有其他敵人進入 {**次要.x**}公尺 範圍，病毒就會轉移至其身上。最多可連鎖 8 次。
 * Loki's 投影誘餌: 匿蹤並投射出你的機器人複製體，持續 {**主要.x**}秒。誘餌的裝甲和護盾提高 {**次要.x**}%，且包含裝備模組上的所有啟用效果也將一同複製。
@@ -386,6 +390,7 @@
 * Angler's Zasilanie Tesli: Oznacza sojuszniczego robota. Na {**Podstawowy.x**} sek oznaczony robot przywraca 4% swojej tarczy na sekundę i zadaje {**Drugoplanowy.x**} obrażeń na sekundę najbliższemu wrogowi w promieniu 120 m. Czas odnowienia: {CD}.
 * Raven's Stalowe pióra: Wystrzeliwuje serię pocisków na wprost. Każdy z nich powoduje {**Podstawowy.x**} obrażeń od eksplozji w promieniu {**Drugoplanowy.x**} m.
 * Scorpion's Bicz: Pocisk samonaprowadzający powoduje po trafieniu {**Podstawowy.x**} obrażeń, a następnie dodatkowo {**Drugoplanowy.x**} obrażeń na sek. od ognia wszystkich modułów. Zniszczenie wroga w czasie aktywności powoduje od razu przeładowanie.
+* Relic Fenrir's Żarłoczna Straż: Rozstawia niezniszczalną barierę na {**Drugoplanowy.x**} sek. Bariera pochłania nadchodzące obrażenia wroga, przywracając {**Podstawowy.x**}% pochłoniętej wartości jako pancerz kadłuba i o połowę mniej pozostałym komponentom robota. Czas odnowienia: {CD}.
 * Relic Tyr's Strzał naprawczy: Wystrzeliwuje pocisk. Po trafieniu w sojusznika przywraca {**Podstawowy.x**}% maksymalnego pancerza sojusznika. Tyr przywraca pancerz równy {**Drugoplanowy.x**}% ilości przywróconej temu sojusznikowi. Czas odnowienia: {CD}.
 * Decker's Przeciążenie Kaskadowe: Infekuje wrogiego robota wirusem, który zadaje {**Podstawowy.x**} obrażeń na sekundę przez 6 sekund. Jeśli w tym czasie inny przeciwnik znajdzie się w zasięgu {**Drugoplanowy.x**} m, wirus przeskakuje również na niego. Może przeskoczyć do 8 razy.
 * Loki's Holograficzna przynęta: Twój robot staje się niewidzialny i wyświetla przez {**Podstawowy.x**} sek kopię holograficzną twojej maszyny; taki klon ma pancerz i tarczę większą o {**Drugoplanowy.x**}%, zostają na niego przeniesione wszystkie aktywne efekty włącznie z tymi, które mają źródło w modułach sprzętu.
@@ -467,6 +472,7 @@
 * Angler's Tesla Feed: Marks an allied robot. For {**Primary.x**}s, the marked restores 4% of its shield per second and deals {**Secondary.x**} damage per second to the nearest enemy within 120 m. Cooldown: {CD}.
 * Raven's Steel Feathers: Fires a barrage of missiles dead ahead, each dealing {**Primary.x**} damage with a {**Secondary.x**}m blast radius.
 * Scorpion's Whiplash: A homing projectile deals {**Primary.x**} damage on hit and then {**Secondary.x**} per second to all modules. Recharges if target is destroyed while active.
+* Relic Fenrir's Ravenous Guard: Deploys an indestructible barrier for {**Secondary.x**}s. The barrier absorbs incoming enemy damage, restoring {**Primary.x**}% of the absorbed amount as torso armor and half as much to the other robot components. Cooldown: {CD}.
 * Relic Tyr's Repairing Shot: Fires a projectile. On hitting an ally, restores {**Primary.x**}% of the ally’s maximum armor. Tyr restores armor equal to {**Secondary.x**}% of the amount restored to that ally. Cooldown: {CD}.
 * Decker's Chain Overload: Infects an enemy robot with a virus that deals {**Primary.x**} damage per second for 6 seconds. If another enemy comes within {**Secondary.x**}m during the effect, the virus jumps to them. Can chain up to 8 times.
 * Loki's Holographic Decoy: Makes you invisible and projects a copy of your robot for {**Primary.x**}s. The decoy has {**Secondary.x**}% more armor and shields, and all active effects including from gear modules are transferred to it.
@@ -548,6 +554,7 @@
 * Angler's Подпитка Теслы: Помечает союзного робота. В течение {**Основное.x**}сек. помеченный робот восстанавливает 4% своего щита в секунду и наносит {**Второстепенное.x**} урона в секунду ближайшему врагу в радиусе 120 м. Перезарядка: {CD}.
 * Raven's Стальные перья: Выпускает перед вами залп ракет. Каждая из них наносит {**Основное.x**} ед. урона в области {**Второстепенное.x**}м.
 * Scorpion's Плеть: Выпускает самонаводящийся снаряд, наносящий {**Основное.x**} ед. урона при попадании и {**Второстепенное.x**} ед. урона в секунду всем модулям. Если цель уничтожается во время действия эффекта, перезарядка сбрасывается.
+* Relic Fenrir's Ненасытный страж: Разворачивает неразрушимый барьер на {**Второстепенное.x**}сек.. Барьер поглощает входящий урон противника, восстанавливая {**Основное.x**}% от поглощенного объема в виде брони корпуса и наполовину меньше остальным модулям робота. Перезарядка: {CD}.
 * Relic Tyr's Ремонтный выстрел: Выпускает снаряд. При попадании в союзника восстанавливает {**Основное.x**}% от его максимальной брони. Tyr восстанавливает брони на {**Второстепенное.x**}% от количества, восстановленного этому союзнику. Перезарядка: {CD}.
 * Decker's Каскадная перегрузка: Заражает вражеского робота вирусом, который наносит {**Основное.x**} урона в секунду в течение 6 сек. Если другой противник окажется в радиусе {**Второстепенное.x**}м во время действия эффекта, вирус перескочит на него. Эффект может распространиться до 8 раз.
 * Loki's Голографическая приманка: На {**Основное.x**}сек. скрывает вашего робота и создаёт его копию. Щиты и броня приманки прочнее на {**Второстепенное.x**}%, и на неё переносятся все активные эффекты, включая эффекты от модулей оборудования.
@@ -629,6 +636,7 @@
 * Angler's Alimentação Tesla: Marca um robô aliado. Por {**Primário.x**}s, o marcado restaura 4% do seu escudo por segundo e causa {**Secundário.x**} de dano por segundo ao inimigo mais próximo em um raio de 120 m. Tempo de recarga: {CD}.
 * Raven's Penas de Aço: Atira uma barreira de mísseis para frente, cada um causando {**Primário.x**} de dano com um raio de explosão de {**Secundário.x**}m.
 * Scorpion's Chicotada: Um projétil guiado que causa {**Primário.x**} de dano ao acertar e mais {**Secundário.x**} por segundo a todos os módulos. Recarrega se o alvo for destruído enquanto estiver ativo.
+* Relic Fenrir's Guarda Voraz: Mobiliza uma barreira indestrutível por {**Secundário.x**}s. A barreira absorve o dano inimigo recebido, restaurando {**Primário.x**}% da quantidade absorvida como blindagem do torso e metade disso para os demais componentes do robô. Tempo de recarga: {CD}.
 * Relic Tyr's Disparo Reparador: Dispara um projétil. Ao atingir um aliado, restaura {**Primário.x**}% da blindagem máxima do aliado. O Tyr restaura blindagem igual a {**Secundário.x**}% da quantidade restaurada a esse aliado. Tempo de recarga: {CD}.
 * Decker's Sobrecarga em Cadeia: Infecta uma máquina inimiga com um vírus que causa {**Primário.x**} de dano por segundo durante 6 segundos. Se outra máquina inimiga entrar no raio de {**Secundário.x**}m durante o efeito, o vírus se espalha para ela. Pode se encadear até 8 vezes.
 * Loki's Isca Holográfica: Você fica invisível e projeta um cópia do seu Robô por {**Primário.x**}s. Essa cópia tem {**Secundário.x**}% a mais de armadura e escudo, e todos os efeitos ativos, incluindo os de módulos de equipamento, são transferidos para ela.
@@ -710,6 +718,7 @@
 * Angler's 特斯拉补给: 标记一台盟友机器人。持续 {**主.x**}秒，被标记的目标每秒恢复其 4% 的护盾，并对 120 米内最近的敌人每秒造成 {**副.x**} 伤害。冷却时间：{CD}。
 * Raven's 钢之羽: 向正前方发射一波飞弹，每枚飞弹可对{**副.x**}米爆炸半径范围内的目标造成{**主.x**}点伤害。
 * Scorpion's 尾后针: 发射一枚追踪炮弹，命中时造成{**主.x**}点伤害，随后对目标所有模块造成每秒{**副.x**}点的持续伤害。如果目标在技能生效期间被摧毁，则该技能立即结束冷却。
+* Relic Fenrir's 贪婪守卫: 部署一道坚不可摧的护栏，持续 {**副.x**}秒。护栏会吸收受到的敌方伤害，将吸收量的 {**主.x**}% 转化为躯干装甲恢复，并为其他机器人部件恢复其一半的量。冷却时间：{CD}。
 * Relic Tyr's 修复射击: 发射一枚炮弹。命中盟友时，为其恢复最大装甲值的{**主.x**}%。Tyr 恢复相当于给该盟友恢复量 {**副.x**}% 的装甲。冷却时间：{CD}。
 * Decker's 连锁过载: 感染一名敌方机器人，对其施加病毒，在6秒内每秒造成 {**主.x**} 点伤害。效果期间，若有另一名敌人进入 {**副.x**}米 范围，病毒将传染给对方。此效果最多可连锁8次。
 * Loki's 全息诱饵: 隐身并投射出自己机器人的一个复制体，持续{**主.x**}秒。该诱饵拥有{**副.x**}%点额外装甲和护盾，且所有生效的效果（包括装备模块上的效果）均转移至其身上。
@@ -791,6 +800,7 @@
 * Angler's Carga Tesla: Marca a un robot aliado. Durante {**Primario.x**} s, el marcado restaura un 4% de su escudo por segundo e inflige {**Secundario.x**} de daño por segundo al enemigo más cercano dentro de los 120 m. Tiempo de recarga: {CD}.
 * Raven's Plumas de acero: Lanza una descarga de misiles hacia delante. Cada uno inflige {**Primario.x**} de daño con un radio de explosión de {**Secundario.x**} m.
 * Scorpion's Latigazo: Un proyectil teledirigido inflige {**Primario.x**} de daño al impactar y {**Secundario.x**} por segundo a todos los módulos. Se recarga si el objetivo es destruido mientras está activo.
+* Relic Fenrir's Guardia voraz: Despliega una barrera indestructible durante {**Secundario.x**} s. La barrera absorbe el daño enemigo entrante, restaurando el {**Primario.x**}% de la cantidad absorbida como blindaje del torso y la mitad a los demás componentes del robot. Tiempo de recarga: {CD}.
 * Relic Tyr's Disparo reparador: Dispara un proyectil. Al impactar a un aliado, restaura el {**Primario.x**}% del blindaje máximo del aliado. Tyr restaura blindaje equivalente al {**Secundario.x**}% de la cantidad restaurada a ese aliado. Tiempo de recarga: {CD}.
 * Cubierta's Sobrecarga en Cadena: Infecta a un robot enemigo con un virus que inflige {**Primario.x**} de daño por segundo durante 6 segundos. Si otro enemigo entra en un radio de {**Secundario.x**} m durante el efecto, el virus salta a él. Puede rebotar hasta 8 veces.
 * Loki's Señuelo holográfico: Te hace invisible y proyecta tu copia durante {**Primario.x**} s. El señuelo tiene {**Secundario.x**}% más armadura y escudos, y todos los efectos activos, incluidos los de los módulos de equipo, se transfieren a él.
@@ -872,6 +882,7 @@
 * Angler's Tesla Beslemesi: Müttefik bir robotu işaretler. {**Birincil.x**}sn boyunca, işaretlenen robot saniye başına kalkanının %4 kadarını yeniler ve 120 m içindeki en yakın düşmana saniye başına {**İkincil.x**} hasar verir. Bekleme süresi: {CD}.
 * Raven's Çelik Tüyler: Tam önüne doğru bir füze salvosu yapar. Füzelerin her biri {**İkincil.x**}m patlama yarıçaplı {**Birincil.x**} hasar verir.
 * Scorpion's Kamçı Vuruşu: Anında {**Birincil.x**} hasar, sonra da tüm modüllere saniyede {**İkincil.x**} hasar veren bir güdümlü mermi. Etkinken hedef imha olursa yeniden şarj olur.
+* Relic Fenrir's Doyumsuz Muhafız: {**İkincil.x**}sn boyunca yok edilemez bir bariyer konuşlandırır. Bariyer, gelen düşman hasarını emerek emilen miktarın {**Birincil.x**}% kadarını gövde zırhı olarak, yarısını ise diğer robot parçalarına yeniler. Bekleme süresi: {CD}.
 * Relic Tyr's Onarım Atışı: Bir mermi ateşler. Bir müttefike çarptığında müttefikin azami zırhının {**Birincil.x**}% kadarını yeniler. Tyr, o müttefike yenilenen miktarın {**İkincil.x**}% kadarına eşit zırh yeniler. Bekleme süresi: {CD}.
 * Decker's Zincirleme Aşırı Yük: Düşman bir robotu, 6 saniye boyunca saniye başına {**Birincil.x**} hasar veren bir virüsle enfekte eder. Etki süresince {**İkincil.x**}m menziline başka bir düşman girerse virüs ona da sıçrar. Bu etki 8 defaya kadar zincirlenebilir.
 * Loki's Holografik Yem: Seni görünmez yapar ve {**Birincil.x**}sn boyunca robotunun bir kopyasını yansıtır. Yemin {**İkincil.x**}% daha fazla zırhı ve kalkanı vardır, teçhizat modüllerinden gelenler dahil tüm aktif etkiler de ona aktarılır.
@@ -953,6 +964,7 @@
 * Angler's Alimentation Tesla: Marque un robot allié. Pendant {**Primaire.x**} s, le robot marqué restaure 4 % de son bouclier par seconde et inflige {**Secondaire.x**} dégâts par seconde à l'ennemi le plus proche dans un rayon de 120 m. Temps de recharge : {CD}.
 * Raven's Plumes d'acier: Tire un barrage de missiles droit devant qui infligent chacun {**Primaire.x**} points de dégâts dans un rayon de {**Secondaire.x**} m.
 * Scorpion's Trauma: Un projectile à tête chercheuse qui inflige {**Primaire.x**} points de dégâts, puis {**Secondaire.x**} par seconde à chaque module. Recharge immédiate si la cible est détruite pendant son activation.
+* Relic Fenrir's Garde vorace: Déploie une barrière indestructible pendant {**Secondaire.x**} s. La barrière absorbe les dégâts ennemis subis, restaurant {**Primaire.x**} % du montant absorbé sous forme de blindage de torse et la moitié pour les autres composants du robot. Temps de recharge : {CD}.
 * Relic Tyr's Tir réparateur: Tire un projectile. En touchant un allié, restaure {**Primaire.x**} % du blindage maximal de l'allié. Tyr restaure du blindage égal à {**Secondaire.x**} % du montant restauré à cet allié. Temps de recharge : {CD}.
 * Decker's Surcharge en cascade: Infecte un mécha ennemi avec un virus qui inflige {**Primaire.x**} DPS pendant 6 s. Si un autre ennemi s'approche à moins de {**Secondaire.x**} m durant l'effet, le virus se propage à lui. Peut s'enchaîner jusqu'à 8 fois.
 * Loki's Leurre holographique: Vous rend invisible et projette une copie de votre robot pendant {**Primaire.x**} s. Le blindage et les boucliers de votre leurre sont accrus de {**Secondaire.x**} %, et tous les effets actifs, y compris ceux des modules de mécanisme, lui sont transférés.

@@ -13552,6 +13552,229 @@
         "module_group_ref": "OBJID_ModuleGroup::non-titan-chassis",
         "virtual_bot_ref": "OBJID_VirtualBot::relic-bulgasari"
     },
+    "DA_Module_ChassisRelicFenrir.2": {
+        "id": "DA_Module_ChassisRelicFenrir.2",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ChassisRelicFenrir",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicFenrir_Chassis.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "LegsArmor": 72000.0,
+                "MaxSpeed": 2200.0,
+                "FuelCapacity": 16.0,
+                "HullShare": 9900.0,
+                "PrimaryArmor": 72000.0
+            },
+            "levels": {
+                "constants": {
+                    "LoadCapacity": 59.0,
+                    "EnergyCapacity": 19.0,
+                    "ID": "BP_Module_RelicFenrir_Chassis",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 0.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl1_scrap2"
+                        ],
+                        "LegsArmor": 79800.0,
+                        "MaxSpeed": 1750.0,
+                        "Mobility": 43.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 79800.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl2_scrap2"
+                        ],
+                        "LegsArmor": 86200.0,
+                        "MaxSpeed": 1750.0,
+                        "Mobility": 43.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 86200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl3_scrap2"
+                        ],
+                        "LegsArmor": 86200.0,
+                        "MaxSpeed": 1750.0,
+                        "Mobility": 43.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 86200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl4_scrap2"
+                        ],
+                        "LegsArmor": 86200.0,
+                        "MaxSpeed": 1833.3334,
+                        "Mobility": 43.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 86200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl5_scrap2"
+                        ],
+                        "LegsArmor": 86200.0,
+                        "MaxSpeed": 1833.3334,
+                        "Mobility": 45.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 86200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl6_scrap2"
+                        ],
+                        "LegsArmor": 91400.0,
+                        "MaxSpeed": 1833.3334,
+                        "Mobility": 45.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 91400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl7_scrap2"
+                        ],
+                        "LegsArmor": 91400.0,
+                        "MaxSpeed": 1833.3334,
+                        "Mobility": 45.0,
+                        "FuelCapacity": 14.0,
+                        "PelvisArmor": 91400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl8_scrap2"
+                        ],
+                        "LegsArmor": 91400.0,
+                        "MaxSpeed": 1916.6666,
+                        "Mobility": 45.0,
+                        "FuelCapacity": 14.0,
+                        "PelvisArmor": 91400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl9_scrap2"
+                        ],
+                        "LegsArmor": 91400.0,
+                        "MaxSpeed": 1916.6666,
+                        "Mobility": 47.0,
+                        "FuelCapacity": 14.0,
+                        "PelvisArmor": 91400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl10_scrap2"
+                        ],
+                        "LegsArmor": 96000.0,
+                        "MaxSpeed": 1916.6666,
+                        "Mobility": 47.0,
+                        "FuelCapacity": 14.0,
+                        "PelvisArmor": 96000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl11_scrap2"
+                        ],
+                        "LegsArmor": 96000.0,
+                        "MaxSpeed": 1916.6666,
+                        "Mobility": 47.0,
+                        "FuelCapacity": 15.0,
+                        "PelvisArmor": 96000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl12_scrap2"
+                        ],
+                        "LegsArmor": 96000.0,
+                        "MaxSpeed": 1972.2222,
+                        "Mobility": 47.0,
+                        "FuelCapacity": 15.0,
+                        "PelvisArmor": 96000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicFenrir.2_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicFenrir.2_lvl13_scrap2"
+                        ],
+                        "LegsArmor": 96000.0,
+                        "MaxSpeed": 1972.2222,
+                        "Mobility": 50.0,
+                        "FuelCapacity": 15.0,
+                        "PelvisArmor": 96000.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicFenrir_Chassis"
+        },
+        "abilities_scalars": [
+            {},
+            {
+                "default_scalars": {
+                    "ChargeRegenDuration": 20.0
+                }
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_RelicFenrir_Chassis",
+            "TableNamespace": "Component_name",
+            "en": "Relic Fenrir"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Freecon.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Chassis.0",
+        "sockets": [
+            {
+                "name": "Root",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-chassis",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-fenrir"
+    },
     "DA_Module_ChassisRelicLancelot.2": {
         "id": "DA_Module_ChassisRelicLancelot.2",
         "production_status": "Ready",
@@ -30551,6 +30774,246 @@
         "virtual_bot_ref": "OBJID_VirtualBot::relic-bulgasari",
         "shoulder_side": "R"
     },
+    "DA_Module_ShoulderRelicFenrir.0": {
+        "id": "DA_Module_ShoulderRelicFenrir.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ShoulderRelicFenrir",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicFenrir_ShoulderL.0",
+                "mount": "Left"
+            },
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicFenrir_ShoulderR.0",
+                "mount": "Right"
+            }
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_RelicFenrir_ShoulderL",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 13.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl1_scrap2"
+                        ],
+                        "ShieldAmount": 18500.0,
+                        "ShieldRegeneration": 2130.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 82200.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 8.685446009389672,
+                        "DelayAndRechargeTotal": 16.08544600938967
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl2_scrap2"
+                        ],
+                        "ShieldAmount": 18900.0,
+                        "ShieldRegeneration": 2170.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 85500.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 8.709677419354838,
+                        "DelayAndRechargeTotal": 16.10967741935484
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl3_scrap2"
+                        ],
+                        "ShieldAmount": 19300.0,
+                        "ShieldRegeneration": 2210.0,
+                        "ShieldDelayReduction": 0.28,
+                        "Armor": 85500.0,
+                        "RechargeDelay": 7.199999999999999,
+                        "RechargeTime": 8.733031674208144,
+                        "DelayAndRechargeTotal": 15.933031674208143
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl4_scrap2"
+                        ],
+                        "ShieldAmount": 19700.0,
+                        "ShieldRegeneration": 2250.0,
+                        "ShieldDelayReduction": 0.28,
+                        "Armor": 88900.0,
+                        "RechargeDelay": 7.199999999999999,
+                        "RechargeTime": 8.755555555555556,
+                        "DelayAndRechargeTotal": 15.955555555555556
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl5_scrap2"
+                        ],
+                        "ShieldAmount": 20100.0,
+                        "ShieldRegeneration": 2300.0,
+                        "ShieldDelayReduction": 0.3,
+                        "Armor": 88900.0,
+                        "RechargeDelay": 7.0,
+                        "RechargeTime": 8.73913043478261,
+                        "DelayAndRechargeTotal": 15.73913043478261
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl6_scrap2"
+                        ],
+                        "ShieldAmount": 20500.0,
+                        "ShieldRegeneration": 2350.0,
+                        "ShieldDelayReduction": 0.3,
+                        "Armor": 91600.0,
+                        "RechargeDelay": 7.0,
+                        "RechargeTime": 8.72340425531915,
+                        "DelayAndRechargeTotal": 15.72340425531915
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl7_scrap2"
+                        ],
+                        "ShieldAmount": 20900.0,
+                        "ShieldRegeneration": 2400.0,
+                        "ShieldDelayReduction": 0.3,
+                        "Armor": 94300.0,
+                        "RechargeDelay": 7.0,
+                        "RechargeTime": 8.708333333333334,
+                        "DelayAndRechargeTotal": 15.708333333333334
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl8_scrap2"
+                        ],
+                        "ShieldAmount": 21300.0,
+                        "ShieldRegeneration": 2450.0,
+                        "ShieldDelayReduction": 0.3,
+                        "Armor": 97100.0,
+                        "RechargeDelay": 7.0,
+                        "RechargeTime": 8.693877551020408,
+                        "DelayAndRechargeTotal": 15.693877551020408
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl9_scrap2"
+                        ],
+                        "ShieldAmount": 21700.0,
+                        "ShieldRegeneration": 2500.0,
+                        "ShieldDelayReduction": 0.32,
+                        "Armor": 97100.0,
+                        "RechargeDelay": 6.799999999999999,
+                        "RechargeTime": 8.68,
+                        "DelayAndRechargeTotal": 15.479999999999999
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl10_scrap2"
+                        ],
+                        "ShieldAmount": 22100.0,
+                        "ShieldRegeneration": 2550.0,
+                        "ShieldDelayReduction": 0.32,
+                        "Armor": 99000.0,
+                        "RechargeDelay": 6.799999999999999,
+                        "RechargeTime": 8.666666666666666,
+                        "DelayAndRechargeTotal": 15.466666666666665
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl11_scrap2"
+                        ],
+                        "ShieldAmount": 22500.0,
+                        "ShieldRegeneration": 2600.0,
+                        "ShieldDelayReduction": 0.32,
+                        "Armor": 101000.0,
+                        "RechargeDelay": 6.799999999999999,
+                        "RechargeTime": 8.653846153846153,
+                        "DelayAndRechargeTotal": 15.453846153846152
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl12_scrap2"
+                        ],
+                        "ShieldAmount": 23000.0,
+                        "ShieldRegeneration": 2650.0,
+                        "ShieldDelayReduction": 0.32,
+                        "Armor": 103000.0,
+                        "RechargeDelay": 6.799999999999999,
+                        "RechargeTime": 8.679245283018869,
+                        "DelayAndRechargeTotal": 15.479245283018868
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicFenrir.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicFenrir.0_lvl13_scrap2"
+                        ],
+                        "ShieldAmount": 23500.0,
+                        "ShieldRegeneration": 2700.0,
+                        "ShieldDelayReduction": 0.34,
+                        "Armor": 103000.0,
+                        "RechargeDelay": 6.6,
+                        "RechargeTime": 8.703703703703704,
+                        "DelayAndRechargeTotal": 15.303703703703704
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicFenrir_ShoulderL",
+            "default_scalars": {
+                "HullShare": 12100.0,
+                "PrimaryArmor": 56000.0
+            }
+        },
+        "name": {
+            "Key": "CMP_name_RelicFenrir_Shoulder",
+            "TableNamespace": "Component_name",
+            "en": "Relic Fenrir"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Freecon.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Shoulder.0",
+        "sockets": [
+            {
+                "name": "Shoulder_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Inherited"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-shoulder",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-fenrir"
+    },
     "DA_Module_ShoulderRelicLancelot01.0": {
         "id": "DA_Module_ShoulderRelicLancelot01.0",
         "production_status": "Ready",
@@ -43107,6 +43570,283 @@
         ],
         "module_group_ref": "OBJID_ModuleGroup::non-titan-torsos",
         "virtual_bot_ref": "OBJID_VirtualBot::relic-bulgasari"
+    },
+    "DA_Module_TorsoRelicFenrir.1": {
+        "id": "DA_Module_TorsoRelicFenrir.1",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_TorsoRelicFenrir",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicFenrir_Torso.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_AbilityType_Attacking.0"
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_RelicFenrir_Torso",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 14.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl1_scrap2"
+                        ],
+                        "Armor": 91300.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl2_scrap2"
+                        ],
+                        "Armor": 93600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl3_scrap2"
+                        ],
+                        "Armor": 93600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl4_scrap2"
+                        ],
+                        "Armor": 96000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl5_scrap2"
+                        ],
+                        "Armor": 96000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl6_scrap2"
+                        ],
+                        "Armor": 97500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl7_scrap2"
+                        ],
+                        "Armor": 97500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl8_scrap2"
+                        ],
+                        "Armor": 99000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl9_scrap2"
+                        ],
+                        "Armor": 99000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl10_scrap2"
+                        ],
+                        "Armor": 100000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl11_scrap2"
+                        ],
+                        "Armor": 100000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl12_scrap2"
+                        ],
+                        "Armor": 101000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicFenrir.1_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicFenrir.1_lvl13_scrap2"
+                        ],
+                        "Armor": 101000.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicFenrir_Torso",
+            "default_scalars": {
+                "HullShare": 9900.0,
+                "PrimaryArmor": 92000.0
+            }
+        },
+        "abilities_scalars": [
+            {
+                "default_scalars": {
+                    "Cooldown": 64.0,
+                    "PrimaryParameter": 0.5,
+                    "SecondaryParameter": 6.0
+                },
+                "primary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_ActiveEfficiency.0",
+                "secondary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_ActiveDuration.0",
+                "levels": {
+                    "constants": {
+                        "MaxCharges": 0,
+                        "ChargeDuration": 0.0,
+                        "ID": "RavenousGuard",
+                        "ArmorDPS": 0.0,
+                        "ShieldDPS": 0.0,
+                        "Armor": 0.0,
+                        "WeightDrain": 0.0,
+                        "EnergyDrain": 0.0,
+                        "Rarity": "Epic"
+                    },
+                    "variables": [
+                        {
+                            "Cooldown": 34.0,
+                            "PrimaryParameter": 40.0,
+                            "SecondaryParameter": 8.0
+                        },
+                        {
+                            "Cooldown": 34.0,
+                            "PrimaryParameter": 40.0,
+                            "SecondaryParameter": 9.0
+                        },
+                        {
+                            "Cooldown": 34.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 9.0
+                        },
+                        {
+                            "Cooldown": 34.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 9.0
+                        },
+                        {
+                            "Cooldown": 31.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 9.0
+                        },
+                        {
+                            "Cooldown": 31.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 9.0
+                        },
+                        {
+                            "Cooldown": 31.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 10.0
+                        },
+                        {
+                            "Cooldown": 31.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 10.0
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 10.0
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 46.0,
+                            "SecondaryParameter": 11.0
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 50.0,
+                            "SecondaryParameter": 11.0
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 50.0,
+                            "SecondaryParameter": 12.0
+                        },
+                        {
+                            "Cooldown": 25.0,
+                            "PrimaryParameter": 50.0,
+                            "SecondaryParameter": 12.0
+                        }
+                    ]
+                },
+                "module_name": "RavenousGuard"
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_RelicFenrir_Torso",
+            "TableNamespace": "Component_name",
+            "en": "Relic Fenrir"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Freecon.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Torso.0",
+        "sockets": [
+            {
+                "name": "Shoulder_L",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+                "mount_way": "Left"
+            },
+            {
+                "name": "Shoulder_R",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+                "mount_way": "Right"
+            },
+            {
+                "name": "Ability",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "UltAbility",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "Torso_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-torsos",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-fenrir"
     },
     "DA_Module_TorsoRelicLancelot.1": {
         "id": "DA_Module_TorsoRelicLancelot.1",
@@ -56209,6 +56949,301 @@
         "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Weapon.0",
         "module_group_ref": "OBJID_ModuleGroup::light-weapon"
     },
+    "DA_Module_Weapon_RelicPunisherT.0": {
+        "id": "DA_Module_Weapon_RelicPunisherT.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_Weapon_RelicPunisherT",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Weapon_RelicPunisherT.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_WeaponDamageKinetic.0",
+            "OBJID_ModuleTag::DA_Tag_WeaponTypeAutocannon.0"
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "Spread": {
+                    "X": 0.3,
+                    "Y": 0.3
+                },
+                "DirectDamage": {
+                    "DamageArmor": 450.0,
+                    "DamageShield": 320.0
+                },
+                "AoeDamage": {
+                    "DistToDamage": {
+                        "EditorCurveData": {
+                            "Keys": [
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.0,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.33,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.6,
+                                    "Value": 0.2,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 1.0,
+                                    "Value": 0.2,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "ClipSize": 80,
+                "ProjectileSpeed": 125000.0,
+                "TimeToReload": 5.0,
+                "TimeBetweenShots": 0.08
+            },
+            "levels": {
+                "constants": {
+                    "RangeMin": 0.0,
+                    "RangeExpansion": 1.0,
+                    "RangeEffective": 38000.0,
+                    "RangeMax": 120000.0,
+                    "RangeDeath": 120001.0,
+                    "SpreadX": 0.3,
+                    "SpreadY": 0.3,
+                    "DamageNoArmor": 200.0,
+                    "AoeArmor": 0.0,
+                    "AoeNoArmor": 0.0,
+                    "ProjectileSpeed": 125000.0,
+                    "ProjectilesPerShot": 1,
+                    "TimeBetweenShots": 0.029,
+                    "RoundsPerMinute": 2069.0,
+                    "ID": "RelicPunisherT",
+                    "Armor": 0.0,
+                    "WeightDrain": 6.0,
+                    "EnergyDrain": 4.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl1_scrap2"
+                        ],
+                        "DamageArmor": 272.0,
+                        "ClipSize": 154,
+                        "TimeToReload": 6.62,
+                        "ArmorDPS": 3779.0,
+                        "ShieldDPS": 2778.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl2_scrap2"
+                        ],
+                        "DamageArmor": 279.0,
+                        "ClipSize": 154,
+                        "TimeToReload": 6.62,
+                        "ArmorDPS": 3876.0,
+                        "ShieldDPS": 2778.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl3_scrap2"
+                        ],
+                        "DamageArmor": 279.0,
+                        "ClipSize": 162,
+                        "TimeToReload": 6.62,
+                        "ArmorDPS": 3994.0,
+                        "ShieldDPS": 2863.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl4_scrap2"
+                        ],
+                        "DamageArmor": 286.0,
+                        "ClipSize": 162,
+                        "TimeToReload": 6.62,
+                        "ArmorDPS": 4094.0,
+                        "ShieldDPS": 2863.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl5_scrap2"
+                        ],
+                        "DamageArmor": 286.0,
+                        "ClipSize": 162,
+                        "TimeToReload": 6.37,
+                        "ArmorDPS": 4188.0,
+                        "ShieldDPS": 2929.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl6_scrap2"
+                        ],
+                        "DamageArmor": 290.0,
+                        "ClipSize": 162,
+                        "TimeToReload": 6.37,
+                        "ArmorDPS": 4246.0,
+                        "ShieldDPS": 2929.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl7_scrap2"
+                        ],
+                        "DamageArmor": 290.0,
+                        "ClipSize": 171,
+                        "TimeToReload": 6.37,
+                        "ArmorDPS": 4379.0,
+                        "ShieldDPS": 3020.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl8_scrap2"
+                        ],
+                        "DamageArmor": 294.0,
+                        "ClipSize": 171,
+                        "TimeToReload": 6.37,
+                        "ArmorDPS": 4439.0,
+                        "ShieldDPS": 3020.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl9_scrap2"
+                        ],
+                        "DamageArmor": 294.0,
+                        "ClipSize": 171,
+                        "TimeToReload": 6.15,
+                        "ArmorDPS": 4526.0,
+                        "ShieldDPS": 3079.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl10_scrap2"
+                        ],
+                        "DamageArmor": 297.0,
+                        "ClipSize": 171,
+                        "TimeToReload": 6.15,
+                        "ArmorDPS": 4572.0,
+                        "ShieldDPS": 3079.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl11_scrap2"
+                        ],
+                        "DamageArmor": 297.0,
+                        "ClipSize": 180,
+                        "TimeToReload": 6.15,
+                        "ArmorDPS": 4702.0,
+                        "ShieldDPS": 3166.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl12_scrap2"
+                        ],
+                        "DamageArmor": 300.0,
+                        "ClipSize": 180,
+                        "TimeToReload": 6.15,
+                        "ArmorDPS": 4749.0,
+                        "ShieldDPS": 3166.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicPunisherT.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicPunisherT.0_lvl13_scrap2"
+                        ],
+                        "DamageArmor": 300.0,
+                        "ClipSize": 180,
+                        "TimeToReload": 6.0,
+                        "ArmorDPS": 4813.0,
+                        "ShieldDPS": 3209.0
+                    }
+                ]
+            },
+            "module_name": "RelicPunisherT"
+        },
+        "name": {
+            "Key": "WPN_name_RelicPunisherT",
+            "TableNamespace": "Weapon_name",
+            "en": "Relic Punisher T"
+        },
+        "description": {
+            "Key": "WPN_desc_RelicPunisherT",
+            "TableNamespace": "Weapon_description",
+            "en": "Relic variant of Punisher T, a heavy twin machine gun for medium-range combat. Requires barrel spin-up before firing."
+        },
+        "text_tags": [
+            {
+                "Key": "WPN_Type_Autocannon",
+                "TableNamespace": "Component_Tags",
+                "en": "Autocannon"
+            },
+            {
+                "Key": "WPN_Damage_Kinetic",
+                "TableNamespace": "Component_Tags",
+                "en": "Kinetic"
+            }
+        ],
+        "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_WeaponHeavy.0",
+        "module_group_ref": "OBJID_ModuleGroup::heavy-weapon"
+    },
     "DA_Module_Weapon_RelicThunder.0": {
         "id": "DA_Module_Weapon_RelicThunder.0",
         "production_status": "Ready",
@@ -59765,10 +60800,10 @@
                             "OBJID_ScrapReward::DA_Module_Weapon_Toccata.0_lvl1_scrap2"
                         ],
                         "DamageArmor": 4520.0,
-                        "DamageNoArmor": 3610.0,
+                        "DamageNoArmor": 3259.0,
                         "TimeToReload": 7.72,
                         "ArmorDPS": 3606.0,
-                        "ShieldDPS": 2880.0
+                        "ShieldDPS": 2600.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Toccata.0_lvl2",
