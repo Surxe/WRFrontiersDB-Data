@@ -48,7 +48,8 @@
         "DA_Module_ChassisTyr.2",
         "DA_Module_ChassisVityaz.2",
         "DA_Module_ChassisWyrm.2",
-        "DA_Module_ChassisCerberus.2"
+        "DA_Module_ChassisCerberus.2",
+        "DA_Module_ChassisRelicFenrir.2"
       ]
     },
     "DA_ModuleSocketType_Ability3.0": {
@@ -133,7 +134,8 @@
         "DA_Module_ShoulderVityaz02.0",
         "DA_Module_ShoulderWyrm.0",
         "DA_Module_ShoulderCerberus01.0",
-        "DA_Module_ShoulderCerberus02.1"
+        "DA_Module_ShoulderCerberus02.1",
+        "DA_Module_ShoulderRelicFenrir.0"
       ]
     },
     "DA_ModuleSocketType_ShoulderR.0": {
@@ -182,7 +184,8 @@
         "DA_Module_ShoulderVityaz02.0",
         "DA_Module_ShoulderWyrm.0",
         "DA_Module_ShoulderCerberus01.0",
-        "DA_Module_ShoulderCerberus02.1"
+        "DA_Module_ShoulderCerberus02.1",
+        "DA_Module_ShoulderRelicFenrir.0"
       ]
     },
     "DA_ModuleSocketType_TitanAlphaShoulderL.0": {
@@ -351,7 +354,8 @@
         "DA_Module_TorsoTyr.1",
         "DA_Module_TorsoVityaz.1",
         "DA_Module_TorsoWyrm.1",
-        "DA_Module_TorsoCerberus.1"
+        "DA_Module_TorsoCerberus.1",
+        "DA_Module_TorsoRelicFenrir.1"
       ]
     },
     "DA_ModuleSocketType_Weapon.0": {
@@ -434,7 +438,8 @@
         "DA_Module_Weapon_Vortex.0",
         "DA_Module_Weapon_Zenit.0",
         "DA_Module_Weapon_Zeus.0",
-        "DA_Module_Weapon_Toccata.0"
+        "DA_Module_Weapon_Toccata.0",
+        "DA_Module_Weapon_RelicPunisherT.0"
       ]
     }
   },
@@ -2430,6 +2435,49 @@
       ]
     },
     "DA_Module_Weapon_Toccata.0": {
+      "sockets": []
+    },
+    "DA_Module_ChassisRelicFenrir.2": {
+      "sockets": [
+        [
+          "Root",
+          "DA_ModuleSocketType_Torso.0"
+        ]
+      ]
+    },
+    "DA_Module_ShoulderRelicFenrir.0": {
+      "sockets": [
+        [
+          "Shoulder_Weapon_0",
+          "DA_ModuleSocketType_WeaponHeavy.0"
+        ]
+      ]
+    },
+    "DA_Module_TorsoRelicFenrir.1": {
+      "sockets": [
+        [
+          "Shoulder_L",
+          "DA_ModuleSocketType_ShoulderL.0"
+        ],
+        [
+          "Shoulder_R",
+          "DA_ModuleSocketType_ShoulderR.0"
+        ],
+        [
+          "Ability",
+          "DA_ModuleSocketType_Ability3.0"
+        ],
+        [
+          "UltAbility",
+          "DA_ModuleSocketType_Ability4.0"
+        ],
+        [
+          "Torso_Weapon_0",
+          "DA_ModuleSocketType_WeaponHeavy.0"
+        ]
+      ]
+    },
+    "DA_Module_Weapon_RelicPunisherT.0": {
       "sockets": []
     }
   }
