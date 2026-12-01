@@ -10,9 +10,9 @@
       "datamined_roster": "WRFrontiersDB-Data current/Objects/VirtualBot.json (keys are its VirtualBot ids)",
       "patch_manifests": "index/patch_manifests.json in this repo, keyed by manifest_id"
     },
-    "generated": "2026-11-03",
-    "robot_count": 40,
-    "robots_with_known_date": 22,
+    "generated": "2026-12-01",
+    "robot_count": 41,
+    "robots_with_known_date": 23,
     "titan_count": 5,
     "manifest_meaning": "manifest_id is the Steam depot build manifest for the maintenance deploy that shipped the robot; look it up in index/patch_manifests.json for that build's version, buildid and exact UTC publish time. Where a patch day had a later same-day hotfix build, the earlier maintenance build is used.",
     "pending_roster_meaning": "pending_roster=true marks an entry recorded by hand (e.g. from the news) before the robot reached the datamined roster, keyed by its expected ref. the Orchestrator INDEX stage (via tools/wrfdb_data) clears the flag and fills still-null release_date/manifest_id once the ref appears in the roster."
@@ -400,6 +400,14 @@
       "name": "Relic Fenrir",
       "release_date": "2026-11-03",
       "manifest_id": "776886893865248313",
+      "pre_launch": false,
+      "release_context": null,
+      "source_article_ids": []
+    },
+    "OBJID_VirtualBot::mercury": {
+      "name": "Mercury",
+      "release_date": "2026-12-01",
+      "manifest_id": "5201536607974914215",
       "pre_launch": false,
       "release_context": null,
       "source_article_ids": []

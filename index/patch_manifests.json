@@ -5,8 +5,8 @@
     "version_meaning": "The in-house data version id (yyyy-mm-dd[-N]): the UTC calendar day of the build's publish time, with a -N suffix for a second build the same day. Builds that predate the pipeline use the robot release date they were matched to.",
     "buildid_meaning": "Steam's buildid for the public branch at that build; null where it was not captured (builds that predate the update probe).",
     "patch_released_at_utc_meaning": "The build's exact publish time (Steam timeupdated), UTC.",
-    "generated": "2026-11-05",
-    "patch_count": 26
+    "generated": "2026-12-01",
+    "patch_count": 27
   },
   "patches": {
     "7760327774040463908": {
@@ -138,6 +138,11 @@
       "version": "2026-11-05",
       "buildid": "26427538",
       "patch_released_at_utc": "2026-11-05T07:06:29Z"
+    },
+    "5201536607974914215": {
+      "version": "2026-12-01",
+      "buildid": "26969091",
+      "patch_released_at_utc": "2026-12-01T07:05:15Z"
     }
   }
 }
