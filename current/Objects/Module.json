@@ -11520,6 +11520,229 @@
         "module_group_ref": "OBJID_ModuleGroup::titan-chassis",
         "virtual_bot_ref": "OBJID_VirtualBot::matriarch"
     },
+    "DA_Module_ChassisMercury.2": {
+        "id": "DA_Module_ChassisMercury.2",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ChassisMercury",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Rare.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_Mercury_Chassis.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "LegsArmor": 52000.0,
+                "MaxSpeed": 2600.0,
+                "FuelCapacity": 16.0,
+                "HullShare": 7150.0,
+                "PrimaryArmor": 52000.0
+            },
+            "levels": {
+                "constants": {
+                    "LoadCapacity": 60.0,
+                    "EnergyCapacity": 19.0,
+                    "ID": "BP_Module_Mercury_Chassis",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 0.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Rare"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl1_scrap2"
+                        ],
+                        "LegsArmor": 106500.0,
+                        "MaxSpeed": 1361.1111,
+                        "Mobility": 31.0,
+                        "FuelCapacity": 10.0,
+                        "PelvisArmor": 106500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl2_scrap2"
+                        ],
+                        "LegsArmor": 115000.0,
+                        "MaxSpeed": 1361.1111,
+                        "Mobility": 31.0,
+                        "FuelCapacity": 10.0,
+                        "PelvisArmor": 115000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl3_scrap2"
+                        ],
+                        "LegsArmor": 115000.0,
+                        "MaxSpeed": 1361.1111,
+                        "Mobility": 31.0,
+                        "FuelCapacity": 11.0,
+                        "PelvisArmor": 115000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl4_scrap2"
+                        ],
+                        "LegsArmor": 115000.0,
+                        "MaxSpeed": 1416.6666,
+                        "Mobility": 31.0,
+                        "FuelCapacity": 11.0,
+                        "PelvisArmor": 115000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl5_scrap2"
+                        ],
+                        "LegsArmor": 115000.0,
+                        "MaxSpeed": 1416.6666,
+                        "Mobility": 33.0,
+                        "FuelCapacity": 11.0,
+                        "PelvisArmor": 115000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl6_scrap2"
+                        ],
+                        "LegsArmor": 121900.0,
+                        "MaxSpeed": 1416.6666,
+                        "Mobility": 33.0,
+                        "FuelCapacity": 11.0,
+                        "PelvisArmor": 121900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl7_scrap2"
+                        ],
+                        "LegsArmor": 121900.0,
+                        "MaxSpeed": 1416.6666,
+                        "Mobility": 33.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 121900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl8_scrap2"
+                        ],
+                        "LegsArmor": 121900.0,
+                        "MaxSpeed": 1472.2222,
+                        "Mobility": 33.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 121900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl9_scrap2"
+                        ],
+                        "LegsArmor": 121900.0,
+                        "MaxSpeed": 1472.2222,
+                        "Mobility": 34.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 121900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl10_scrap2"
+                        ],
+                        "LegsArmor": 128000.0,
+                        "MaxSpeed": 1472.2222,
+                        "Mobility": 34.0,
+                        "FuelCapacity": 12.0,
+                        "PelvisArmor": 128000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl11_scrap2"
+                        ],
+                        "LegsArmor": 128000.0,
+                        "MaxSpeed": 1472.2222,
+                        "Mobility": 34.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 128000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl12_scrap2"
+                        ],
+                        "LegsArmor": 128000.0,
+                        "MaxSpeed": 1527.7778,
+                        "Mobility": 34.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 128000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisMercury.2_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisMercury.2_lvl13_scrap2"
+                        ],
+                        "LegsArmor": 128000.0,
+                        "MaxSpeed": 1527.7778,
+                        "Mobility": 35.0,
+                        "FuelCapacity": 13.0,
+                        "PelvisArmor": 128000.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_Mercury_Chassis"
+        },
+        "abilities_scalars": [
+            {},
+            {
+                "default_scalars": {
+                    "ChargeRegenDuration": 20.0
+                }
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_Mercury_Chassis",
+            "TableNamespace": "Component_name",
+            "en": "Mercury"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Chassis.0",
+        "sockets": [
+            {
+                "name": "Root",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-chassis",
+        "virtual_bot_ref": "OBJID_VirtualBot::mercury"
+    },
     "DA_Module_ChassisMesa.2": {
         "id": "DA_Module_ChassisMesa.2",
         "production_status": "Ready",
@@ -26112,6 +26335,246 @@
         ],
         "module_group_ref": "OBJID_ModuleGroup::non-titan-shoulder",
         "virtual_bot_ref": "OBJID_VirtualBot::loki"
+    },
+    "DA_Module_ShoulderMercury.0": {
+        "id": "DA_Module_ShoulderMercury.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ShoulderMercury",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Rare.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_Mercury_ShoulderL.0",
+                "mount": "Left"
+            },
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_Mercury_ShoulderR.0",
+                "mount": "Right"
+            }
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_Mercury_ShoulderL",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 14.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Rare"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl1_scrap2"
+                        ],
+                        "ShieldAmount": 18100.0,
+                        "ShieldRegeneration": 3190.0,
+                        "ShieldDelayReduction": 0.2,
+                        "Armor": 109900.0,
+                        "RechargeDelay": 8.0,
+                        "RechargeTime": 5.673981191222571,
+                        "DelayAndRechargeTotal": 13.67398119122257
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl2_scrap2"
+                        ],
+                        "ShieldAmount": 18500.0,
+                        "ShieldRegeneration": 3250.0,
+                        "ShieldDelayReduction": 0.2,
+                        "Armor": 114300.0,
+                        "RechargeDelay": 8.0,
+                        "RechargeTime": 5.6923076923076925,
+                        "DelayAndRechargeTotal": 13.692307692307693
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl3_scrap2"
+                        ],
+                        "ShieldAmount": 18900.0,
+                        "ShieldRegeneration": 3320.0,
+                        "ShieldDelayReduction": 0.22,
+                        "Armor": 114300.0,
+                        "RechargeDelay": 7.800000000000001,
+                        "RechargeTime": 5.692771084337349,
+                        "DelayAndRechargeTotal": 13.492771084337349
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl4_scrap2"
+                        ],
+                        "ShieldAmount": 19300.0,
+                        "ShieldRegeneration": 3390.0,
+                        "ShieldDelayReduction": 0.22,
+                        "Armor": 118900.0,
+                        "RechargeDelay": 7.800000000000001,
+                        "RechargeTime": 5.6932153392330385,
+                        "DelayAndRechargeTotal": 13.49321533923304
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl5_scrap2"
+                        ],
+                        "ShieldAmount": 19700.0,
+                        "ShieldRegeneration": 3460.0,
+                        "ShieldDelayReduction": 0.24,
+                        "Armor": 118900.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.69364161849711,
+                        "DelayAndRechargeTotal": 13.293641618497109
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl6_scrap2"
+                        ],
+                        "ShieldAmount": 20100.0,
+                        "ShieldRegeneration": 3530.0,
+                        "ShieldDelayReduction": 0.24,
+                        "Armor": 122500.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.694050991501417,
+                        "DelayAndRechargeTotal": 13.294050991501416
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl7_scrap2"
+                        ],
+                        "ShieldAmount": 20500.0,
+                        "ShieldRegeneration": 3600.0,
+                        "ShieldDelayReduction": 0.24,
+                        "Armor": 126200.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.694444444444445,
+                        "DelayAndRechargeTotal": 13.294444444444444
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl8_scrap2"
+                        ],
+                        "ShieldAmount": 20900.0,
+                        "ShieldRegeneration": 3670.0,
+                        "ShieldDelayReduction": 0.24,
+                        "Armor": 130000.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.694822888283379,
+                        "DelayAndRechargeTotal": 13.294822888283377
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl9_scrap2"
+                        ],
+                        "ShieldAmount": 21300.0,
+                        "ShieldRegeneration": 3740.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 130000.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.695187165775401,
+                        "DelayAndRechargeTotal": 13.095187165775402
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl10_scrap2"
+                        ],
+                        "ShieldAmount": 21700.0,
+                        "ShieldRegeneration": 3810.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 132600.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.695538057742782,
+                        "DelayAndRechargeTotal": 13.095538057742782
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl11_scrap2"
+                        ],
+                        "ShieldAmount": 22100.0,
+                        "ShieldRegeneration": 3890.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 135300.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.681233933161954,
+                        "DelayAndRechargeTotal": 13.081233933161954
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl12_scrap2"
+                        ],
+                        "ShieldAmount": 22500.0,
+                        "ShieldRegeneration": 3970.0,
+                        "ShieldDelayReduction": 0.26,
+                        "Armor": 138000.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.667506297229219,
+                        "DelayAndRechargeTotal": 13.067506297229219
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderMercury.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderMercury.0_lvl13_scrap2"
+                        ],
+                        "ShieldAmount": 23000.0,
+                        "ShieldRegeneration": 4050.0,
+                        "ShieldDelayReduction": 0.28,
+                        "Armor": 138000.0,
+                        "RechargeDelay": 7.199999999999999,
+                        "RechargeTime": 5.679012345679013,
+                        "DelayAndRechargeTotal": 12.879012345679012
+                    }
+                ]
+            },
+            "module_name": "BP_Module_Mercury_ShoulderL",
+            "default_scalars": {
+                "HullShare": 8250.0,
+                "PrimaryArmor": 42000.0
+            }
+        },
+        "name": {
+            "Key": "CMP_name_Mercury_Shoulder_L",
+            "TableNamespace": "Component_name",
+            "en": "Mercury"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Shoulder.0",
+        "sockets": [
+            {
+                "name": "Shoulder_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Inherited"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-shoulder",
+        "virtual_bot_ref": "OBJID_VirtualBot::mercury"
     },
     "DA_Module_ShoulderMesa.0": {
         "id": "DA_Module_ShoulderMesa.0",
@@ -41076,6 +41539,283 @@
         "module_group_ref": "OBJID_ModuleGroup::titan-torsos",
         "virtual_bot_ref": "OBJID_VirtualBot::matriarch"
     },
+    "DA_Module_TorsoMercury.1": {
+        "id": "DA_Module_TorsoMercury.1",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_TorsoMercury",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Rare.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_Mercury_Torso.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_AbilityType_Attacking.0"
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_Mercury_Torso",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 14.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Rare"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl1_scrap2"
+                        ],
+                        "Armor": 124700.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl2_scrap2"
+                        ],
+                        "Armor": 127900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl3_scrap2"
+                        ],
+                        "Armor": 127900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl4_scrap2"
+                        ],
+                        "Armor": 131200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl5_scrap2"
+                        ],
+                        "Armor": 131200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl6_scrap2"
+                        ],
+                        "Armor": 133200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl7_scrap2"
+                        ],
+                        "Armor": 133200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl8_scrap2"
+                        ],
+                        "Armor": 135200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl9_scrap2"
+                        ],
+                        "Armor": 135200.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl10_scrap2"
+                        ],
+                        "Armor": 136600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl11_scrap2"
+                        ],
+                        "Armor": 136600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl12_scrap2"
+                        ],
+                        "Armor": 138000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoMercury.1_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoMercury.1_lvl13_scrap2"
+                        ],
+                        "Armor": 138000.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_Mercury_Torso",
+            "default_scalars": {
+                "HullShare": 7150.0,
+                "PrimaryArmor": 62400.0
+            }
+        },
+        "abilities_scalars": [
+            {
+                "default_scalars": {
+                    "Cooldown": 15.0,
+                    "PrimaryParameter": 20.0,
+                    "SecondaryParameter": 1.3
+                },
+                "primary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_Damage.0",
+                "secondary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_Force.0",
+                "levels": {
+                    "constants": {
+                        "MaxCharges": 0,
+                        "ChargeDuration": 0.0,
+                        "ID": "DeathFromAbove",
+                        "ArmorDPS": 0.0,
+                        "ShieldDPS": 0.0,
+                        "Armor": 0.0,
+                        "WeightDrain": 0.0,
+                        "EnergyDrain": 0.0,
+                        "Rarity": "None"
+                    },
+                    "variables": [
+                        {
+                            "Cooldown": 40.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 39.339
+                        },
+                        {
+                            "Cooldown": 40.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 39.339
+                        },
+                        {
+                            "Cooldown": 40.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 40.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 33.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 33.0,
+                            "PrimaryParameter": 14400.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 33.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 33.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 42.300000000000004
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 45.0
+                        },
+                        {
+                            "Cooldown": 28.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 45.0
+                        },
+                        {
+                            "Cooldown": 25.0,
+                            "PrimaryParameter": 18000.0,
+                            "SecondaryParameter": 45.0
+                        }
+                    ]
+                },
+                "module_name": "DeathFromAbove"
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_Mercury_Torso",
+            "TableNamespace": "Component_name",
+            "en": "Mercury"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Torso.0",
+        "sockets": [
+            {
+                "name": "Shoulder_L",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+                "mount_way": "Left"
+            },
+            {
+                "name": "Shoulder_R",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+                "mount_way": "Right"
+            },
+            {
+                "name": "Ability",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "UltAbility",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "Torso_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-torsos",
+        "virtual_bot_ref": "OBJID_VirtualBot::mercury"
+    },
     "DA_Module_TorsoMesa.1": {
         "id": "DA_Module_TorsoMesa.1",
         "production_status": "Ready",
@@ -48274,6 +49014,242 @@
         "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
         "module_type_ref": "OBJID_ModuleType::DA_ModuleType_TitanWeapon.0",
         "module_group_ref": "OBJID_ModuleGroup::titan-weapon"
+    },
+    "DA_Module_Weapon_Anvil.0": {
+        "id": "DA_Module_Weapon_Anvil.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_Weapon_Anvil",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Uncommon.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Weapon_Anvil.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_WeaponDamageKinetic.0",
+            "OBJID_ModuleTag::DA_Tag_WeaponTypeAutocannon.0"
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "Spread": {
+                    "X": 1.2,
+                    "Y": 1.2
+                },
+                "DirectDamage": {
+                    "DamageArmor": 775.0
+                },
+                "AoeDamage": {
+                    "DistToDamage": {
+                        "EditorCurveData": {}
+                    }
+                },
+                "ClipSize": 4,
+                "ProjectilesPerShot": 6,
+                "ProjectileSpeed": 60000.0,
+                "TimeToReload": 1.1,
+                "TimeBetweenShots": 0.66
+            },
+            "levels": {
+                "constants": {
+                    "RangeMin": 0.0,
+                    "RangeExpansion": 1.0,
+                    "RangeEffective": 70000.0,
+                    "RangeMax": 100000.0,
+                    "RangeDeath": 130001.0,
+                    "SpreadX": 0.0,
+                    "SpreadY": 0.0,
+                    "AoeArmor": 1644.0,
+                    "AoeNoArmor": 356.0,
+                    "ProjectileSpeed": 96000.0,
+                    "ClipSize": 1,
+                    "ProjectilesPerShot": 1,
+                    "TimeBetweenShots": 0.8,
+                    "RoundsPerMinute": 75.0,
+                    "ID": "Anvil",
+                    "Armor": 0.0,
+                    "WeightDrain": 5.0,
+                    "EnergyDrain": 5.0,
+                    "Rarity": "Uncommon"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl1_scrap2"
+                        ],
+                        "DamageArmor": 4742.0,
+                        "DamageNoArmor": 3752.0,
+                        "TimeToReload": 1.48,
+                        "ArmorDPS": 2800.0,
+                        "ShieldDPS": 1801.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl2_scrap2"
+                        ],
+                        "DamageArmor": 4864.0,
+                        "DamageNoArmor": 3752.0,
+                        "TimeToReload": 1.48,
+                        "ArmorDPS": 2853.0,
+                        "ShieldDPS": 1801.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl3_scrap2"
+                        ],
+                        "DamageArmor": 4864.0,
+                        "DamageNoArmor": 3752.0,
+                        "TimeToReload": 1.35,
+                        "ArmorDPS": 3032.0,
+                        "ShieldDPS": 1914.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl4_scrap2"
+                        ],
+                        "DamageArmor": 4989.0,
+                        "DamageNoArmor": 3752.0,
+                        "TimeToReload": 1.35,
+                        "ArmorDPS": 3090.0,
+                        "ShieldDPS": 1914.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl5_scrap2"
+                        ],
+                        "DamageArmor": 4989.0,
+                        "DamageNoArmor": 3908.0,
+                        "TimeToReload": 1.35,
+                        "ArmorDPS": 3090.0,
+                        "ShieldDPS": 1987.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl6_scrap2"
+                        ],
+                        "DamageArmor": 5065.0,
+                        "DamageNoArmor": 3908.0,
+                        "TimeToReload": 1.35,
+                        "ArmorDPS": 3126.0,
+                        "ShieldDPS": 1987.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl7_scrap2"
+                        ],
+                        "DamageArmor": 5065.0,
+                        "DamageNoArmor": 3908.0,
+                        "TimeToReload": 1.32,
+                        "ArmorDPS": 3165.0,
+                        "ShieldDPS": 2011.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl8_scrap2"
+                        ],
+                        "DamageArmor": 5142.0,
+                        "DamageNoArmor": 3908.0,
+                        "TimeToReload": 1.32,
+                        "ArmorDPS": 3201.0,
+                        "ShieldDPS": 2011.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl9_scrap2"
+                        ],
+                        "DamageArmor": 5142.0,
+                        "DamageNoArmor": 4050.0,
+                        "TimeToReload": 1.32,
+                        "ArmorDPS": 3201.0,
+                        "ShieldDPS": 2078.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl10_scrap2"
+                        ],
+                        "DamageArmor": 5194.0,
+                        "DamageNoArmor": 4050.0,
+                        "TimeToReload": 1.32,
+                        "ArmorDPS": 3225.0,
+                        "ShieldDPS": 2078.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl11_scrap2"
+                        ],
+                        "DamageArmor": 5194.0,
+                        "DamageNoArmor": 4050.0,
+                        "TimeToReload": 1.2,
+                        "ArmorDPS": 3419.0,
+                        "ShieldDPS": 2203.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl12_scrap2"
+                        ],
+                        "DamageArmor": 5246.0,
+                        "DamageNoArmor": 4050.0,
+                        "TimeToReload": 1.2,
+                        "ArmorDPS": 3445.0,
+                        "ShieldDPS": 2203.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_Anvil.0_lvl13_scrap2"
+                        ],
+                        "DamageArmor": 5246.0,
+                        "DamageNoArmor": 4154.0,
+                        "TimeToReload": 1.2,
+                        "ArmorDPS": 3445.0,
+                        "ShieldDPS": 2255.0
+                    }
+                ]
+            },
+            "module_name": "Anvil"
+        },
+        "name": {
+            "Key": "WPN_name_Anvil",
+            "TableNamespace": "Weapon_name",
+            "en": "Anvil"
+        },
+        "description": {
+            "Key": "WPN_desc_Anvil",
+            "TableNamespace": "Weapon_description",
+            "en": "Heavy autocannon. Each projectile splits into multiple fragments that travel long distances."
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Assault.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Weapon.0",
+        "module_group_ref": "OBJID_ModuleGroup::light-weapon"
     },
     "DA_Module_Weapon_Bayonet.0": {
         "id": "DA_Module_Weapon_Bayonet.0",

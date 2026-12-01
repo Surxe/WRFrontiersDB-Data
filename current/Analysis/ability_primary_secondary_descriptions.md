@@ -60,6 +60,7 @@
 * Tyr's 修復ドローン: 回復ドローンを展開し、{**サブ.x**}秒 の間、{**メイン.x**}m 内の味方の装甲を毎秒 2100 回復する。クールダウン：{CD}。
 * Mesa's ハーモナイザー: {**サブ.x**}m以内の味方のシールドを毎秒{**メイン.x**}回復し、Mesa自身はこの半分の値を回復する。範囲内の敵へのダメージ出力も30%減少する。 クールダウン: {CD}.
 * Angler's テスラ・フィード: 味方ロボットにマークを付ける。{**メイン.x**}秒の間、マークされたロボットは毎秒自身のシールドの4%を回復し、120m以内にいる最も近い敵に毎秒{**サブ.x**}ダメージを与える。クールダウン：{CD}。
+* Mercury's デス・フロム・アバブ: 地上でのみ発動可能。ロボットが空中に跳躍して敵に叩きつけられ、爆発範囲内の各ロボットパーツに{**メイン.x**}ダメージを与え、{**サブ.x**}m/sの力で敵をノックバックさせる。クールダウン：{CD}。
 * Raven's 鋼鉄の羽根: 前方にミサイルの弾幕を発射する。それぞれのミサイルは{**サブ.x**}mの爆発半径で{**メイン.x**}ダメージを与える。
 * Scorpion's むち打ち: 誘導式発射体は着弾時に{**メイン.x**}ダメージを与え、すべてのモジュールに1秒あたり{**サブ.x**}ダメージを与える。アクティブな間、ターゲットが破壊された場合はリチャージされる。
 * Relic Fenrir's ラビナス・ガード: “{**サブ.x**}秒の間、破壊不可能なバリアを展開する。バリアは受ける敵のダメージを吸収し、吸収した量の{**メイン.x**}%を胴体アーマーとして、その半分を他のロボットパーツに修復する。クールダウン：{CD}。”
@@ -142,6 +143,7 @@
 * 티르's 수리 드론: 치유 드론을 배치하여 {**보조.x**}초 동안 {**주.x**}m 범위 내 아군의 장갑을 초당 2100 회복합니다. 재사용 대기시간: {CD}.
 * 메사's 조율기: {**보조.x**}m 내에 있는 아군의 실드를 초당 {**주.x**} 회복시키고, 메사 자신은 그 절반만큼 회복합니다. 또한 사거리 내의 적이 가하는 피해량이 30% 감소합니다. 쿨다운: {CD}.
 * Angler's 테슬라 피드: 아군 로봇을 표식합니다. {**주.x**}초 동안 표식된 대상은 초당 실드의 4%를 복구하고 120m 내의 가장 가까운 적에게 초당 {**보조.x**} 피해를 줍니다. 재사용 대기시간: {CD}。
+* Mercury's 데스 프롬 어보브: 지상에 있을 때만 활성화할 수 있습니다. 로봇이 공중으로 도약해 적 위로 내리꽂히며, 폭발 범위 내 각 로봇 부품에 {**주.x**} 피해를 주고 {**보조.x**}m/s의 힘으로 적을 밀쳐냅니다. 재사용 대기시간: {CD}.
 * 레이븐's 강철 깃털: 전방에 미사일을 연발로 발사하여, 각각 {**보조.x**}m 폭발 반경으로 {**주.x**} 피해를 입힙니다.
 * 스콜피언's 채찍: 유도 투사체 명중 시 {**주.x**}의 피해를 주고 모든 모듈에 초당 {**보조.x**}의 피해를 입힙니다. 대상이 활성화된 상태에서 파괴되면 재충전됩니다.
 * Relic Fenrir's 래비너스 가드: {**보조.x**}초 동안 파괴되지 않는 장벽을 전개합니다. 장벽은 받는 적 피해를 흡수하여 흡수된 양의 {**주.x**}%를 몸체 장갑으로 복구하고 그 절반을 다른 로봇 부품에 복구합니다. 재사용 대기시간: {CD}。
@@ -224,6 +226,7 @@
 * Tyr's Drohnenreparatur: Setzt eine Heilungsdrohne ein, die Verbündeten im Umkreis von {**Primär.x**}m für {**Sekundär.x**}s pro Sekunde 2100 Panzerung wiederherstellt. Abklingzeit: {CD}.
 * Mesa's Harmonizer: Stellt bei Verbündeten im Umkreis von {**Sekundär.x**}m {**Primär.x**} Schildpunkte pro Sekunde sowie die Hälfte dieses Werts für Mesa selbst wieder her. Reduziert außerdem den Schaden von Gegnern im Umkreis um 30%. Abklingzeit: {CD}.
 * Angler's Tesla-Einspeisung: Markiert einen verbündeten Roboter. Für {**Primär.x**}s regeneriert der markierte Roboter 4 % seines Schildes pro Sekunde und fügt dem nächsten Gegner innerhalb von 120 m {**Sekundär.x**} Schaden pro Sekunde zu. Abklingzeit: {CD}.
+* Mercury's Tod von oben: Kann nur am Boden aktiviert werden. Der Roboter springt in die Luft und stürzt auf Gegner herab, wobei er jeder Roboterkomponente im Explosionsbereich {**Primär.x**} Schaden zufügt und Gegner mit einer Kraft von {**Sekundär.x**}m/s zurückstößt. Abklingzeit: {CD}.
 * Raven's Stahlfedern: Entfesselt ein Raketen-Sperrfeuer direkt voraus. Jede Rakete verursacht {**Primär.x**} Schaden und hat einen Explosionsradius von {**Sekundär.x**}m.
 * Scorpion's Peitschenschlag: Ein Zielsuchprojektil verursacht beim Aufprall {**Primär.x**} Schaden und fügt anschließend allen Modulen {**Sekundär.x**} pro Sekunde zu. Wird aufgeladen, wenn das Ziel während der Aktivität zerstört wird.
 * Relic Fenrir's Unersättlicher Wächter: Entfaltet für {**Sekundär.x**}s eine unzerstörbare Barriere. Die Barriere absorbiert eingehenden gegnerischen Schaden und stellt {**Primär.x**}% des absorbierten Betrags als Rumpfpanzerung und die Hälfte davon für die anderen Roboterkomponenten wieder her. Abklingzeit: {CD}.
@@ -306,6 +309,7 @@
 * Tyr's 維修子機: 部署一架治療無人機，在 {**次要.x**}秒 內為 {**主要.x**}公尺 範圍內的友軍每秒恢復 2100 裝甲。冷卻時間：{CD}。
 * Mesa's 協調器: 每秒為 {**次要.x**}公尺範圍內友軍恢復 {**主要.x**} 護盾，Mesa 本身會恢復前述數值的一半。還會減少範圍內敵軍傷害輸出 30%。 冷卻: {CD}.
 * Angler's 特斯拉補給: 標記一台盟友機器人。持續 {**主要.x**}秒，被標記的目標每秒恢復其 4% 的護盾，並對 120 公尺內最近的敵人每秒造成 {**次要.x**} 傷害。冷卻時間：{CD}。
+* Mercury's 天降死神: 僅可在地面時啟動。機器人躍向空中並猛砸向敵人，對爆炸範圍內的每個機器人部件造成 {**主要.x**} 傷害，並以 {**次要.x**}m/s 的力量擊退敵人。冷卻時間：{CD}。
 * Raven's 鐵翼彈雨: 朝正前方發射一大批飛彈，每一枚飛彈造成 {**主要.x**} 傷害，爆破半徑為 {**次要.x**}公尺。
 * Scorpion's 鞭撻: 命中時造成 {**主要.x**} 點傷害的追蹤投射物，接著每秒對所有模組造成 {**次要.x**} 點傷害。若目標在此技能生效時死亡，此技能會立即再次充能。
 * Relic Fenrir's 貪婪守衛: 部署一道堅不可摧的護欄，持續 {**次要.x**}秒。護欄會吸收受到的敵方傷害，將吸收量的 {**主要.x**}% 轉化為軀幹裝甲恢復，並為其他機器人部件恢復其一半的量。冷卻時間：{CD}。
@@ -388,6 +392,7 @@
 * Tyr's Dron naprawczy: Rozmieszcza drona naprawczego, który przywraca 2100 pancerza na sekundę sojusznikom w promieniu {**Podstawowy.x**} m przez {**Drugoplanowy.x**} sek. Czas odnowienia: {CD}.
 * Mesa's Harmonizator: Przywraca {**Podstawowy.x**} tarcz(y) sojuszników w promieniu {**Drugoplanowy.x**} m i połowę tej wartości samej Mesie. Ponadto ogranicza o 30% obrażenia zadawane przez wrogów. Schłodzenie: {CD}.
 * Angler's Zasilanie Tesli: Oznacza sojuszniczego robota. Na {**Podstawowy.x**} sek oznaczony robot przywraca 4% swojej tarczy na sekundę i zadaje {**Drugoplanowy.x**} obrażeń na sekundę najbliższemu wrogowi w promieniu 120 m. Czas odnowienia: {CD}.
+* Mercury's Śmierć z góry: Można aktywować tylko na ziemi. Robot wzbija się w powietrze i spada na wrogów, zadając {**Podstawowy.x**} obrażeń każdemu komponentowi robota w obszarze wybuchu i odrzucając wrogów z siłą {**Drugoplanowy.x**}m/s. Czas odnowienia: {CD}.
 * Raven's Stalowe pióra: Wystrzeliwuje serię pocisków na wprost. Każdy z nich powoduje {**Podstawowy.x**} obrażeń od eksplozji w promieniu {**Drugoplanowy.x**} m.
 * Scorpion's Bicz: Pocisk samonaprowadzający powoduje po trafieniu {**Podstawowy.x**} obrażeń, a następnie dodatkowo {**Drugoplanowy.x**} obrażeń na sek. od ognia wszystkich modułów. Zniszczenie wroga w czasie aktywności powoduje od razu przeładowanie.
 * Relic Fenrir's Żarłoczna Straż: Rozstawia niezniszczalną barierę na {**Drugoplanowy.x**} sek. Bariera pochłania nadchodzące obrażenia wroga, przywracając {**Podstawowy.x**}% pochłoniętej wartości jako pancerz kadłuba i o połowę mniej pozostałym komponentom robota. Czas odnowienia: {CD}.
@@ -470,6 +475,7 @@
 * Tyr's Repair Drone: Deploys a healing drone, restoring 2100 armor per second to allies within {**Primary.x**}m for {**Secondary.x**}s. Cooldown {CD}.
 * Mesa's Harmonizer: Restores {**Primary.x**} shield per second for allies within {**Secondary.x**}m and half this value for Mesa itself. Also reduces damage output for enemies in range by 30%. Cooldown: {CD}.
 * Angler's Tesla Feed: Marks an allied robot. For {**Primary.x**}s, the marked restores 4% of its shield per second and deals {**Secondary.x**} damage per second to the nearest enemy within 120 m. Cooldown: {CD}.
+* Mercury's Death From Above: Can only be activated while grounded. The robot leaps into the air and crashes down on enemies, dealing {**Primary.x**} damage to each robot component within the blast area and knocking enemies back with a force of {**Secondary.x**}m/s. Cooldown: {CD}.
 * Raven's Steel Feathers: Fires a barrage of missiles dead ahead, each dealing {**Primary.x**} damage with a {**Secondary.x**}m blast radius.
 * Scorpion's Whiplash: A homing projectile deals {**Primary.x**} damage on hit and then {**Secondary.x**} per second to all modules. Recharges if target is destroyed while active.
 * Relic Fenrir's Ravenous Guard: Deploys an indestructible barrier for {**Secondary.x**}s. The barrier absorbs incoming enemy damage, restoring {**Primary.x**}% of the absorbed amount as torso armor and half as much to the other robot components. Cooldown: {CD}.
@@ -552,6 +558,7 @@
 * Tyr's Ремонтный дрон: Разворачивает лечебный дрон, который восстанавливает союзникам в радиусе {**Основное.x**}м по 2100 единиц брони в секунду в течение {**Второстепенное.x**}сек.. Перезарядка: {CD}.
 * Mesa's Гармонизатор: Восстанавливает {**Основное.x**} прочности щитов союзников в секунду и половину от этого значения для Mesa, а также уменьшает урон противников на 30%. Область действия: {**Второстепенное.x**}м. Перезарядка: {CD}.
 * Angler's Подпитка Теслы: Помечает союзного робота. В течение {**Основное.x**}сек. помеченный робот восстанавливает 4% своего щита в секунду и наносит {**Второстепенное.x**} урона в секунду ближайшему врагу в радиусе 120 м. Перезарядка: {CD}.
+* Mercury's Смерть с небес: Активируется только на земле. Робот подпрыгивает в воздух и обрушивается на врагов, нанося {**Основное.x**} урона каждому модулю робота в зоне взрыва и отбрасывая противников с силой {**Второстепенное.x**}м/с. Перезарядка: {CD}.
 * Raven's Стальные перья: Выпускает перед вами залп ракет. Каждая из них наносит {**Основное.x**} ед. урона в области {**Второстепенное.x**}м.
 * Scorpion's Плеть: Выпускает самонаводящийся снаряд, наносящий {**Основное.x**} ед. урона при попадании и {**Второстепенное.x**} ед. урона в секунду всем модулям. Если цель уничтожается во время действия эффекта, перезарядка сбрасывается.
 * Relic Fenrir's Ненасытный страж: Разворачивает неразрушимый барьер на {**Второстепенное.x**}сек.. Барьер поглощает входящий урон противника, восстанавливая {**Основное.x**}% от поглощенного объема в виде брони корпуса и наполовину меньше остальным модулям робота. Перезарядка: {CD}.
@@ -634,6 +641,7 @@
 * Tyr's Drone de Reparo: Implanta um drone de cura que restaura 2100 de armadura por segundo aos aliados dentro de {**Primário.x**}m por {**Secundário.x**}s. Recarga: {CD}.
 * Mesa's Harmonizador: Restaura {**Primário.x**} de escudo por segundo dos aliados dentro de {**Secundário.x**}m e metade disso para o próprio Mesa. Reduz o dano causado dos inimigos no alcance em 30%. Reativação: {CD}.
 * Angler's Alimentação Tesla: Marca um robô aliado. Por {**Primário.x**}s, o marcado restaura 4% do seu escudo por segundo e causa {**Secundário.x**} de dano por segundo ao inimigo mais próximo em um raio de 120 m. Tempo de recarga: {CD}.
+* Mercury's Morte Vinda de Cima: Só pode ser ativada no solo. O robô salta no ar e despenca sobre os inimigos, causando {**Primário.x**} de dano a cada componente de robô na área da explosão e repelindo os inimigos com uma força de {**Secundário.x**}m/s. Tempo de recarga: {CD}.
 * Raven's Penas de Aço: Atira uma barreira de mísseis para frente, cada um causando {**Primário.x**} de dano com um raio de explosão de {**Secundário.x**}m.
 * Scorpion's Chicotada: Um projétil guiado que causa {**Primário.x**} de dano ao acertar e mais {**Secundário.x**} por segundo a todos os módulos. Recarrega se o alvo for destruído enquanto estiver ativo.
 * Relic Fenrir's Guarda Voraz: Mobiliza uma barreira indestrutível por {**Secundário.x**}s. A barreira absorve o dano inimigo recebido, restaurando {**Primário.x**}% da quantidade absorvida como blindagem do torso e metade disso para os demais componentes do robô. Tempo de recarga: {CD}.
@@ -716,6 +724,7 @@
 * Tyr's 维修无人机: 部署一架治疗无人机，在 {**副.x**}秒 内为 {**主.x**}米 范围内的友军每秒恢复 2100 装甲。冷却时间：{CD}。
 * Mesa's 协调大师: Mesa使{**副.x**}米范围内队友每秒恢复{**主.x**}点护盾，自身恢复对半护盾量，并使范围内敌人的伤害输出降低30%。冷却时间: {CD}。
 * Angler's 特斯拉补给: 标记一台盟友机器人。持续 {**主.x**}秒，被标记的目标每秒恢复其 4% 的护盾，并对 120 米内最近的敌人每秒造成 {**副.x**} 伤害。冷却时间：{CD}。
+* Mercury's 天降死神: 仅可在地面时激活。机器人跃向空中并猛砸向敌人，对爆炸范围内的每个机器人部件造成 {**主.x**} 伤害，并以 {**副.x**}m/s 的力量击退敌人。冷却时间：{CD}。
 * Raven's 钢之羽: 向正前方发射一波飞弹，每枚飞弹可对{**副.x**}米爆炸半径范围内的目标造成{**主.x**}点伤害。
 * Scorpion's 尾后针: 发射一枚追踪炮弹，命中时造成{**主.x**}点伤害，随后对目标所有模块造成每秒{**副.x**}点的持续伤害。如果目标在技能生效期间被摧毁，则该技能立即结束冷却。
 * Relic Fenrir's 贪婪守卫: 部署一道坚不可摧的护栏，持续 {**副.x**}秒。护栏会吸收受到的敌方伤害，将吸收量的 {**主.x**}% 转化为躯干装甲恢复，并为其他机器人部件恢复其一半的量。冷却时间：{CD}。
@@ -798,6 +807,7 @@
 * Tyr's Dron de reparación: Despliega un dron de curación que restaura 2100 de armadura por segundo a los aliados dentro de {**Primario.x**} m durante {**Secundario.x**} s. Enfriamiento: {CD}.
 * Mesa's Armonizador: Restaura {**Primario.x**} de escudo por segundo para los aliados en un radio de {**Secundario.x**} m y la mitad del valor para Mesa. También reduce un 30% el daño infligido por los enemigos. Tiempo de recarga: {CD}.
 * Angler's Carga Tesla: Marca a un robot aliado. Durante {**Primario.x**} s, el marcado restaura un 4% de su escudo por segundo e inflige {**Secundario.x**} de daño por segundo al enemigo más cercano dentro de los 120 m. Tiempo de recarga: {CD}.
+* Mercury's Muerte desde el cielo: Solo se puede activar en tierra. El robot salta por los aires y se estrella contra los enemigos, infligiendo {**Primario.x**} de daño a cada componente del robot dentro del área de explosión y repeliendo a los enemigos con una fuerza de {**Secundario.x**}m/s. Tiempo de recarga: {CD}.
 * Raven's Plumas de acero: Lanza una descarga de misiles hacia delante. Cada uno inflige {**Primario.x**} de daño con un radio de explosión de {**Secundario.x**} m.
 * Scorpion's Latigazo: Un proyectil teledirigido inflige {**Primario.x**} de daño al impactar y {**Secundario.x**} por segundo a todos los módulos. Se recarga si el objetivo es destruido mientras está activo.
 * Relic Fenrir's Guardia voraz: Despliega una barrera indestructible durante {**Secundario.x**} s. La barrera absorbe el daño enemigo entrante, restaurando el {**Primario.x**}% de la cantidad absorbida como blindaje del torso y la mitad a los demás componentes del robot. Tiempo de recarga: {CD}.
@@ -880,6 +890,7 @@
 * Tyr's Onarım Dronu: Bir iyileştirme dronu konuşlandırır ve {**İkincil.x**}sn boyunca {**Birincil.x**}m içindeki müttefiklere saniye başına 2100 zırh yeniler. Bekleme süresi: {CD}.
 * Mesa's Harmonizör: {**İkincil.x**}m dahilindeki müttefikler için {**Birincil.x**}, Mesa için de bunu yarısı kadar kalkan yeniler. Ayrıca, menzil dahilindeki düşmanların verdiği hasarı %30 azaltır. Bekleme Süresi: {CD}.
 * Angler's Tesla Beslemesi: Müttefik bir robotu işaretler. {**Birincil.x**}sn boyunca, işaretlenen robot saniye başına kalkanının %4 kadarını yeniler ve 120 m içindeki en yakın düşmana saniye başına {**İkincil.x**} hasar verir. Bekleme süresi: {CD}.
+* Mercury's Yukarıdan Gelen Ölüm: Yalnızca yerdeyken etkinleştirilebilir. Robot havaya sıçrar ve düşmanların üzerine çakılarak patlama alanındaki her robot parçasına {**Birincil.x**} hasar verir ve düşmanları {**İkincil.x**}m/s kuvvetiyle geri savurur. Bekleme süresi: {CD}.
 * Raven's Çelik Tüyler: Tam önüne doğru bir füze salvosu yapar. Füzelerin her biri {**İkincil.x**}m patlama yarıçaplı {**Birincil.x**} hasar verir.
 * Scorpion's Kamçı Vuruşu: Anında {**Birincil.x**} hasar, sonra da tüm modüllere saniyede {**İkincil.x**} hasar veren bir güdümlü mermi. Etkinken hedef imha olursa yeniden şarj olur.
 * Relic Fenrir's Doyumsuz Muhafız: {**İkincil.x**}sn boyunca yok edilemez bir bariyer konuşlandırır. Bariyer, gelen düşman hasarını emerek emilen miktarın {**Birincil.x**}% kadarını gövde zırhı olarak, yarısını ise diğer robot parçalarına yeniler. Bekleme süresi: {CD}.
@@ -962,6 +973,7 @@
 * Tyr's Drone réparateur: Déploie un drone de soin qui restaure 2100 points d’armure par seconde aux alliés dans un rayon de {**Primaire.x**} m pendant {**Secondaire.x**} s. Recharge : {CD}.
 * Mesa's Harmonisateur: Restaure {**Primaire.x**} points de bouclier par seconde pour les alliés dans les {**Secondaire.x**} m, et la moitié de cette valeur pour le Mesa. Réduit aussi les dégâts infligés par les ennemis à portée de 30 %. Temps de recharge: {CD}.
 * Angler's Alimentation Tesla: Marque un robot allié. Pendant {**Primaire.x**} s, le robot marqué restaure 4 % de son bouclier par seconde et inflige {**Secondaire.x**} dégâts par seconde à l'ennemi le plus proche dans un rayon de 120 m. Temps de recharge : {CD}.
+* Mercury's Mort venue du ciel: Ne peut être activée qu'au sol. Le robot bondit dans les airs et s'écrase sur les ennemis, infligeant {**Primaire.x**} dégâts à chaque composant de robot dans la zone d'explosion et repoussant les ennemis avec une force de {**Secondaire.x**}m/s. Temps de recharge : {CD}.
 * Raven's Plumes d'acier: Tire un barrage de missiles droit devant qui infligent chacun {**Primaire.x**} points de dégâts dans un rayon de {**Secondaire.x**} m.
 * Scorpion's Trauma: Un projectile à tête chercheuse qui inflige {**Primaire.x**} points de dégâts, puis {**Secondaire.x**} par seconde à chaque module. Recharge immédiate si la cible est détruite pendant son activation.
 * Relic Fenrir's Garde vorace: Déploie une barrière indestructible pendant {**Secondaire.x**} s. La barrière absorbe les dégâts ennemis subis, restaurant {**Primaire.x**} % du montant absorbé sous forme de blindage de torse et la moitié pour les autres composants du robot. Temps de recharge : {CD}.

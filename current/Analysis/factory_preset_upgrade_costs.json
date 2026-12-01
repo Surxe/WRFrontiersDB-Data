@@ -377,6 +377,24 @@
             "OBJID_Currency::DA_Meta_Currency_Intel.0": 1200
         }
     },
+    "OBJID_CharacterPreset::DA_Preset_DevbotMercury.0": {
+        "frame": {
+            "OBJID_Currency::DA_Meta_Currency_Alloys.0": 1484800,
+            "OBJID_Currency::DA_Meta_Currency_Intel.0": 3200
+        },
+        "total": {
+            "OBJID_Currency::DA_Meta_Currency_Alloys.0": 2969600,
+            "OBJID_Currency::DA_Meta_Currency_Intel.0": 6400
+        },
+        "weapons": {
+            "OBJID_Currency::DA_Meta_Currency_Alloys.0": 835200,
+            "OBJID_Currency::DA_Meta_Currency_Intel.0": 1800
+        },
+        "gears": {
+            "OBJID_Currency::DA_Meta_Currency_Alloys.0": 649600,
+            "OBJID_Currency::DA_Meta_Currency_Intel.0": 1400
+        }
+    },
     "OBJID_CharacterPreset::DA_Preset_DevbotMesa.0": {
         "frame": {
             "OBJID_Currency::DA_Meta_Currency_Alloys.0": 704000,

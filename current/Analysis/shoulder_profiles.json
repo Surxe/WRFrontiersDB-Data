@@ -5577,6 +5577,128 @@
                         "DelayAndRechargeTotal": 10.4
                     }
                 }
+            },
+            {
+                "shoulder_module_ref": "OBJID_Module::DA_Module_ShoulderMercury.0",
+                "levels": {
+                    "1": {
+                        "Armor": 109900.0,
+                        "ShieldAmount": 18100.0,
+                        "ShieldDelayReduction": 0.2,
+                        "ShieldRegeneration": 3190.0,
+                        "RechargeDelay": 8.0,
+                        "RechargeTime": 5.67398,
+                        "DelayAndRechargeTotal": 13.67398
+                    },
+                    "2": {
+                        "Armor": 114300.0,
+                        "ShieldAmount": 18500.0,
+                        "ShieldDelayReduction": 0.2,
+                        "ShieldRegeneration": 3250.0,
+                        "RechargeDelay": 8.0,
+                        "RechargeTime": 5.69231,
+                        "DelayAndRechargeTotal": 13.69231
+                    },
+                    "3": {
+                        "Armor": 114300.0,
+                        "ShieldAmount": 18900.0,
+                        "ShieldDelayReduction": 0.22,
+                        "ShieldRegeneration": 3320.0,
+                        "RechargeDelay": 7.8,
+                        "RechargeTime": 5.69277,
+                        "DelayAndRechargeTotal": 13.49277
+                    },
+                    "4": {
+                        "Armor": 118900.0,
+                        "ShieldAmount": 19300.0,
+                        "ShieldDelayReduction": 0.22,
+                        "ShieldRegeneration": 3390.0,
+                        "RechargeDelay": 7.8,
+                        "RechargeTime": 5.69322,
+                        "DelayAndRechargeTotal": 13.49322
+                    },
+                    "5": {
+                        "Armor": 118900.0,
+                        "ShieldAmount": 19700.0,
+                        "ShieldDelayReduction": 0.24,
+                        "ShieldRegeneration": 3460.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.69364,
+                        "DelayAndRechargeTotal": 13.29364
+                    },
+                    "6": {
+                        "Armor": 122500.0,
+                        "ShieldAmount": 20100.0,
+                        "ShieldDelayReduction": 0.24,
+                        "ShieldRegeneration": 3530.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.69405,
+                        "DelayAndRechargeTotal": 13.29405
+                    },
+                    "7": {
+                        "Armor": 126200.0,
+                        "ShieldAmount": 20500.0,
+                        "ShieldDelayReduction": 0.24,
+                        "ShieldRegeneration": 3600.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.69444,
+                        "DelayAndRechargeTotal": 13.29444
+                    },
+                    "8": {
+                        "Armor": 130000.0,
+                        "ShieldAmount": 20900.0,
+                        "ShieldDelayReduction": 0.24,
+                        "ShieldRegeneration": 3670.0,
+                        "RechargeDelay": 7.6,
+                        "RechargeTime": 5.69482,
+                        "DelayAndRechargeTotal": 13.29482
+                    },
+                    "9": {
+                        "Armor": 130000.0,
+                        "ShieldAmount": 21300.0,
+                        "ShieldDelayReduction": 0.26,
+                        "ShieldRegeneration": 3740.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.69519,
+                        "DelayAndRechargeTotal": 13.09519
+                    },
+                    "10": {
+                        "Armor": 132600.0,
+                        "ShieldAmount": 21700.0,
+                        "ShieldDelayReduction": 0.26,
+                        "ShieldRegeneration": 3810.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.69554,
+                        "DelayAndRechargeTotal": 13.09554
+                    },
+                    "11": {
+                        "Armor": 135300.0,
+                        "ShieldAmount": 22100.0,
+                        "ShieldDelayReduction": 0.26,
+                        "ShieldRegeneration": 3890.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.68123,
+                        "DelayAndRechargeTotal": 13.08123
+                    },
+                    "12": {
+                        "Armor": 138000.0,
+                        "ShieldAmount": 22500.0,
+                        "ShieldDelayReduction": 0.26,
+                        "ShieldRegeneration": 3970.0,
+                        "RechargeDelay": 7.4,
+                        "RechargeTime": 5.66751,
+                        "DelayAndRechargeTotal": 13.06751
+                    },
+                    "13": {
+                        "Armor": 138000.0,
+                        "ShieldAmount": 23000.0,
+                        "ShieldDelayReduction": 0.28,
+                        "ShieldRegeneration": 4050.0,
+                        "RechargeDelay": 7.2,
+                        "RechargeTime": 5.67901,
+                        "DelayAndRechargeTotal": 12.87901
+                    }
+                }
             }
         ]
     }

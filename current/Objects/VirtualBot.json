@@ -490,6 +490,25 @@
         "has_distinct_shoulders": true,
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_Titan_Matriarch"
     },
+    "mercury": {
+        "id": "mercury",
+        "name": {
+            "Key": "CMP_name_Mercury_Chassis",
+            "TableNamespace": "Component_name",
+            "en": "Mercury"
+        },
+        "character_type": "Mech",
+        "core_module_refs": [
+            "OBJID_Module::DA_Module_ChassisMercury.2",
+            "OBJID_Module::DA_Module_TorsoMercury.1",
+            "OBJID_Module::DA_Module_ShoulderMercury.0"
+        ],
+        "factory_preset_refs": [
+            "OBJID_CharacterPreset::DA_Preset_DevbotMercury.0"
+        ],
+        "has_distinct_shoulders": false,
+        "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Presets/T_Preset_DevbotMercury"
+    },
     "mesa": {
         "id": "mesa",
         "name": {
