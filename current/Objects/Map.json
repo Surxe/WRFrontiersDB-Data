@@ -7,9 +7,14 @@
             "en": "Spectrum"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/CrashSite.glb",
             "pins": "Maps/CrashSite.json",
+            "collision": "Maps/CrashSite.collision.bin",
             "foliage": "Maps/CrashSite.foliage.glb"
         },
         "modes": [
@@ -90,9 +95,14 @@
             "en": "Solidus Node: Depot"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/EM1.glb",
-            "pins": "Maps/EM1.json"
+            "pins": "Maps/EM1.json",
+            "collision": "Maps/EM1.collision.bin"
         },
         "modes": [
             {
@@ -154,9 +164,15 @@
             "en": "Solidus Node: Foundry"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0,
+            "KillZ": -10000.0
+        },
         "files": {
             "base": "Maps/EM2.glb",
-            "pins": "Maps/EM2.json"
+            "pins": "Maps/EM2.json",
+            "collision": "Maps/EM2.collision.bin"
         },
         "modes": [
             {
@@ -218,9 +234,14 @@
             "en": "Solidus Node: Umbra"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/EM3.glb",
-            "pins": "Maps/EM3.json"
+            "pins": "Maps/EM3.json",
+            "collision": "Maps/EM3.collision.bin"
         },
         "modes": [
             {
@@ -300,9 +321,14 @@
             "en": "Solidus Node: Bastion"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/EM4.glb",
-            "pins": "Maps/EM4.json"
+            "pins": "Maps/EM4.json",
+            "collision": "Maps/EM4.collision.bin"
         },
         "modes": [
             {
@@ -377,11 +403,20 @@
     "FiringRange": {
         "id": "FiringRange",
         "queued": false,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/FiringRange.glb",
-            "pins": "Maps/FiringRange.json"
+            "pins": "Maps/FiringRange.json",
+            "collision": "Maps/FiringRange.collision.bin"
         },
-        "modes": []
+        "modes": [
+            {
+                "id": "FiringRange"
+            }
+        ]
     },
     "HighGround": {
         "id": "HighGround",
@@ -391,9 +426,15 @@
             "en": "Catalyst"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0,
+            "KillZ": 8000.0
+        },
         "files": {
             "base": "Maps/HighGround.glb",
             "pins": "Maps/HighGround.json",
+            "collision": "Maps/HighGround.collision.bin",
             "foliage": "Maps/HighGround.foliage.glb"
         },
         "modes": [
@@ -474,9 +515,14 @@
             "en": "Horizon One"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/Horizon.glb",
             "pins": "Maps/Horizon.json",
+            "collision": "Maps/Horizon.collision.bin",
             "foliage": "Maps/Horizon.foliage.glb"
         },
         "modes": [
@@ -557,9 +603,14 @@
             "en": "Fissure"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0
+        },
         "files": {
             "base": "Maps/Mont.glb",
-            "pins": "Maps/Mont.json"
+            "pins": "Maps/Mont.json",
+            "collision": "Maps/Mont.collision.bin"
         },
         "modes": [
             {
@@ -639,9 +690,15 @@
             "en": "Terminus"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0,
+            "KillZ": -1000.0
+        },
         "files": {
             "base": "Maps/Terminus.glb",
             "pins": "Maps/Terminus.json",
+            "collision": "Maps/Terminus.collision.bin",
             "foliage": "Maps/Terminus.foliage.glb"
         },
         "modes": [
@@ -722,9 +779,15 @@
             "en": "Tortuga"
         },
         "queued": true,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0,
+            "KillZ": -1000.0
+        },
         "files": {
             "base": "Maps/Tortuga.glb",
             "pins": "Maps/Tortuga.json",
+            "collision": "Maps/Tortuga.collision.bin",
             "foliage": "Maps/Tortuga.foliage.glb"
         },
         "modes": [
@@ -805,11 +868,21 @@
             "en": "Robot Training Course"
         },
         "queued": false,
+        "physics": {
+            "GravityZ": -1400.0,
+            "TerminalVelocity": 40000.0,
+            "KillZ": -3000.0
+        },
         "files": {
             "base": "Maps/Tutorial.glb",
             "pins": "Maps/Tutorial.json",
+            "collision": "Maps/Tutorial.collision.bin",
             "foliage": "Maps/Tutorial.foliage.glb"
         },
-        "modes": []
+        "modes": [
+            {
+                "id": "Tutorial"
+            }
+        ]
     }
 }
