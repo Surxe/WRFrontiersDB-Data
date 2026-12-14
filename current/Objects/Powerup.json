@@ -90,7 +90,12 @@
                 }
             ]
         },
-        "buff_duration": 20.0
+        "buff_duration": 20.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_Blessing_cast",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Boosting defences"
+        }
     },
     "BP_PowerUp_TeamRegenArmor": {
         "id": "BP_PowerUp_TeamRegenArmor",
@@ -107,7 +112,12 @@
         "attached_buff": {
             "Regen amount": 20000.0
         },
-        "buff_duration": 1.0
+        "buff_duration": 1.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_Regeneration_Full_cast",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Repairing armor"
+        }
     },
     "BP_PowerUp_TeamRegenFuel": {
         "id": "BP_PowerUp_TeamRegenFuel",
@@ -130,7 +140,12 @@
                 }
             ]
         },
-        "buff_duration": 20.0
+        "buff_duration": 20.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_Fuel_Reserve_cast",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Restoring fuel"
+        }
     },
     "BP_PowerUp_TeamShield": {
         "id": "BP_PowerUp_TeamShield",
@@ -150,7 +165,12 @@
             "RegenInterval": 1.0,
             "bRemoveOnDamage": false
         },
-        "buff_duration": 20.0
+        "buff_duration": 20.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_shield_restored_prwup",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Shield restored"
+        }
     },
     "BP_PowerUp_TeamSpeedBoost": {
         "id": "BP_PowerUp_TeamSpeedBoost",
@@ -178,7 +198,12 @@
                 }
             ]
         },
-        "buff_duration": 20.0
+        "buff_duration": 20.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_Speed_Boost_cast",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Speed boost"
+        }
     },
     "BP_PowerUp_TeamUltimateCharge": {
         "id": "BP_PowerUp_TeamUltimateCharge",
@@ -195,6 +220,11 @@
         "attached_buff": {
             "UltimateChargeAddition": 150.0
         },
-        "buff_duration": 1.0
+        "buff_duration": 1.0,
+        "capture_message": {
+            "Key": "vo_rai_fmd_cycle_gear_charged_prwup",
+            "TableNamespace": "ST_VO_RobotAI",
+            "en": "Cycle gear charged"
+        }
     }
 }
