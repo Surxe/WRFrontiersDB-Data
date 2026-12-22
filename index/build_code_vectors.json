@@ -178,12 +178,12 @@
       }
     },
     {
-      "code": "GMUJA7236",
+      "code": "GMkbA7236",
       "build": {
         "chassis": "DA_Module_ChassisHelios.2",
         "torso": "DA_Module_TorsoNipper.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
+        "Shoulder_L": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Toxin.0",
         "Shoulder_R": "DA_Module_ShoulderGaruda.0",
         "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
         "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
@@ -771,16 +771,306 @@
       }
     },
     {
-      "code": "RU5FY9101",
+      "code": "RU5nEQ1",
       "build": {
         "chassis": "DA_Module_ChassisOrochi.2",
         "torso": "DA_Module_TorsoRelicScorpion.1",
         "Shoulder_L": "DA_Module_ShoulderBulwark.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicDragoon.0",
+        "Shoulder_R": "DA_Module_ShoulderHelios.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1"
+      }
+    },
+    {
+      "code": "g20YbF05B",
+      "build": {
+        "chassis": "DA_Module_ChassisWyrm.2",
+        "torso": "DA_Module_TorsoAres.1",
+        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R": "DA_Module_ShoulderTyphon.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
+        "Ability": "DA_Module_Ability_BlockingField.1",
+        "UltAbility": "DA_Module_Ability_Umbrella.1"
+      }
+    },
+    {
+      "code": "Cc50GM03",
+      "build": {
+        "chassis": "DA_Module_ChassisGriffin.2",
+        "torso": "DA_Module_TorsoCerberus.1",
+        "Shoulder_L": "DA_Module_ShoulderBulwark.0",
+        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Punisher.0",
+        "UltAbility": "DA_Module_Ability_Homing.1"
+      }
+    },
+    {
+      "code": "IIX07Y0ID5",
+      "build": {
+        "chassis": "DA_Module_ChassisInquisitor.2",
+        "torso": "DA_Module_TorsoKumo.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicScorpion02.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_GrenadeLauncher.0",
         "Shoulder_R": "DA_Module_ShoulderRelicTyr.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Bisector.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Scourge.0",
+        "Ability": "DA_Module_Ability_SmokeWall.1",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
+      }
+    },
+    {
+      "code": "ISN9A0080C",
+      "build": {
+        "chassis": "DA_Module_ChassisInquisitor.2",
+        "torso": "DA_Module_TorsoRelicBulgasari.1",
+        "Shoulder_L": "DA_Module_ShoulderOrochi.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Gozer.0",
+        "Shoulder_R": "DA_Module_ShoulderGaruda.0",
+        "Ability": "DA_Module_Ability_GhostTurret.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
+      }
+    },
+    {
+      "code": "eUQGiW13",
+      "build": {
+        "chassis": "DA_Module_ChassisTyr.2",
+        "torso": "DA_Module_TorsoRelicScorpion.1",
+        "Shoulder_L": "DA_Module_ShoulderRavana.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicVortex.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicFenrir.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1",
+        "UltAbility": "DA_Module_Ability_Homing.1"
+      }
+    },
+    {
+      "code": "V3dC1XMMF1",
+      "build": {
+        "chassis": "DA_Module_ChassisRaven.2",
+        "torso": "DA_Module_TorsoArtemis.1",
+        "Shoulder_L": "DA_Module_ShoulderVityaz01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Punisher.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Bisector.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicScorpion02.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Ability": "DA_Module_Ability_HeatSeeker.1",
         "UltAbility": "DA_Module_Ability_CounterAttack.1"
+      }
+    },
+    {
+      "code": "N00201",
+      "build": {
+        "chassis": "DA_Module_ChassisMatriarch.1",
+        "torso": "DA_Module_TorsoMatriarch.0",
+        "Shoulder_L": "DA_Module_ShoulderLMatriarch.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scrubber.0",
+        "Shoulder_R": "DA_Module_ShoulderRMatriarch.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Hive.0"
+      }
+    },
+    {
+      "code": "9aI0RBBF3",
+      "build": {
+        "chassis": "DA_Module_ChassisFenrir.2",
+        "torso": "DA_Module_TorsoVityaz.1",
+        "Shoulder_L": "DA_Module_ShoulderKumo.0",
+        "Shoulder_R": "DA_Module_ShoulderRaven.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Pinata.0",
+        "Ability": "DA_Module_Ability_HeatSeeker.1",
+        "UltAbility": "DA_Module_Ability_Homing.1"
+      }
+    },
+    {
+      "code": "S99DTMDG48",
+      "build": {
+        "chassis": "DA_Module_ChassisPhantom.2",
+        "torso": "DA_Module_TorsoFury.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Gozer.0",
+        "Shoulder_L": "DA_Module_ShoulderHeike.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
+        "Shoulder_R": "DA_Module_ShoulderNipper.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Railgun.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicVortex.0",
+        "Ability": "DA_Module_Ability_BlastWave.1",
+        "UltAbility": "DA_Module_Ability_Spotlight.1"
+      }
+    },
+    {
+      "code": "D0001",
+      "build": {
+        "chassis": "DA_Module_ChassisGrim.1",
+        "torso": "DA_Module_TorsoGrim.0",
+        "Shoulder_L": "DA_Module_ShoulderLGrim.0",
+        "Shoulder_R": "DA_Module_ShoulderRGrim.0",
+        "Torso_Weapon_0": "DA_Module_Weapon_Jigsaw.0"
+      }
+    },
+    {
+      "code": "BN3M0d3HD6",
+      "build": {
+        "chassis": "DA_Module_ChassisGaruda.2",
+        "torso": "DA_Module_TorsoOrochi.1",
+        "Shoulder_L": "DA_Module_ShoulderArtemis.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R": "DA_Module_ShoulderVityaz01.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Buckshot.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Scatter.0",
+        "Ability": "DA_Module_Ability_SmokeWall.1",
+        "UltAbility": "DA_Module_Ability_MineField.1"
+      }
+    },
+    {
+      "code": "Q00202",
+      "build": {
+        "chassis": "DA_Module_ChassisNorna.2",
+        "torso": "DA_Module_TorsoNorna.0",
+        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0",
+        "Shoulder_R": "DA_Module_ShoulderRNorna.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0"
+      }
+    },
+    {
+      "code": "D000",
+      "build": {
+        "chassis": "DA_Module_ChassisGrim.1",
+        "torso": "DA_Module_TorsoGrim.0",
+        "Shoulder_L": "DA_Module_ShoulderLGrim.0",
+        "Shoulder_R": "DA_Module_ShoulderRGrim.0"
+      }
+    },
+    {
+      "code": "AM018047",
+      "build": {
+        "chassis": "DA_Module_ChassisFury.2",
+        "torso": "DA_Module_TorsoNipper.1",
+        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Aftershock.0",
+        "Shoulder_R": "DA_Module_ShoulderFenrir.0",
+        "Ability": "DA_Module_Ability_BlastWave.1",
+        "UltAbility": "DA_Module_Ability_RegenerationFull.1"
+      }
+    },
+    {
+      "code": "ZET0K5LF1",
+      "build": {
+        "chassis": "DA_Module_ChassisRelicTyr.2",
+        "torso": "DA_Module_TorsoHelios.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari02.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Shredder.0",
+        "Shoulder_R": "DA_Module_ShoulderBulwark.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0",
+        "Ability": "DA_Module_Ability_HeatSeeker.1",
+        "UltAbility": "DA_Module_Ability_CounterAttack.1"
+      }
+    },
+    {
+      "code": "X2C7XRM57",
+      "build": {
+        "chassis": "DA_Module_ChassisRelicLancelot.2",
+        "torso": "DA_Module_TorsoAres.1",
+        "Shoulder_L": "DA_Module_ShoulderHarpy.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicScorpion02.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Ability": "DA_Module_Ability_BlockingField.1",
+        "UltAbility": "DA_Module_Ability_RegenerationFull.1"
+      }
+    },
+    {
+      "code": "GUM80Z0C7",
+      "build": {
+        "chassis": "DA_Module_ChassisHelios.2",
+        "torso": "DA_Module_TorsoRelicScorpion.1",
+        "Shoulder_L": "DA_Module_ShoulderNipper.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
+        "Shoulder_R": "DA_Module_ShoulderScorpion.0",
+        "Ability": "DA_Module_Ability_Repulsor.1",
+        "UltAbility": "DA_Module_Ability_RegenerationFull.1"
+      }
+    },
+    {
+      "code": "VTS70E7E",
+      "build": {
+        "chassis": "DA_Module_ChassisRaven.2",
+        "torso": "DA_Module_TorsoRelicLancelot.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari01.0",
+        "Shoulder_R": "DA_Module_ShoulderDemeter.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1",
+        "UltAbility": "DA_Module_Ability_RegenerationFull.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Incinerator.0"
+      }
+    },
+    {
+      "code": "Sd4IRP003I",
+      "build": {
+        "chassis": "DA_Module_ChassisPhantom.2",
+        "torso": "DA_Module_TorsoRelicFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderBulgasari.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scourge.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Vortex.0",
+        "Shoulder_R": "DA_Module_ShoulderPursuer.0",
+        "UltAbility": "DA_Module_Ability_Homing.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Nucleon.0"
+      }
+    },
+    {
+      "code": "MKR0KYNF851",
+      "build": {
+        "chassis": "DA_Module_ChassisLoki.2",
+        "torso": "DA_Module_TorsoLoki.1",
+        "Shoulder_L": "DA_Module_ShoulderRaven.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Shredder.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicTyr.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicPinata.0",
+        "Ability": "DA_Module_Ability_GhostTurret.1",
+        "UltAbility": "DA_Module_Ability_IronVeil.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Bisector.0"
+      }
+    },
+    {
+      "code": "7dj0kEC1X",
+      "build": {
+        "chassis": "DA_Module_ChassisCyclops.2",
+        "torso": "DA_Module_TorsoRelicFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderMercury.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Incinerator.0",
+        "Ability": "DA_Module_Ability_Repulsor.1",
+        "UltAbility": "DA_Module_Ability_CounterAttack.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Slugger.0"
+      }
+    },
+    {
+      "code": "R3797JB9",
+      "build": {
+        "chassis": "DA_Module_ChassisOrochi.2",
+        "torso": "DA_Module_TorsoArtemis.1",
+        "Shoulder_L": "DA_Module_ShoulderDemeter.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
+        "Shoulder_R": "DA_Module_ShoulderDemeter.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
+        "Ability": "DA_Module_Ability_Regeneration.1",
+        "UltAbility": "DA_Module_Ability_SupplySurge.1"
+      }
+    },
+    {
+      "code": "gIEG4MC53",
+      "build": {
+        "chassis": "DA_Module_ChassisWyrm.2",
+        "torso": "DA_Module_TorsoKumo.1",
+        "Shoulder_L": "DA_Module_ShoulderHelios.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_MLx2.0",
+        "Shoulder_R": "DA_Module_ShoulderBulgasari.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Punisher.0",
+        "Ability": "DA_Module_Ability_BlockingField.1",
+        "UltAbility": "DA_Module_Ability_Homing.1"
       }
     },
     {
@@ -794,382 +1084,113 @@
       }
     },
     {
-      "code": "MIhC209",
+      "code": "9BW5DWC4",
       "build": {
-        "chassis": "DA_Module_ChassisLoki.2",
-        "torso": "DA_Module_TorsoKumo.1",
-        "Shoulder_L": "DA_Module_ShoulderCerberus02.1",
-        "Shoulder_R": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Breacher.0",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1"
-      }
-    },
-    {
-      "code": "L7XP0QAA4E",
-      "build": {
-        "chassis": "DA_Module_ChassisLancelot.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicScorpion02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Tusk.0",
-        "Shoulder_R": "DA_Module_ShoulderRavana.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
-        "Ability": "DA_Module_Ability_KineticPulse.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_RelicOrkan.0"
-      }
-    },
-    {
-      "code": "eYPQHO3",
-      "build": {
-        "chassis": "DA_Module_ChassisTyr.2",
-        "torso": "DA_Module_TorsoTyphon.1",
-        "Shoulder_L": "DA_Module_ShoulderPursuer.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
-        "Shoulder_R": "DA_Module_ShoulderKernel.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Railgun.0",
-        "Ability": "DA_Module_Ability_Atrophy.1"
-      }
-    },
-    {
-      "code": "i7OF8K84N",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicFenrir.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderPhantom.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
-        "Shoulder_R": "DA_Module_ShoulderFenrir.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
-        "Ability": "DA_Module_Ability_GhostTurret.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Stormpike.0"
-      }
-    },
-    {
-      "code": "WKV2SCAC",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicBulgasari.2",
-        "torso": "DA_Module_TorsoLoki.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicLancelot02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Breacher.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari01.0",
+        "chassis": "DA_Module_ChassisFenrir.2",
+        "torso": "DA_Module_TorsoGriffin.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicScorpion01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Glory.0",
+        "Shoulder_R": "DA_Module_ShoulderHeike.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
         "Ability": "DA_Module_Ability_Repulsor.1",
-        "UltAbility": "DA_Module_Ability_TensionLink.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
-      }
-    },
-    {
-      "code": "UP05hBBC",
-      "build": {
-        "chassis": "DA_Module_ChassisRavana.2",
-        "torso": "DA_Module_TorsoPursuer.1",
-        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Dragoon.0",
-        "Shoulder_R": "DA_Module_ShoulderCerberus02.1",
-        "Ability": "DA_Module_Ability_Regeneration.1",
-        "UltAbility": "DA_Module_Ability_Umbrella.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
-      }
-    },
-    {
-      "code": "27d0LiF04",
-      "build": {
-        "chassis": "DA_Module_ChassisAngler.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Slugger.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicFenrir.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
         "UltAbility": "DA_Module_Ability_InfiniteAmmo.1"
       }
     },
     {
-      "code": "TLBQMR0533",
+      "code": "k8ENcL416K",
       "build": {
-        "chassis": "DA_Module_ChassisPursuer.2",
-        "torso": "DA_Module_TorsoMesa.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Pinata.0",
-        "Shoulder_L": "DA_Module_ShoulderRavana.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
-        "Shoulder_R": "DA_Module_ShoulderRaven.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Glory.0",
-        "Ability": "DA_Module_Ability_Atrophy.1",
-        "UltAbility": "DA_Module_Ability_Homing.1"
-      }
-    },
-    {
-      "code": "SMOGOQ0A",
-      "build": {
-        "chassis": "DA_Module_ChassisPhantom.2",
-        "torso": "DA_Module_TorsoNipper.1",
-        "Shoulder_L": "DA_Module_ShoulderPhantom.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicVortex.0",
-        "Shoulder_R": "DA_Module_ShoulderPhantom.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
-        "UltAbility": "DA_Module_Ability_TensionLink.1"
-      }
-    },
-    {
-      "code": "j3O0e0003",
-      "build": {
-        "chassis": "DA_Module_ChassisMercury.2",
-        "torso": "DA_Module_TorsoArtemis.1",
-        "Shoulder_L": "DA_Module_ShoulderPhantom.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz02.0",
-        "UltAbility": "DA_Module_Ability_Homing.1"
-      }
-    },
-    {
-      "code": "EdJNPIN19g",
-      "build": {
-        "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoRelicFenrir.1",
-        "Shoulder_L": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Tusk.0",
-        "Shoulder_R": "DA_Module_ShoulderKumo.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pyre.0",
+        "chassis": "DA_Module_ChassisRelicSiren.2",
+        "torso": "DA_Module_TorsoFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderHelios.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pyre.0",
+        "Shoulder_R": "DA_Module_ShoulderTyr.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Gimcoil.0",
         "Ability": "DA_Module_Ability_AmmoGenerator.1",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Velite.0"
+        "UltAbility": "DA_Module_Ability_MineField.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Pinata.0"
       }
     },
     {
-      "code": "ZRb97L205",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicTyr.2",
-        "torso": "DA_Module_TorsoRaven.1",
-        "Shoulder_L": "DA_Module_ShoulderTyphon.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_GrenadeLauncher.0",
-        "Shoulder_R": "DA_Module_ShoulderMesa.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Breacher.0",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
-      }
-    },
-    {
-      "code": "f080RK86A",
-      "build": {
-        "chassis": "DA_Module_ChassisVityaz.2",
-        "torso": "DA_Module_TorsoAnansi.1",
-        "Shoulder_L": "DA_Module_ShoulderFenrir.0",
-        "Shoulder_R": "DA_Module_ShoulderRaven.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Locust.0",
-        "Ability": "DA_Module_Ability_DashBlinkedVisible.1",
-        "UltAbility": "DA_Module_Ability_TensionLink.1"
-      }
-    },
-    {
-      "code": "5KKBG004C",
-      "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoLoki.1",
-        "Shoulder_L": "DA_Module_ShoulderLoki.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
-        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
-      }
-    },
-    {
-      "code": "CCGmJSGC55",
-      "build": {
-        "chassis": "DA_Module_ChassisGriffin.2",
-        "torso": "DA_Module_TorsoHarpy.1",
-        "Shoulder_L": "DA_Module_ShoulderInquisitor.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
-        "Shoulder_R": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicVortex.0",
-        "Ability": "DA_Module_Ability_Repulsor.1",
-        "UltAbility": "DA_Module_Ability_IronVeil.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Dragoon.0"
-      }
-    },
-    {
-      "code": "0000",
+      "code": "00002",
       "build": {
         "chassis": "DA_Module_ChassisAlpha.1",
         "torso": "DA_Module_TorsoAlpha.0",
         "Shoulder_L": "DA_Module_ShoulderLAlpha.0",
-        "Shoulder_R": "DA_Module_ShoulderRAlpha.0"
+        "Shoulder_R": "DA_Module_ShoulderRAlpha.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Callisto.0"
       }
     },
     {
-      "code": "Q00101",
+      "code": "YKjH8k052",
       "build": {
-        "chassis": "DA_Module_ChassisNorna.2",
-        "torso": "DA_Module_TorsoNorna.0",
-        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Coriolis.0",
-        "Shoulder_R": "DA_Module_ShoulderRNorna.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Coriolis.0"
-      }
-    },
-    {
-      "code": "Q0020",
-      "build": {
-        "chassis": "DA_Module_ChassisNorna.2",
-        "torso": "DA_Module_TorsoNorna.0",
-        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0",
-        "Shoulder_R": "DA_Module_ShoulderRNorna.0"
-      }
-    },
-    {
-      "code": "BFVRHL25D",
-      "build": {
-        "chassis": "DA_Module_ChassisGaruda.2",
-        "torso": "DA_Module_TorsoHitcher.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicLancelot02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
-        "Shoulder_R": "DA_Module_ShoulderKernel.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0",
-        "Ability": "DA_Module_Ability_ArmorShield.1",
-        "UltAbility": "DA_Module_Ability_IronVeil.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_ION.0"
-      }
-    },
-    {
-      "code": "jISWI52",
-      "build": {
-        "chassis": "DA_Module_ChassisMercury.2",
-        "torso": "DA_Module_TorsoKumo.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari01.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicScorpion01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scourge.0",
-        "Ability": "DA_Module_Ability_BlockingField.1",
-        "UltAbility": "DA_Module_Ability_Dazzle.1"
-      }
-    },
-    {
-      "code": "d60QAg0E25",
-      "build": {
-        "chassis": "DA_Module_ChassisTyphon.2",
-        "torso": "DA_Module_TorsoCyclops.1",
-        "Shoulder_L": "DA_Module_ShoulderRavana.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
-        "Shoulder_R": "DA_Module_ShoulderCerberus01.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
-        "Ability": "DA_Module_Ability_ArmorShield.1",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
-      }
-    },
-    {
-      "code": "7aMNMIG06",
-      "build": {
-        "chassis": "DA_Module_ChassisCyclops.2",
-        "torso": "DA_Module_TorsoVityaz.1",
-        "Shoulder_L": "DA_Module_ShoulderNipper.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
-        "Shoulder_R": "DA_Module_ShoulderKumo.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_MLx2.0",
-        "UltAbility": "DA_Module_Ability_MineField.1"
-      }
-    },
-    {
-      "code": "ENeJ00LB",
-      "build": {
-        "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoOrochi.1",
-        "Shoulder_L": "DA_Module_ShoulderVityaz02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
-        "Shoulder_R": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0",
-        "Ability": "DA_Module_Ability_Regeneration.1"
-      }
-    },
-    {
-      "code": "8P9X40PD45",
-      "build": {
-        "chassis": "DA_Module_ChassisDemeter.2",
-        "torso": "DA_Module_TorsoPursuer.1",
-        "Shoulder_L": "DA_Module_ShoulderFury.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
-        "Shoulder_R": "DA_Module_ShoulderBulgasari.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Tusk.0",
-        "Ability": "DA_Module_Ability_SmokeWall.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Glory.0"
-      }
-    },
-    {
-      "code": "EOM54dHG19M",
-      "build": {
-        "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoPhantom.1",
-        "Shoulder_L": "DA_Module_ShoulderNipper.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Glory.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Gimcoil.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicVortex.0",
-        "Ability": "DA_Module_Ability_AmmoGenerator.1",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_StickyGun.0"
-      }
-    },
-    {
-      "code": "VUYS08k05",
-      "build": {
-        "chassis": "DA_Module_ChassisRaven.2",
-        "torso": "DA_Module_TorsoRelicScorpion.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicTyr.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
+        "chassis": "DA_Module_ChassisRelicScorpion.2",
+        "torso": "DA_Module_TorsoLoki.1",
+        "Shoulder_L": "DA_Module_ShoulderMercury.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
         "Shoulder_R": "DA_Module_ShoulderFenrir.0",
         "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Toccata.0",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
+        "UltAbility": "DA_Module_Ability_IronVeil.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Breacher.0"
       }
     },
     {
-      "code": "O3D0FTB5",
+      "code": "D0002",
       "build": {
-        "chassis": "DA_Module_ChassisMesa.2",
-        "torso": "DA_Module_TorsoArtemis.1",
-        "Shoulder_L": "DA_Module_ShoulderHeike.0",
-        "Shoulder_R": "DA_Module_ShoulderHitcher.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Ability": "DA_Module_Ability_Regeneration.1",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
+        "chassis": "DA_Module_ChassisGrim.1",
+        "torso": "DA_Module_TorsoGrim.0",
+        "Shoulder_L": "DA_Module_ShoulderLGrim.0",
+        "Shoulder_R": "DA_Module_ShoulderRGrim.0",
+        "Torso_Weapon_0": "DA_Module_Weapon_Katzbalger.0"
       }
     },
     {
-      "code": "MAJ02e0011",
+      "code": "gEGBJ0238",
       "build": {
-        "chassis": "DA_Module_ChassisLoki.2",
-        "torso": "DA_Module_TorsoGaruda.1",
-        "Shoulder_L": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz02.0",
-        "Ability": "DA_Module_Ability_AmmoGenerator.1",
-        "UltAbility": "DA_Module_Ability_CounterAttack.1"
-      }
-    },
-    {
-      "code": "EK4CE8E33O",
-      "build": {
-        "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoLoki.1",
-        "Shoulder_L": "DA_Module_ShoulderBulgasari.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Punisher.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
-        "Shoulder_R": "DA_Module_ShoulderFenrir.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Incinerator.0",
+        "chassis": "DA_Module_ChassisWyrm.2",
+        "torso": "DA_Module_TorsoHelios.1",
+        "Shoulder_L": "DA_Module_ShoulderInquisitor.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Hefty.0",
+        "Shoulder_R": "DA_Module_ShoulderLancelot.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
         "Ability": "DA_Module_Ability_Atrophy.1",
-        "UltAbility": "DA_Module_Ability_Homing.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Toxin.0"
+        "UltAbility": "DA_Module_Ability_Spotlight.1"
       }
     },
     {
-      "code": "Q00201",
+      "code": "e311EL",
       "build": {
-        "chassis": "DA_Module_ChassisNorna.2",
-        "torso": "DA_Module_TorsoNorna.0",
-        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0",
-        "Shoulder_R": "DA_Module_ShoulderRNorna.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Coriolis.0"
+        "chassis": "DA_Module_ChassisTyr.2",
+        "torso": "DA_Module_TorsoArtemis.1",
+        "Shoulder_L": "DA_Module_ShoulderAngler.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
+        "Shoulder_R": "DA_Module_ShoulderHelios.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0"
+      }
+    },
+    {
+      "code": "gR8ES6B",
+      "build": {
+        "chassis": "DA_Module_ChassisWyrm.2",
+        "torso": "DA_Module_TorsoRaven.1",
+        "Shoulder_L": "DA_Module_ShoulderFenrir.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Incinerator.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari01.0",
+        "Ability": "DA_Module_Ability_DashBlinkedVisible.1",
+        "UltAbility": "DA_Module_Ability_Umbrella.1"
+      }
+    },
+    {
+      "code": "LQO0GmC14",
+      "build": {
+        "chassis": "DA_Module_ChassisLancelot.2",
+        "torso": "DA_Module_TorsoRavana.1",
+        "Shoulder_L": "DA_Module_ShoulderPhantom.0",
+        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
+        "Ability": "DA_Module_Ability_Repulsor.1",
+        "UltAbility": "DA_Module_Ability_CounterAttack.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Gimcoil.0"
       }
     },
     {
@@ -1417,54 +1438,51 @@
       }
     },
     {
-      "code": "KP8fHA79",
+      "code": "KP8neM009",
       "build": {
         "chassis": "DA_Module_ChassisKumo.2",
         "torso": "DA_Module_TorsoPursuer.1",
         "Shoulder_L": "DA_Module_ShoulderFenrir.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Twinflare.0",
-        "Shoulder_R": "DA_Module_ShoulderKernel.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
-        "Ability": "DA_Module_Ability_FuelReserve.1",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicDragoon.0",
+        "Shoulder_R": "DA_Module_ShoulderVityaz02.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
         "UltAbility": "DA_Module_Ability_SupplySurge.1"
       }
     },
     {
-      "code": "88UN2H0C7N",
+      "code": "88UNk01BC",
       "build": {
         "chassis": "DA_Module_ChassisDemeter.2",
         "torso": "DA_Module_TorsoFenrir.1",
         "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
-        "Shoulder_R": "DA_Module_ShoulderAres.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Ability": "DA_Module_Ability_Repulsor.1",
-        "UltAbility": "DA_Module_Ability_RegenerationFull.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Pyre.0"
+        "Shoulder_R": "DA_Module_ShoulderRelicSiren.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1",
+        "UltAbility": "DA_Module_Ability_Umbrella.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Horde.0"
       }
     },
     {
-      "code": "b55HCB59",
+      "code": "Mb50B7B59A",
       "build": {
-        "chassis": "DA_Module_ChassisSiren.2",
-        "torso": "DA_Module_TorsoBulwark.1",
+        "chassis": "DA_Module_ChassisLoki.2",
+        "torso": "DA_Module_TorsoWyrm.1",
         "Shoulder_L": "DA_Module_ShoulderBulwark.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
-        "Shoulder_R": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
+        "Shoulder_R": "DA_Module_ShoulderGriffin.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Pinata.0",
         "Ability": "DA_Module_Ability_BlockingField.1",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1"
+        "UltAbility": "DA_Module_Ability_SupplySurge.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0"
       }
     },
     {
-      "code": "T9TZ0eLP2",
+      "code": "SZ90b0P2",
       "build": {
-        "chassis": "DA_Module_ChassisPursuer.2",
-        "torso": "DA_Module_TorsoFury.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_L": "DA_Module_ShoulderScorpion.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz02.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
+        "chassis": "DA_Module_ChassisPhantom.2",
+        "torso": "DA_Module_TorsoTyr.1",
+        "Shoulder_L": "DA_Module_ShoulderFury.0",
+        "Shoulder_R": "DA_Module_ShoulderTyphon.0",
         "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Tusk.0",
         "Ability": "DA_Module_Ability_ArmorShield.1"
       }
@@ -1497,73 +1515,73 @@
       }
     },
     {
-      "code": "1B80c02D1",
+      "code": "1Bk0L705",
       "build": {
         "chassis": "DA_Module_ChassisAnansi.2",
         "torso": "DA_Module_TorsoGriffin.1",
-        "Shoulder_L": "DA_Module_ShoulderFenrir.0",
-        "Shoulder_R": "DA_Module_ShoulderTyr.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
-        "Ability": "DA_Module_Ability_SmokeWall.1",
-        "UltAbility": "DA_Module_Ability_CounterAttack.1"
+        "Shoulder_L": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_R": "DA_Module_ShoulderMesa.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
       }
     },
     {
-      "code": "c0010",
+      "code": "O3cN04FKB8",
       "build": {
-        "chassis": "DA_Module_ChassisSpire.2",
-        "torso": "DA_Module_TorsoSpire.0",
-        "Shoulder_L": "DA_Module_ShoulderLSpire.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Cascade.0",
-        "Shoulder_R": "DA_Module_ShoulderRSpire.0"
-      }
-    },
-    {
-      "code": "McdMST1906",
-      "build": {
-        "chassis": "DA_Module_ChassisLoki.2",
-        "torso": "DA_Module_TorsoCerberus.1",
-        "Shoulder_L": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Anvil.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Noricum.0",
-        "UltAbility": "DA_Module_Ability_MineField.1"
-      }
-    },
-    {
-      "code": "1M10d1QE8",
-      "build": {
-        "chassis": "DA_Module_ChassisAnansi.2",
-        "torso": "DA_Module_TorsoNipper.1",
-        "Shoulder_L": "DA_Module_ShoulderAngler.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Velite.0",
-        "Ability": "DA_Module_Ability_SpeedBoost.1",
+        "chassis": "DA_Module_ChassisMesa.2",
+        "torso": "DA_Module_TorsoArtemis.1",
+        "Shoulder_L": "DA_Module_ShoulderTyr.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
+        "Shoulder_R": "DA_Module_ShoulderBulgasari.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Shredder.0",
+        "Ability": "DA_Module_Ability_Regeneration.1",
         "UltAbility": "DA_Module_Ability_Spotlight.1"
       }
     },
     {
-      "code": "53YQ91422",
+      "code": "Q00201",
       "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoArtemis.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicTyr.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Noricum.0",
-        "Shoulder_R": "DA_Module_ShoulderAngler.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Gimcoil.0",
-        "Ability": "DA_Module_Ability_ArmorShield.1",
-        "UltAbility": "DA_Module_Ability_Dazzle.1"
+        "chassis": "DA_Module_ChassisNorna.2",
+        "torso": "DA_Module_TorsoNorna.0",
+        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0",
+        "Shoulder_R": "DA_Module_ShoulderRNorna.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Coriolis.0"
       }
     },
     {
-      "code": "U29fI133",
+      "code": "M60M0NfL98",
+      "build": {
+        "chassis": "DA_Module_ChassisLoki.2",
+        "torso": "DA_Module_TorsoCyclops.1",
+        "Shoulder_L": "DA_Module_ShoulderNipper.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Stormpike.0",
+        "Shoulder_R": "DA_Module_ShoulderWyrm.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0",
+        "Ability": "DA_Module_Ability_Grounded.1",
+        "UltAbility": "DA_Module_Ability_Spotlight.1"
+      }
+    },
+    {
+      "code": "U53DSG0E6",
       "build": {
         "chassis": "DA_Module_ChassisRavana.2",
-        "torso": "DA_Module_TorsoAres.1",
+        "torso": "DA_Module_TorsoBulwark.1",
+        "Shoulder_L": "DA_Module_ShoulderArtemis.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Railgun.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Anvil.0",
+        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1",
+        "UltAbility": "DA_Module_Ability_MineField.1"
+      }
+    },
+    {
+      "code": "M639fI133",
+      "build": {
+        "chassis": "DA_Module_ChassisLoki.2",
+        "torso": "DA_Module_TorsoCyclops.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Breacher.0",
         "Shoulder_L": "DA_Module_ShoulderFury.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Twinflare.0",
         "Shoulder_R": "DA_Module_ShoulderKumo.0",
@@ -1668,81 +1686,89 @@
       }
     },
     {
-      "code": "PR6dT0E05",
+      "code": "kPRNFA06E9",
       "build": {
-        "chassis": "DA_Module_ChassisNipper.2",
-        "torso": "DA_Module_TorsoRaven.1",
-        "Shoulder_L": "DA_Module_ShoulderCyclops.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Trident.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
-      }
-    },
-    {
-      "code": "W7NfML203B",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicBulgasari.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderOrochi.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Twinflare.0",
-        "Shoulder_R": "DA_Module_ShoulderNipper.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
-        "UltAbility": "DA_Module_Ability_Homing.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Pinata.0"
-      }
-    },
-    {
-      "code": "IOe02h76",
-      "build": {
-        "chassis": "DA_Module_ChassisInquisitor.2",
-        "torso": "DA_Module_TorsoPhantom.1",
-        "Shoulder_L": "DA_Module_ShoulderVityaz02.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
-        "Shoulder_R": "DA_Module_ShoulderCerberus02.1",
-        "Ability": "DA_Module_Ability_FuelReserve.1",
-        "UltAbility": "DA_Module_Ability_MineField.1"
-      }
-    },
-    {
-      "code": "7dM0DT0M09",
-      "build": {
-        "chassis": "DA_Module_ChassisCyclops.2",
-        "torso": "DA_Module_TorsoRelicFenrir.1",
-        "Shoulder_L": "DA_Module_ShoulderNipper.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Railgun.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "chassis": "DA_Module_ChassisRelicSiren.2",
+        "torso": "DA_Module_TorsoPursuer.1",
+        "Shoulder_L": "DA_Module_ShoulderRaven.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_RelicPinata.0",
+        "Shoulder_R": "DA_Module_ShoulderGaruda.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Gozer.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1",
         "UltAbility": "DA_Module_Ability_SupplySurge.1"
       }
     },
     {
-      "code": "9DAH0VKCB",
+      "code": "N0020",
       "build": {
-        "chassis": "DA_Module_ChassisFenrir.2",
+        "chassis": "DA_Module_ChassisMatriarch.1",
+        "torso": "DA_Module_TorsoMatriarch.0",
+        "Shoulder_L": "DA_Module_ShoulderLMatriarch.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scrubber.0",
+        "Shoulder_R": "DA_Module_ShoulderRMatriarch.0"
+      }
+    },
+    {
+      "code": "GBkJOA15",
+      "build": {
+        "chassis": "DA_Module_ChassisHelios.2",
+        "torso": "DA_Module_TorsoGriffin.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
+        "Shoulder_R": "DA_Module_ShoulderPhantom.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
+      }
+    },
+    {
+      "code": "ODM00M0DBB",
+      "build": {
+        "chassis": "DA_Module_ChassisMesa.2",
         "torso": "DA_Module_TorsoHeike.1",
-        "Shoulder_L": "DA_Module_ShoulderGaruda.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicLancelot02.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
-        "Ability": "DA_Module_Ability_Repulsor.1",
+        "Shoulder_L": "DA_Module_ShoulderNipper.0",
+        "Shoulder_R": "DA_Module_ShoulderNipper.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Railgun.0",
+        "Ability": "DA_Module_Ability_Regeneration.1",
         "UltAbility": "DA_Module_Ability_Umbrella.1"
       }
     },
     {
-      "code": "7QGMeB5C5D",
+      "code": "4RY50D",
       "build": {
-        "chassis": "DA_Module_ChassisCyclops.2",
-        "torso": "DA_Module_TorsoRavana.1",
-        "Shoulder_L": "DA_Module_ShoulderInquisitor.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Punisher.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz02.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Glory.0",
+        "chassis": "DA_Module_ChassisArtemis.2",
+        "torso": "DA_Module_TorsoRaven.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicTyr.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Glory.0",
+        "Shoulder_R": "DA_Module_ShoulderHeike.0"
+      }
+    },
+    {
+      "code": "VMdNM7SD3",
+      "build": {
+        "chassis": "DA_Module_ChassisRaven.2",
+        "torso": "DA_Module_TorsoNipper.1",
+        "Shoulder_L": "DA_Module_ShoulderVityaz01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R": "DA_Module_ShoulderDemeter.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
+        "Ability": "DA_Module_Ability_SmokeWall.1",
+        "UltAbility": "DA_Module_Ability_Homing.1"
+      }
+    },
+    {
+      "code": "LeWIi0C5P",
+      "build": {
+        "chassis": "DA_Module_ChassisLancelot.2",
+        "torso": "DA_Module_TorsoMercury.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicScorpion01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scourge.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicFenrir.0",
         "Ability": "DA_Module_Ability_Repulsor.1",
         "UltAbility": "DA_Module_Ability_IronVeil.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Railgun.0"
+        "Torso_Weapon_0": "DA_Module_Weapon_RelicOrkan.0"
       }
     },
     {
@@ -1773,294 +1799,285 @@
       }
     },
     {
-      "code": "207RUMAB",
+      "code": "207Rk765",
       "build": {
         "chassis": "DA_Module_ChassisAngler.2",
         "torso": "DA_Module_TorsoAnansi.1",
         "Shoulder_L": "DA_Module_ShoulderDemeter.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicLancelot01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
-        "Ability": "DA_Module_Ability_KineticPulse.1",
-        "UltAbility": "DA_Module_Ability_Umbrella.1"
+        "Shoulder_R": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Gimcoil.0",
+        "Ability": "DA_Module_Ability_DashBlinkedVisible.1",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
       }
     },
     {
-      "code": "VEARPW603",
+      "code": "gVEaZ393",
       "build": {
-        "chassis": "DA_Module_ChassisRaven.2",
-        "torso": "DA_Module_TorsoHelios.1",
-        "Shoulder_L": "DA_Module_ShoulderGaruda.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Tusk.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicScorpion01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Gozer.0",
+        "chassis": "DA_Module_ChassisWyrm.2",
+        "torso": "DA_Module_TorsoRelicTyr.1",
+        "Shoulder_L": "DA_Module_ShoulderHelios.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Thunder.0",
+        "Shoulder_R": "DA_Module_ShoulderScorpion.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Buckshot.0",
+        "Ability": "DA_Module_Ability_Grounded.1",
         "UltAbility": "DA_Module_Ability_Homing.1"
       }
     },
     {
-      "code": "XQcFDG008D",
+      "code": "1fAHMDi17",
       "build": {
-        "chassis": "DA_Module_ChassisRelicLancelot.2",
-        "torso": "DA_Module_TorsoRavana.1",
-        "Shoulder_L": "DA_Module_ShoulderTyr.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Railgun.0",
-        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
-        "UltAbility": "DA_Module_Ability_Spotlight.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Railgun.0"
-      }
-    },
-    {
-      "code": "5bPHT0987C",
-      "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoWyrm.1",
-        "Shoulder_L": "DA_Module_ShoulderPursuer.0",
+        "chassis": "DA_Module_ChassisAnansi.2",
+        "torso": "DA_Module_TorsoRelicSiren.1",
+        "Shoulder_L": "DA_Module_ShoulderGaruda.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Noricum.0",
-        "Ability": "DA_Module_Ability_GhostTurret.1",
-        "UltAbility": "DA_Module_Ability_RegenerationFull.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Horde.0"
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R": "DA_Module_ShoulderHeike.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Zenit.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1",
+        "UltAbility": "DA_Module_Ability_RegenerationFull.1"
       }
     },
     {
-      "code": "EYN0c53A9",
+      "code": "Sa3Q0b8F05",
       "build": {
-        "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoTyphon.1",
-        "Shoulder_L": "DA_Module_ShoulderOrochi.0",
-        "Shoulder_R": "DA_Module_ShoulderTyr.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Glory.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Buckshot.0",
-        "Ability": "DA_Module_Ability_KineticPulse.1",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1"
+        "chassis": "DA_Module_ChassisPhantom.2",
+        "torso": "DA_Module_TorsoVityaz.1",
+        "Shoulder_L": "DA_Module_ShoulderArtemis.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
+        "Shoulder_R": "DA_Module_ShoulderTyphon.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicPinata.0",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
       }
     },
     {
-      "code": "5GU4I0319",
+      "code": "WVZGG03A",
       "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoInquisitor.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Gimcoil.0",
-        "Shoulder_R": "DA_Module_ShoulderKumo.0",
+        "chassis": "DA_Module_ChassisRelicBulgasari.2",
+        "torso": "DA_Module_TorsoRelicTyr.1",
+        "Shoulder_L": "DA_Module_ShoulderScorpion.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicVortex.0",
+        "Shoulder_R": "DA_Module_ShoulderInquisitor.0",
         "Ability": "DA_Module_Ability_Atrophy.1",
-        "UltAbility": "DA_Module_Ability_CounterAttack.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Gozer.0"
+        "UltAbility": "DA_Module_Ability_TensionLink.1"
       }
     },
     {
-      "code": "bZC0PPC8",
+      "code": "9T4GEZ0E",
       "build": {
-        "chassis": "DA_Module_ChassisSiren.2",
-        "torso": "DA_Module_TorsoTyr.1",
-        "Shoulder_L": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_R": "DA_Module_ShoulderPursuer.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Tusk.0",
-        "Ability": "DA_Module_Ability_Repulsor.1",
-        "UltAbility": "DA_Module_Ability_Spotlight.1"
+        "chassis": "DA_Module_ChassisFenrir.2",
+        "torso": "DA_Module_TorsoRelicLancelot.1",
+        "Shoulder_L": "DA_Module_ShoulderBulgasari.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicVortex.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
+        "Shoulder_R": "DA_Module_ShoulderScorpion.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1"
       }
     },
     {
-      "code": "ZMLM0W51",
+      "code": "68gRJZ00Aj",
       "build": {
-        "chassis": "DA_Module_ChassisRelicTyr.2",
-        "torso": "DA_Module_TorsoNipper.1",
-        "Shoulder_L": "DA_Module_ShoulderMesa.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
-        "Shoulder_R": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
-        "Ability": "DA_Module_Ability_BlockingField.1",
-        "UltAbility": "DA_Module_Ability_CounterAttack.1"
+        "chassis": "DA_Module_ChassisBulwark.2",
+        "torso": "DA_Module_TorsoFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderCerberus01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Shocktrain.0",
+        "Shoulder_R": "DA_Module_ShoulderScorpion.0",
+        "UltAbility": "DA_Module_Ability_TensionLink.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Zeus.0"
       }
     },
     {
-      "code": "VMW34ECE4",
+      "code": "6UZPLM05",
       "build": {
-        "chassis": "DA_Module_ChassisRaven.2",
-        "torso": "DA_Module_TorsoNipper.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicScorpion01.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Buckshot.0",
-        "Shoulder_R": "DA_Module_ShoulderBulgasari.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicOrkan.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Punisher.0",
-        "Ability": "DA_Module_Ability_SpeedBoost.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1"
+        "chassis": "DA_Module_ChassisBulwark.2",
+        "torso": "DA_Module_TorsoRelicScorpion.1",
+        "Shoulder_L": "DA_Module_ShoulderScorpion.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Tusk.0",
+        "Shoulder_R": "DA_Module_ShoulderMesa.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_StickyGun.0",
+        "UltAbility": "DA_Module_Ability_IronVeil.1"
       }
     },
     {
-      "code": "ICUQMK078k",
+      "code": "HE0XL076",
       "build": {
-        "chassis": "DA_Module_ChassisInquisitor.2",
-        "torso": "DA_Module_TorsoHarpy.1",
+        "chassis": "DA_Module_ChassisHitcher.2",
+        "torso": "DA_Module_TorsoHelios.1",
+        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
+        "Shoulder_R": "DA_Module_ShoulderMesa.0",
+        "Ability": "DA_Module_Ability_FuelReserve.1",
+        "UltAbility": "DA_Module_Ability_MineField.1"
+      }
+    },
+    {
+      "code": "O9DUQMK078",
+      "build": {
+        "chassis": "DA_Module_ChassisMesa.2",
+        "torso": "DA_Module_TorsoFury.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_ION.0",
         "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
         "Shoulder_R": "DA_Module_ShoulderNipper.0",
         "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shredder.0",
         "Ability": "DA_Module_Ability_FuelReserve.1",
-        "UltAbility": "DA_Module_Ability_Spotlight.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Toccata.0"
-      }
-    },
-    {
-      "code": "N00202",
-      "build": {
-        "chassis": "DA_Module_ChassisMatriarch.1",
-        "torso": "DA_Module_TorsoMatriarch.0",
-        "Shoulder_L": "DA_Module_ShoulderLMatriarch.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scrubber.0",
-        "Shoulder_R": "DA_Module_ShoulderRMatriarch.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scrubber.0"
-      }
-    },
-    {
-      "code": "I7S9GF8M",
-      "build": {
-        "chassis": "DA_Module_ChassisInquisitor.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari01.0",
-        "Shoulder_R": "DA_Module_ShoulderFury.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_MLx2.0",
-        "Ability": "DA_Module_Ability_HeatSeeker.1",
-        "UltAbility": "DA_Module_Ability_Spotlight.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_StickyGun.0"
-      }
-    },
-    {
-      "code": "OOTJ8h561",
-      "build": {
-        "chassis": "DA_Module_ChassisMesa.2",
-        "torso": "DA_Module_TorsoPhantom.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Locust.0",
-        "Shoulder_R": "DA_Module_ShoulderCerberus02.1",
-        "Ability": "DA_Module_Ability_BlockingField.1",
-        "UltAbility": "DA_Module_Ability_MineField.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Bisector.0"
-      }
-    },
-    {
-      "code": "5UK8RJE06",
-      "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoRelicScorpion.1",
-        "Shoulder_L": "DA_Module_ShoulderLoki.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
-        "Shoulder_R": "DA_Module_ShoulderRaven.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
-        "UltAbility": "DA_Module_Ability_MineField.1"
-      }
-    },
-    {
-      "code": "B7BC020504",
-      "build": {
-        "chassis": "DA_Module_ChassisGaruda.2",
-        "torso": "DA_Module_TorsoDemeter.1",
-        "Shoulder_L": "DA_Module_ShoulderGriffin.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Punisher.0",
-        "Shoulder_R": "DA_Module_ShoulderAres.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Glory.0",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1"
-      }
-    },
-    {
-      "code": "TC0eQ0071",
-      "build": {
-        "chassis": "DA_Module_ChassisPursuer.2",
-        "torso": "DA_Module_TorsoHarpy.1",
-        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Tusk.0",
-        "Shoulder_R": "DA_Module_ShoulderRavana.0",
-        "UltAbility": "DA_Module_Ability_RegenerationFull.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Aftershock.0"
-      }
-    },
-    {
-      "code": "RDO2d1N6B",
-      "build": {
-        "chassis": "DA_Module_ChassisOrochi.2",
-        "torso": "DA_Module_TorsoHeike.1",
-        "Shoulder_L": "DA_Module_ShoulderPhantom.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Breacher.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Stormpike.0",
-        "Ability": "DA_Module_Ability_DashBlinkedVisible.1",
-        "UltAbility": "DA_Module_Ability_Umbrella.1"
-      }
-    },
-    {
-      "code": "8cX0N6j03b",
-      "build": {
-        "chassis": "DA_Module_ChassisDemeter.2",
-        "torso": "DA_Module_TorsoCerberus.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicScorpion02.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Stormpike.0",
-        "Shoulder_R": "DA_Module_ShoulderCyclops.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Zeus.0",
-        "UltAbility": "DA_Module_Ability_Homing.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Toxin.0"
-      }
-    },
-    {
-      "code": "gKCH7N28F",
-      "build": {
-        "chassis": "DA_Module_ChassisWyrm.2",
-        "torso": "DA_Module_TorsoLoki.1",
-        "Shoulder_L": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_R": "DA_Module_ShoulderDemeter.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Stormpike.0",
-        "Ability": "DA_Module_Ability_ArmorShield.1",
-        "UltAbility": "DA_Module_Ability_Spotlight.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_RelicPinata.0"
-      }
-    },
-    {
-      "code": "ZL0GbWR88",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicTyr.2",
-        "torso": "DA_Module_TorsoMesa.1",
-        "Shoulder_L": "DA_Module_ShoulderInquisitor.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Toxin.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicScorpion01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
-        "Ability": "DA_Module_Ability_GhostTurret.1",
         "UltAbility": "DA_Module_Ability_Spotlight.1"
       }
     },
     {
-      "code": "Q00102",
-      "build": {
-        "chassis": "DA_Module_ChassisNorna.2",
-        "torso": "DA_Module_TorsoNorna.0",
-        "Shoulder_L": "DA_Module_ShoulderLNorna.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Coriolis.0",
-        "Shoulder_R": "DA_Module_ShoulderRNorna.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Skuld.0"
-      }
-    },
-    {
-      "code": "ERFV9J83",
+      "code": "EfjNRDNE08",
       "build": {
         "chassis": "DA_Module_ChassisHarpy.2",
-        "torso": "DA_Module_TorsoRaven.1",
-        "Shoulder_L": "DA_Module_ShoulderHitcher.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Shocktrain.0",
-        "Shoulder_R": "DA_Module_ShoulderFury.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
-        "Ability": "DA_Module_Ability_GhostTurret.1",
-        "UltAbility": "DA_Module_Ability_Homing.1"
+        "torso": "DA_Module_TorsoRelicSiren.1",
+        "Shoulder_L": "DA_Module_ShoulderMercury.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pyre.0",
+        "Shoulder_R": "DA_Module_ShoulderRaven.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Railgun.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Stormpike.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Glory.0"
       }
     },
     {
-      "code": "X5CHe2003",
+      "code": "S9GBB4h78",
       "build": {
-        "chassis": "DA_Module_ChassisRelicLancelot.2",
+        "chassis": "DA_Module_ChassisPhantom.2",
+        "torso": "DA_Module_TorsoFury.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_MLx2.0",
+        "Shoulder_L": "DA_Module_ShoulderGriffin.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Gimcoil.0",
+        "Shoulder_R": "DA_Module_ShoulderCerberus02.1",
+        "Ability": "DA_Module_Ability_FuelReserve.1",
+        "UltAbility": "DA_Module_Ability_Spotlight.1"
+      }
+    },
+    {
+      "code": "adEXJB104S",
+      "build": {
+        "chassis": "DA_Module_ChassisScorpion.2",
+        "torso": "DA_Module_TorsoRelicFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderHelios.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
+        "Shoulder_R": "DA_Module_ShoulderLancelot.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Bisector.0",
+        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_RelicVortex.0"
+      }
+    },
+    {
+      "code": "3a29BB0C01",
+      "build": {
+        "chassis": "DA_Module_ChassisAres.2",
+        "torso": "DA_Module_TorsoVityaz.1",
+        "Shoulder_L": "DA_Module_ShoulderAres.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Pinata.0",
+        "Shoulder_R": "DA_Module_ShoulderGriffin.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Punisher.0",
+        "UltAbility": "DA_Module_Ability_CounterAttack.1"
+      }
+    },
+    {
+      "code": "OY00c70E",
+      "build": {
+        "chassis": "DA_Module_ChassisMesa.2",
+        "torso": "DA_Module_TorsoTyphon.1",
+        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
+        "Shoulder_R": "DA_Module_ShoulderTyr.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1"
+      }
+    },
+    {
+      "code": "dQ48EO1719",
+      "build": {
+        "chassis": "DA_Module_ChassisTyphon.2",
+        "torso": "DA_Module_TorsoRavana.1",
+        "Shoulder_L": "DA_Module_ShoulderBulgasari.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_RelicOrkan.0",
+        "Shoulder_R": "DA_Module_ShoulderPhantom.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
+        "Ability": "DA_Module_Ability_FuelReserve.1",
+        "UltAbility": "DA_Module_Ability_CounterAttack.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Noricum.0"
+      }
+    },
+    {
+      "code": "1bMRFf052j",
+      "build": {
+        "chassis": "DA_Module_ChassisAnansi.2",
+        "torso": "DA_Module_TorsoWyrm.1",
+        "Shoulder_L": "DA_Module_ShoulderNipper.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_RelicPinata.0",
+        "Shoulder_R": "DA_Module_ShoulderWyrm.0",
+        "Ability": "DA_Module_Ability_BlockingField.1",
+        "UltAbility": "DA_Module_Ability_Dazzle.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Zeus.0"
+      }
+    },
+    {
+      "code": "9dg0MKH908",
+      "build": {
+        "chassis": "DA_Module_ChassisFenrir.2",
+        "torso": "DA_Module_TorsoRelicFenrir.1",
+        "Shoulder_L": "DA_Module_ShoulderCerberus01.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Shoulder_R": "DA_Module_ShoulderLoki.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
+        "Ability": "DA_Module_Ability_Grounded.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Glory.0"
+      }
+    },
+    {
+      "code": "WSU0ZE26S",
+      "build": {
+        "chassis": "DA_Module_ChassisRelicBulgasari.2",
+        "torso": "DA_Module_TorsoRelicBulgasari.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
+        "Shoulder_R": "DA_Module_ShoulderScorpion.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicOrkan.0",
+        "Ability": "DA_Module_Ability_ArmorShield.1",
+        "UltAbility": "DA_Module_Ability_MineField.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Anvil.0"
+      }
+    },
+    {
+      "code": "ETFR11D4H",
+      "build": {
+        "chassis": "DA_Module_ChassisHarpy.2",
+        "torso": "DA_Module_TorsoRelicLancelot.1",
+        "Shoulder_L": "DA_Module_ShoulderHitcher.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicThunder.0",
+        "Shoulder_R": "DA_Module_ShoulderAngler.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Bisector.0",
+        "Ability": "DA_Module_Ability_SmokeWall.1",
+        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Noricum.0"
+      }
+    },
+    {
+      "code": "UU9JNd39",
+      "build": {
+        "chassis": "DA_Module_ChassisRavana.2",
+        "torso": "DA_Module_TorsoRelicScorpion.1",
+        "Shoulder_L": "DA_Module_ShoulderFury.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
+        "Shoulder_R": "DA_Module_ShoulderOrochi.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Trident.0",
+        "Ability": "DA_Module_Ability_Atrophy.1",
+        "UltAbility": "DA_Module_Ability_SupplySurge.1"
+      }
+    },
+    {
+      "code": "h5CHe2003",
+      "build": {
+        "chassis": "DA_Module_ChassisCerberus.2",
         "torso": "DA_Module_TorsoBulwark.1",
         "Shoulder_L": "DA_Module_ShoulderHarpy.0",
         "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
@@ -2274,40 +2291,38 @@
       }
     },
     {
-      "code": "MZCRK9D2",
+      "code": "kMZ7T5M1",
       "build": {
-        "chassis": "DA_Module_ChassisLoki.2",
-        "torso": "DA_Module_TorsoTyr.1",
-        "Shoulder_L": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
-        "Shoulder_R": "DA_Module_ShoulderLoki.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
-        "Ability": "DA_Module_Ability_SmokeWall.1",
-        "UltAbility": "DA_Module_Ability_Dazzle.1"
+        "chassis": "DA_Module_ChassisRelicSiren.2",
+        "torso": "DA_Module_TorsoNipper.1",
+        "Shoulder_L": "DA_Module_ShoulderScorpion.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicBulgasari02.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Glory.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_StickyGun.0",
+        "Ability": "DA_Module_Ability_AmmoGenerator.1"
       }
     },
     {
-      "code": "gKJQ25J34C",
+      "code": "KJjL20034",
       "build": {
-        "chassis": "DA_Module_ChassisWyrm.2",
-        "torso": "DA_Module_TorsoLoki.1",
-        "Shoulder_L": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
-        "Shoulder_R": "DA_Module_ShoulderBulwark.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
+        "chassis": "DA_Module_ChassisKumo.2",
+        "torso": "DA_Module_TorsoLancelot.1",
+        "Shoulder_L": "DA_Module_ShoulderMercury.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pulsar.0",
+        "Shoulder_R": "DA_Module_ShoulderAres.0",
         "Ability": "DA_Module_Ability_Atrophy.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
+        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1"
       }
     },
     {
-      "code": "S5QRQ083",
+      "code": "WZM3IQ083",
       "build": {
-        "chassis": "DA_Module_ChassisPhantom.2",
-        "torso": "DA_Module_TorsoBulwark.1",
-        "Shoulder_L": "DA_Module_ShoulderRavana.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Vortex.0",
+        "chassis": "DA_Module_ChassisRelicBulgasari.2",
+        "torso": "DA_Module_TorsoTyr.1",
+        "Shoulder_L": "DA_Module_ShoulderNipper.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Buckshot.0",
+        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Scourge.0",
         "Shoulder_R": "DA_Module_ShoulderRavana.0",
         "Ability": "DA_Module_Ability_GhostTurret.1",
         "UltAbility": "DA_Module_Ability_Homing.1"
@@ -2405,158 +2420,127 @@
       }
     },
     {
-      "code": "j1TS0Q0499",
+      "code": "j1kD3D793Z",
       "build": {
         "chassis": "DA_Module_ChassisMercury.2",
         "torso": "DA_Module_TorsoAngler.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicBulgasari02.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Anvil.0",
-        "Shoulder_R": "DA_Module_ShoulderRavana.0",
-        "Ability": "DA_Module_Ability_BlastWave.1",
-        "UltAbility": "DA_Module_Ability_SupplySurge.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Gozer.0"
-      }
-    },
-    {
-      "code": "5Y060G87",
-      "build": {
-        "chassis": "DA_Module_ChassisBulgasari.2",
-        "torso": "DA_Module_TorsoTyphon.1",
-        "Shoulder_L": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Fowler.0",
-        "Shoulder_R": "DA_Module_ShoulderAnansi.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_MLx2.0",
-        "Ability": "DA_Module_Ability_GhostTurret.1",
-        "UltAbility": "DA_Module_Ability_RegenerationFull.1"
-      }
-    },
-    {
-      "code": "MPGBb7P98N",
-      "build": {
-        "chassis": "DA_Module_ChassisLoki.2",
-        "torso": "DA_Module_TorsoPursuer.1",
-        "Shoulder_L": "DA_Module_ShoulderInquisitor.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Hefty.0",
-        "Shoulder_R": "DA_Module_ShoulderTyphon.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_GrenadeLauncher.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Tusk.0",
+        "Shoulder_L": "DA_Module_ShoulderRelicSiren.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_ION.0",
+        "Shoulder_R": "DA_Module_ShoulderArtemis.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Railgun.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_GrenadeLauncher.0",
         "Ability": "DA_Module_Ability_Grounded.1",
-        "UltAbility": "DA_Module_Ability_Spotlight.1",
+        "UltAbility": "DA_Module_Ability_Homing.1",
         "Torso_Weapon_0": "DA_Module_Weapon_Stormpike.0"
       }
     },
     {
-      "code": "g8cHK9N55",
+      "code": "00002",
       "build": {
-        "chassis": "DA_Module_ChassisWyrm.2",
-        "torso": "DA_Module_TorsoFenrir.1",
-        "Shoulder_L": "DA_Module_ShoulderTyr.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Scatter.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Shredder.0",
-        "Shoulder_R": "DA_Module_ShoulderFury.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pyre.0",
-        "Ability": "DA_Module_Ability_BlockingField.1",
-        "UltAbility": "DA_Module_Ability_IronVeil.1"
+        "chassis": "DA_Module_ChassisAlpha.1",
+        "torso": "DA_Module_TorsoAlpha.0",
+        "Shoulder_L": "DA_Module_ShoulderLAlpha.0",
+        "Shoulder_R": "DA_Module_ShoulderRAlpha.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Callisto.0"
       }
     },
     {
-      "code": "UCcG5UQ6BQ",
+      "code": "hHNgO0AO212",
       "build": {
-        "chassis": "DA_Module_ChassisRavana.2",
-        "torso": "DA_Module_TorsoHarpy.1",
-        "Shoulder_L": "DA_Module_ShoulderTyr.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicVortex.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Glory.0",
-        "Shoulder_R": "DA_Module_ShoulderRelicLancelot01.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Velite.0",
-        "Ability": "DA_Module_Ability_DashBlinkedVisible.1",
-        "UltAbility": "DA_Module_Ability_Umbrella.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_RelicPinata.0"
-      }
-    },
-    {
-      "code": "bPiKhA49",
-      "build": {
-        "chassis": "DA_Module_ChassisSiren.2",
-        "torso": "DA_Module_TorsoPursuer.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicFenrir.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Pinata.0",
-        "Shoulder_R": "DA_Module_ShoulderCerberus02.1",
-        "Ability": "DA_Module_Ability_KineticPulse.1",
-        "UltAbility": "DA_Module_Ability_InfiniteAmmo.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Noricum.0"
-      }
-    },
-    {
-      "code": "WAW0cIHB6",
-      "build": {
-        "chassis": "DA_Module_ChassisRelicBulgasari.2",
-        "torso": "DA_Module_TorsoGaruda.1",
-        "Shoulder_L": "DA_Module_ShoulderRelicScorpion01.0",
-        "Shoulder_R": "DA_Module_ShoulderTyr.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Scourge.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Scatter.0",
-        "Ability": "DA_Module_Ability_Regeneration.1",
-        "UltAbility": "DA_Module_Ability_MineField.1"
-      }
-    },
-    {
-      "code": "GRJLQCF12",
-      "build": {
-        "chassis": "DA_Module_ChassisHelios.2",
-        "torso": "DA_Module_TorsoRaven.1",
-        "Shoulder_L": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Velite.0",
-        "Shoulder_R": "DA_Module_ShoulderHarpy.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicPinata.0",
+        "chassis": "DA_Module_ChassisCerberus.2",
+        "torso": "DA_Module_TorsoKernel.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Pyre.0",
+        "Shoulder_L": "DA_Module_ShoulderCerberus01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Toxin.0",
+        "Shoulder_R": "DA_Module_ShoulderGaruda.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Toxin.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Breacher.0",
         "Ability": "DA_Module_Ability_AmmoGenerator.1",
         "UltAbility": "DA_Module_Ability_Dazzle.1"
       }
     },
     {
-      "code": "G0DCd0C5",
-      "build": {
-        "chassis": "DA_Module_ChassisHelios.2",
-        "torso": "DA_Module_TorsoAnansi.1",
-        "Shoulder_L": "DA_Module_ShoulderHeike.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Horde.0",
-        "Shoulder_R": "DA_Module_ShoulderVityaz01.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Punisher.0",
-        "Ability": "DA_Module_Ability_BlockingField.1"
-      }
-    },
-    {
-      "code": "g116J8GEA8",
-      "build": {
-        "chassis": "DA_Module_ChassisWyrm.2",
-        "torso": "DA_Module_TorsoAngler.1",
-        "Shoulder_L": "DA_Module_ShoulderAngler.0",
-        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Gozer.0",
-        "Shoulder_R": "DA_Module_ShoulderLancelot.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Locust.0",
-        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_RelicVortex.0",
-        "Ability": "DA_Module_Ability_SpeedBoost.1",
-        "UltAbility": "DA_Module_Ability_TensionLink.1",
-        "Torso_Weapon_0": "DA_Module_Weapon_Glory.0"
-      }
-    },
-    {
-      "code": "i1B0CDP",
+      "code": "iSFng0HA0C",
       "build": {
         "chassis": "DA_Module_ChassisRelicFenrir.2",
-        "torso": "DA_Module_TorsoAngler.1",
-        "Shoulder_L": "DA_Module_ShoulderGriffin.0",
-        "Shoulder_L.Shoulder_Weapon_1": "DA_Module_Weapon_Punisher.0",
+        "torso": "DA_Module_TorsoRelicBulgasari.1",
+        "Shoulder_L": "DA_Module_ShoulderHitcher.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_RelicDragoon.0",
+        "Shoulder_R": "DA_Module_ShoulderCerberus01.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Scatter.0",
+        "Ability": "DA_Module_Ability_KineticPulse.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Punisher.0"
+      }
+    },
+    {
+      "code": "JWf91OE0G",
+      "build": {
+        "chassis": "DA_Module_ChassisKernel.2",
+        "torso": "DA_Module_TorsoScorpion.1",
+        "Shoulder_L": "DA_Module_ShoulderWyrm.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Gozer.0",
+        "Shoulder_R": "DA_Module_ShoulderAngler.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Toxin.0",
+        "Ability": "DA_Module_Ability_SpeedBoost.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_RelicVortex.0"
+      }
+    },
+    {
+      "code": "JS8JiNAAH",
+      "build": {
+        "chassis": "DA_Module_ChassisKernel.2",
+        "torso": "DA_Module_TorsoRelicBulgasari.1",
+        "Shoulder_L": "DA_Module_ShoulderFenrir.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Orkan.0",
+        "Shoulder_R": "DA_Module_ShoulderRelicFenrir.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Pyre.0",
+        "Ability": "DA_Module_Ability_KineticPulse.1",
+        "UltAbility": "DA_Module_Ability_TensionLink.1",
+        "Torso_Weapon_0": "DA_Module_Weapon_Scatter.0"
+      }
+    },
+    {
+      "code": "JaF0DBD9",
+      "build": {
+        "chassis": "DA_Module_ChassisKernel.2",
+        "torso": "DA_Module_TorsoVityaz.1",
+        "Shoulder_L": "DA_Module_ShoulderHitcher.0",
         "Shoulder_R": "DA_Module_ShoulderHeike.0",
-        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_RelicOrkan.0"
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Hefty.0",
+        "Ability": "DA_Module_Ability_SmokeWall.1",
+        "UltAbility": "DA_Module_Ability_SupplySurge.1"
+      }
+    },
+    {
+      "code": "WfU9RLQ52",
+      "build": {
+        "chassis": "DA_Module_ChassisRelicBulgasari.2",
+        "torso": "DA_Module_TorsoRelicSiren.1",
+        "Shoulder_L": "DA_Module_ShoulderRelicLancelot01.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Noricum.0",
+        "Shoulder_R": "DA_Module_ShoulderRaven.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Slugger.0",
+        "Shoulder_R.Shoulder_Weapon_1": "DA_Module_Weapon_Velite.0",
+        "Ability": "DA_Module_Ability_BlockingField.1",
+        "UltAbility": "DA_Module_Ability_Dazzle.1"
+      }
+    },
+    {
+      "code": "c00101",
+      "build": {
+        "chassis": "DA_Module_ChassisSpire.2",
+        "torso": "DA_Module_TorsoSpire.0",
+        "Shoulder_L": "DA_Module_ShoulderLSpire.0",
+        "Shoulder_L.Shoulder_Weapon_0": "DA_Module_Weapon_Cascade.0",
+        "Shoulder_R": "DA_Module_ShoulderRSpire.0",
+        "Shoulder_R.Shoulder_Weapon_0": "DA_Module_Weapon_Cascade.0"
       }
     }
   ],
   "encode_errors": [],
   "decode_errors": [
     {
-      "code": "k",
+      "code": "l",
       "error": "TooNew"
     }
   ]
