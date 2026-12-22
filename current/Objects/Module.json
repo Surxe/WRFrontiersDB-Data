@@ -14448,6 +14448,229 @@
         "module_group_ref": "OBJID_ModuleGroup::non-titan-chassis",
         "virtual_bot_ref": "OBJID_VirtualBot::relic-scorpion"
     },
+    "DA_Module_ChassisRelicSiren.2": {
+        "id": "DA_Module_ChassisRelicSiren.2",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ChassisRelicSiren",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicSiren_Chassis.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "LegsArmor": 56000.0,
+                "MaxSpeed": 3000.0,
+                "FuelCapacity": 16.0,
+                "HullShare": 6050.0,
+                "PrimaryArmor": 56000.0
+            },
+            "levels": {
+                "constants": {
+                    "LoadCapacity": 48.0,
+                    "EnergyCapacity": 37.0,
+                    "ID": "BP_Module_RelicSiren_Chassis",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 0.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl1_scrap2"
+                        ],
+                        "LegsArmor": 52600.0,
+                        "MaxSpeed": 2027.7778,
+                        "Mobility": 61.0,
+                        "FuelCapacity": 23.0,
+                        "PelvisArmor": 56600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl2_scrap2"
+                        ],
+                        "LegsArmor": 56800.0,
+                        "MaxSpeed": 2027.7778,
+                        "Mobility": 61.0,
+                        "FuelCapacity": 23.0,
+                        "PelvisArmor": 61100.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl3_scrap2"
+                        ],
+                        "LegsArmor": 56800.0,
+                        "MaxSpeed": 2027.7778,
+                        "Mobility": 61.0,
+                        "FuelCapacity": 26.0,
+                        "PelvisArmor": 61100.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl4_scrap2"
+                        ],
+                        "LegsArmor": 56800.0,
+                        "MaxSpeed": 2138.889,
+                        "Mobility": 61.0,
+                        "FuelCapacity": 26.0,
+                        "PelvisArmor": 61100.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl5_scrap2"
+                        ],
+                        "LegsArmor": 56800.0,
+                        "MaxSpeed": 2138.889,
+                        "Mobility": 64.0,
+                        "FuelCapacity": 26.0,
+                        "PelvisArmor": 61100.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl6_scrap2"
+                        ],
+                        "LegsArmor": 60300.0,
+                        "MaxSpeed": 2138.889,
+                        "Mobility": 64.0,
+                        "FuelCapacity": 26.0,
+                        "PelvisArmor": 64800.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl7_scrap2"
+                        ],
+                        "LegsArmor": 60300.0,
+                        "MaxSpeed": 2138.889,
+                        "Mobility": 64.0,
+                        "FuelCapacity": 28.0,
+                        "PelvisArmor": 64800.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl8_scrap2"
+                        ],
+                        "LegsArmor": 60300.0,
+                        "MaxSpeed": 2222.2222,
+                        "Mobility": 64.0,
+                        "FuelCapacity": 28.0,
+                        "PelvisArmor": 64800.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl9_scrap2"
+                        ],
+                        "LegsArmor": 60300.0,
+                        "MaxSpeed": 2222.2222,
+                        "Mobility": 67.0,
+                        "FuelCapacity": 28.0,
+                        "PelvisArmor": 64800.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl10_scrap2"
+                        ],
+                        "LegsArmor": 63200.0,
+                        "MaxSpeed": 2222.2222,
+                        "Mobility": 67.0,
+                        "FuelCapacity": 28.0,
+                        "PelvisArmor": 68000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl11_scrap2"
+                        ],
+                        "LegsArmor": 63200.0,
+                        "MaxSpeed": 2222.2222,
+                        "Mobility": 67.0,
+                        "FuelCapacity": 30.0,
+                        "PelvisArmor": 68000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl12_scrap2"
+                        ],
+                        "LegsArmor": 63200.0,
+                        "MaxSpeed": 2277.7778,
+                        "Mobility": 67.0,
+                        "FuelCapacity": 30.0,
+                        "PelvisArmor": 68000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ChassisRelicSiren.2_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ChassisRelicSiren.2_lvl13_scrap2"
+                        ],
+                        "LegsArmor": 63200.0,
+                        "MaxSpeed": 2277.7778,
+                        "Mobility": 69.0,
+                        "FuelCapacity": 30.0,
+                        "PelvisArmor": 68000.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicSiren_Chassis"
+        },
+        "abilities_scalars": [
+            {},
+            {
+                "default_scalars": {
+                    "ChargeRegenDuration": 20.0
+                }
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_RelicSiren_Chassis",
+            "TableNamespace": "Component_name",
+            "en": "Relic Siren"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_FortEvo.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Tactician.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Chassis.0",
+        "sockets": [
+            {
+                "name": "Root",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Torso.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-chassis",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-siren"
+    },
     "DA_Module_ChassisRelicTyr.2": {
         "id": "DA_Module_ChassisRelicTyr.2",
         "production_status": "Ready",
@@ -32399,6 +32622,246 @@
         "virtual_bot_ref": "OBJID_VirtualBot::relic-scorpion",
         "shoulder_side": "R"
     },
+    "DA_Module_ShoulderRelicSiren.0": {
+        "id": "DA_Module_ShoulderRelicSiren.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_ShoulderRelicSiren",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicSiren_ShoulderL.0",
+                "mount": "Left"
+            },
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicSiren_ShoulderR.0",
+                "mount": "Right"
+            }
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_RelicSiren_ShoulderL",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 11.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl1_scrap2"
+                        ],
+                        "ShieldAmount": 14300.0,
+                        "ShieldRegeneration": 2300.0,
+                        "ShieldDelayReduction": 0.16,
+                        "Armor": 45500.0,
+                        "RechargeDelay": 8.4,
+                        "RechargeTime": 6.217391304347826,
+                        "DelayAndRechargeTotal": 14.617391304347827
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl2_scrap2"
+                        ],
+                        "ShieldAmount": 14600.0,
+                        "ShieldRegeneration": 2350.0,
+                        "ShieldDelayReduction": 0.16,
+                        "Armor": 47300.0,
+                        "RechargeDelay": 8.4,
+                        "RechargeTime": 6.212765957446808,
+                        "DelayAndRechargeTotal": 14.612765957446808
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl3_scrap2"
+                        ],
+                        "ShieldAmount": 14900.0,
+                        "ShieldRegeneration": 2400.0,
+                        "ShieldDelayReduction": 0.17,
+                        "Armor": 47300.0,
+                        "RechargeDelay": 8.299999999999999,
+                        "RechargeTime": 6.208333333333333,
+                        "DelayAndRechargeTotal": 14.508333333333333
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl4_scrap2"
+                        ],
+                        "ShieldAmount": 15200.0,
+                        "ShieldRegeneration": 2450.0,
+                        "ShieldDelayReduction": 0.17,
+                        "Armor": 47300.0,
+                        "RechargeDelay": 8.299999999999999,
+                        "RechargeTime": 6.204081632653061,
+                        "DelayAndRechargeTotal": 14.50408163265306
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl5_scrap2"
+                        ],
+                        "ShieldAmount": 15500.0,
+                        "ShieldRegeneration": 2620.0,
+                        "ShieldDelayReduction": 0.18,
+                        "Armor": 47300.0,
+                        "RechargeDelay": 8.200000000000001,
+                        "RechargeTime": 5.916030534351145,
+                        "DelayAndRechargeTotal": 14.116030534351147
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl6_scrap2"
+                        ],
+                        "ShieldAmount": 15800.0,
+                        "ShieldRegeneration": 2670.0,
+                        "ShieldDelayReduction": 0.18,
+                        "Armor": 49700.0,
+                        "RechargeDelay": 8.200000000000001,
+                        "RechargeTime": 5.917602996254682,
+                        "DelayAndRechargeTotal": 14.117602996254682
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl7_scrap2"
+                        ],
+                        "ShieldAmount": 16100.0,
+                        "ShieldRegeneration": 2720.0,
+                        "ShieldDelayReduction": 0.18,
+                        "Armor": 49700.0,
+                        "RechargeDelay": 8.200000000000001,
+                        "RechargeTime": 5.919117647058823,
+                        "DelayAndRechargeTotal": 14.119117647058825
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl8_scrap2"
+                        ],
+                        "ShieldAmount": 16400.0,
+                        "ShieldRegeneration": 2910.0,
+                        "ShieldDelayReduction": 0.18,
+                        "Armor": 51700.0,
+                        "RechargeDelay": 8.200000000000001,
+                        "RechargeTime": 5.635738831615121,
+                        "DelayAndRechargeTotal": 13.83573883161512
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl9_scrap2"
+                        ],
+                        "ShieldAmount": 16700.0,
+                        "ShieldRegeneration": 2970.0,
+                        "ShieldDelayReduction": 0.19,
+                        "Armor": 51700.0,
+                        "RechargeDelay": 8.100000000000001,
+                        "RechargeTime": 5.622895622895623,
+                        "DelayAndRechargeTotal": 13.722895622895624
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl10_scrap2"
+                        ],
+                        "ShieldAmount": 17000.0,
+                        "ShieldRegeneration": 3030.0,
+                        "ShieldDelayReduction": 0.19,
+                        "Armor": 51700.0,
+                        "RechargeDelay": 8.100000000000001,
+                        "RechargeTime": 5.6105610561056105,
+                        "DelayAndRechargeTotal": 13.710561056105611
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl11_scrap2"
+                        ],
+                        "ShieldAmount": 17300.0,
+                        "ShieldRegeneration": 3240.0,
+                        "ShieldDelayReduction": 0.19,
+                        "Armor": 53300.0,
+                        "RechargeDelay": 8.100000000000001,
+                        "RechargeTime": 5.339506172839506,
+                        "DelayAndRechargeTotal": 13.439506172839508
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl12_scrap2"
+                        ],
+                        "ShieldAmount": 17600.0,
+                        "ShieldRegeneration": 3300.0,
+                        "ShieldDelayReduction": 0.19,
+                        "Armor": 53300.0,
+                        "RechargeDelay": 8.100000000000001,
+                        "RechargeTime": 5.333333333333333,
+                        "DelayAndRechargeTotal": 13.433333333333334
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_ShoulderRelicSiren.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_ShoulderRelicSiren.0_lvl13_scrap2"
+                        ],
+                        "ShieldAmount": 18000.0,
+                        "ShieldRegeneration": 3530.0,
+                        "ShieldDelayReduction": 0.2,
+                        "Armor": 53300.0,
+                        "RechargeDelay": 8.0,
+                        "RechargeTime": 5.09915014164306,
+                        "DelayAndRechargeTotal": 13.09915014164306
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicSiren_ShoulderL",
+            "default_scalars": {
+                "HullShare": 5500.0,
+                "PrimaryArmor": 33600.0
+            }
+        },
+        "name": {
+            "Key": "CMP_name_RelicSiren_ShoulderL",
+            "TableNamespace": "Component_name",
+            "en": "Relic Siren"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_FortEvo.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Tactician.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Shoulder.0",
+        "sockets": [
+            {
+                "name": "Shoulder_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-shoulder",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-siren"
+    },
     "DA_Module_ShoulderRelicTyr.0": {
         "id": "DA_Module_ShoulderRelicTyr.0",
         "production_status": "Ready",
@@ -45136,6 +45599,281 @@
         "module_group_ref": "OBJID_ModuleGroup::non-titan-torsos",
         "virtual_bot_ref": "OBJID_VirtualBot::relic-scorpion"
     },
+    "DA_Module_TorsoRelicSiren.1": {
+        "id": "DA_Module_TorsoRelicSiren.1",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_TorsoRelicSiren",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Module_RelicSiren_Torso.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_AbilityType_Support.0"
+        ],
+        "module_scalars": {
+            "levels": {
+                "constants": {
+                    "ID": "BP_Module_RelicSiren_Torso",
+                    "ArmorDPS": 0.0,
+                    "ShieldDPS": 0.0,
+                    "WeightDrain": 12.0,
+                    "EnergyDrain": 0.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl1_scrap2"
+                        ],
+                        "Armor": 56600.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl2_scrap2"
+                        ],
+                        "Armor": 58000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl3_scrap2"
+                        ],
+                        "Armor": 58000.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl4_scrap2"
+                        ],
+                        "Armor": 59500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl5_scrap2"
+                        ],
+                        "Armor": 59500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl6_scrap2"
+                        ],
+                        "Armor": 60400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl7_scrap2"
+                        ],
+                        "Armor": 60400.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl8_scrap2"
+                        ],
+                        "Armor": 61300.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl9_scrap2"
+                        ],
+                        "Armor": 61300.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl10_scrap2"
+                        ],
+                        "Armor": 61900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl11_scrap2"
+                        ],
+                        "Armor": 61900.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl12_scrap2"
+                        ],
+                        "Armor": 62500.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_TorsoRelicSiren.1_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_TorsoRelicSiren.1_lvl13_scrap2"
+                        ],
+                        "Armor": 62500.0
+                    }
+                ]
+            },
+            "module_name": "BP_Module_RelicSiren_Torso",
+            "default_scalars": {
+                "HullShare": 7150.0,
+                "PrimaryArmor": 56000.0
+            }
+        },
+        "abilities_scalars": [
+            {
+                "default_scalars": {
+                    "Cooldown": 30.0
+                },
+                "primary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_Damage.0",
+                "secondary_stat_ref": "OBJID_ModuleStat::DA_ModuleStat_FreezeDuration.0",
+                "levels": {
+                    "constants": {
+                        "MaxCharges": 0,
+                        "ChargeDuration": 0.0,
+                        "ID": "CryoStorm",
+                        "ArmorDPS": 0.0,
+                        "ShieldDPS": 0.0,
+                        "Armor": 0.0,
+                        "WeightDrain": 0.0,
+                        "EnergyDrain": 0.0,
+                        "Rarity": "None"
+                    },
+                    "variables": [
+                        {
+                            "Cooldown": 55.0,
+                            "PrimaryParameter": 12102.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 55.0,
+                            "PrimaryParameter": 12102.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 55.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 55.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 46.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 46.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 4.8
+                        },
+                        {
+                            "Cooldown": 46.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 46.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 39.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 39.0,
+                            "PrimaryParameter": 14493.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 39.0,
+                            "PrimaryParameter": 15500.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 39.0,
+                            "PrimaryParameter": 15500.0,
+                            "SecondaryParameter": 6.0
+                        },
+                        {
+                            "Cooldown": 35.0,
+                            "PrimaryParameter": 15500.0,
+                            "SecondaryParameter": 6.0
+                        }
+                    ]
+                },
+                "module_name": "CryoStorm"
+            }
+        ],
+        "name": {
+            "Key": "CMP_name_RelicSiren_Torso",
+            "TableNamespace": "Component_name",
+            "en": "Relic Siren"
+        },
+        "faction_ref": "OBJID_Faction::DA_Faction_FortEvo.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Tactician.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Torso.0",
+        "sockets": [
+            {
+                "name": "Shoulder_L",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+                "mount_way": "Left"
+            },
+            {
+                "name": "Shoulder_R",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+                "mount_way": "Right"
+            },
+            {
+                "name": "Ability",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "UltAbility",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+                "mount_way": "Standard"
+            },
+            {
+                "name": "Torso_Weapon_0",
+                "socket_type_ref": "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0",
+                "mount_way": "Standard"
+            }
+        ],
+        "module_socket_type_refs": [
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderL.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_ShoulderR.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability3.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_Ability4.0",
+            "OBJID_ModuleSocketType::DA_ModuleSocketType_WeaponHeavy.0"
+        ],
+        "module_group_ref": "OBJID_ModuleGroup::non-titan-torsos",
+        "virtual_bot_ref": "OBJID_VirtualBot::relic-siren"
+    },
     "DA_Module_TorsoRelicTyr.1": {
         "id": "DA_Module_TorsoRelicTyr.1",
         "production_status": "Ready",
@@ -49059,8 +49797,8 @@
                     "RangeDeath": 130001.0,
                     "SpreadX": 0.0,
                     "SpreadY": 0.0,
-                    "AoeArmor": 1644.0,
-                    "AoeNoArmor": 356.0,
+                    "AoeArmor": 0.0,
+                    "AoeNoArmor": 0.0,
                     "ProjectileSpeed": 96000.0,
                     "ClipSize": 1,
                     "ProjectilesPerShot": 1,
@@ -49082,8 +49820,8 @@
                         "DamageArmor": 4742.0,
                         "DamageNoArmor": 3752.0,
                         "TimeToReload": 1.48,
-                        "ArmorDPS": 2800.0,
-                        "ShieldDPS": 1801.0
+                        "ArmorDPS": 2079.0,
+                        "ShieldDPS": 1645.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl2",
@@ -49094,8 +49832,8 @@
                         "DamageArmor": 4864.0,
                         "DamageNoArmor": 3752.0,
                         "TimeToReload": 1.48,
-                        "ArmorDPS": 2853.0,
-                        "ShieldDPS": 1801.0
+                        "ArmorDPS": 2132.0,
+                        "ShieldDPS": 1645.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl3",
@@ -49106,8 +49844,8 @@
                         "DamageArmor": 4864.0,
                         "DamageNoArmor": 3752.0,
                         "TimeToReload": 1.35,
-                        "ArmorDPS": 3032.0,
-                        "ShieldDPS": 1914.0
+                        "ArmorDPS": 2266.0,
+                        "ShieldDPS": 1748.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl4",
@@ -49118,8 +49856,8 @@
                         "DamageArmor": 4989.0,
                         "DamageNoArmor": 3752.0,
                         "TimeToReload": 1.35,
-                        "ArmorDPS": 3090.0,
-                        "ShieldDPS": 1914.0
+                        "ArmorDPS": 2324.0,
+                        "ShieldDPS": 1748.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl5",
@@ -49130,8 +49868,8 @@
                         "DamageArmor": 4989.0,
                         "DamageNoArmor": 3908.0,
                         "TimeToReload": 1.35,
-                        "ArmorDPS": 3090.0,
-                        "ShieldDPS": 1987.0
+                        "ArmorDPS": 2324.0,
+                        "ShieldDPS": 1821.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl6",
@@ -49142,8 +49880,8 @@
                         "DamageArmor": 5065.0,
                         "DamageNoArmor": 3908.0,
                         "TimeToReload": 1.35,
-                        "ArmorDPS": 3126.0,
-                        "ShieldDPS": 1987.0
+                        "ArmorDPS": 2360.0,
+                        "ShieldDPS": 1821.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl7",
@@ -49154,8 +49892,8 @@
                         "DamageArmor": 5065.0,
                         "DamageNoArmor": 3908.0,
                         "TimeToReload": 1.32,
-                        "ArmorDPS": 3165.0,
-                        "ShieldDPS": 2011.0
+                        "ArmorDPS": 2389.0,
+                        "ShieldDPS": 1843.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl8",
@@ -49166,8 +49904,8 @@
                         "DamageArmor": 5142.0,
                         "DamageNoArmor": 3908.0,
                         "TimeToReload": 1.32,
-                        "ArmorDPS": 3201.0,
-                        "ShieldDPS": 2011.0
+                        "ArmorDPS": 2425.0,
+                        "ShieldDPS": 1843.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl9",
@@ -49178,8 +49916,8 @@
                         "DamageArmor": 5142.0,
                         "DamageNoArmor": 4050.0,
                         "TimeToReload": 1.32,
-                        "ArmorDPS": 3201.0,
-                        "ShieldDPS": 2078.0
+                        "ArmorDPS": 2425.0,
+                        "ShieldDPS": 1910.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl10",
@@ -49190,8 +49928,8 @@
                         "DamageArmor": 5194.0,
                         "DamageNoArmor": 4050.0,
                         "TimeToReload": 1.32,
-                        "ArmorDPS": 3225.0,
-                        "ShieldDPS": 2078.0
+                        "ArmorDPS": 2450.0,
+                        "ShieldDPS": 1910.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl11",
@@ -49202,8 +49940,8 @@
                         "DamageArmor": 5194.0,
                         "DamageNoArmor": 4050.0,
                         "TimeToReload": 1.2,
-                        "ArmorDPS": 3419.0,
-                        "ShieldDPS": 2203.0
+                        "ArmorDPS": 2597.0,
+                        "ShieldDPS": 2025.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl12",
@@ -49214,8 +49952,8 @@
                         "DamageArmor": 5246.0,
                         "DamageNoArmor": 4050.0,
                         "TimeToReload": 1.2,
-                        "ArmorDPS": 3445.0,
-                        "ShieldDPS": 2203.0
+                        "ArmorDPS": 2623.0,
+                        "ShieldDPS": 2025.0
                     },
                     {
                         "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_Anvil.0_lvl13",
@@ -49226,8 +49964,8 @@
                         "DamageArmor": 5246.0,
                         "DamageNoArmor": 4154.0,
                         "TimeToReload": 1.2,
-                        "ArmorDPS": 3445.0,
-                        "ShieldDPS": 2255.0
+                        "ArmorDPS": 2623.0,
+                        "ShieldDPS": 2077.0
                     }
                 ]
             },
@@ -49241,7 +49979,7 @@
         "description": {
             "Key": "WPN_desc_Anvil",
             "TableNamespace": "Weapon_description",
-            "en": "Heavy autocannon. Each projectile splits into multiple fragments that travel long distances."
+            "en": "Light autocannon. Each projectile splits into multiple fragments that travel long distances."
         },
         "faction_ref": "OBJID_Faction::DA_Faction_Mayflower.0",
         "module_classes_refs": [
@@ -57367,6 +58105,286 @@
         "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
         "module_type_ref": "OBJID_ModuleType::DA_ModuleType_Weapon.0",
         "module_group_ref": "OBJID_ModuleGroup::light-weapon"
+    },
+    "DA_Module_Weapon_RelicDragoon.0": {
+        "id": "DA_Module_Weapon_RelicDragoon.0",
+        "production_status": "Ready",
+        "inventory_icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Modules/T_Module_Weapon_RelicDragoon",
+        "module_rarity_ref": "OBJID_ModuleRarity::DA_ModuleRarity_Epic.0",
+        "character_module_mounts": [
+            {
+                "character_module_ref": "OBJID_CharacterModule::BP_Weapon_RelicDragoon.0",
+                "mount": "Standard"
+            }
+        ],
+        "module_tags_refs": [
+            "OBJID_ModuleTag::DA_Tag_WeaponDamageElectromagnetic.0",
+            "OBJID_ModuleTag::DA_Tag_WeaponTypeSniper.0"
+        ],
+        "module_scalars": {
+            "default_scalars": {
+                "DirectDamage": {
+                    "DamageArmor": 6000.0,
+                    "DamageShield": 6000.0
+                },
+                "AoeDamage": {
+                    "DistToDamage": {
+                        "EditorCurveData": {
+                            "Keys": [
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.0,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.6,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 1.0,
+                                    "Value": 0.65,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "ClipSize": 3,
+                "ProjectileSpeed": 240000.0,
+                "TimeToReload": 2.7,
+                "TimeBetweenShots": 1.5
+            },
+            "levels": {
+                "constants": {
+                    "RangeMin": 0.0,
+                    "RangeExpansion": 1.0,
+                    "RangeEffective": 60000.0,
+                    "RangeMax": 120000.0,
+                    "RangeDeath": 120001.0,
+                    "SpreadX": 0.0,
+                    "SpreadY": 0.0,
+                    "AoeArmor": 0.0,
+                    "AoeNoArmor": 0.0,
+                    "ProjectileSpeed": 400000.0,
+                    "ClipSize": 4,
+                    "ProjectilesPerShot": 1,
+                    "TimeBetweenShots": 1.35,
+                    "RoundsPerMinute": 44.0,
+                    "ID": "RelicDragoon",
+                    "Armor": 0.0,
+                    "WeightDrain": 4.0,
+                    "EnergyDrain": 9.0,
+                    "Rarity": "Epic"
+                },
+                "variables": [
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl1",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl1_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl1_scrap2"
+                        ],
+                        "DamageArmor": 5875.0,
+                        "DamageNoArmor": 7317.0,
+                        "TimeToReload": 2.78,
+                        "ArmorDPS": 2871.0,
+                        "ShieldDPS": 3576.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl2",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl2_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl2_scrap2"
+                        ],
+                        "DamageArmor": 6026.0,
+                        "DamageNoArmor": 7317.0,
+                        "TimeToReload": 2.78,
+                        "ArmorDPS": 2945.0,
+                        "ShieldDPS": 3576.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl3",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl3_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl3_scrap2"
+                        ],
+                        "DamageArmor": 6026.0,
+                        "DamageNoArmor": 7317.0,
+                        "TimeToReload": 2.65,
+                        "ArmorDPS": 2993.0,
+                        "ShieldDPS": 3635.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl4",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl4_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl4_scrap2"
+                        ],
+                        "DamageArmor": 6181.0,
+                        "DamageNoArmor": 7317.0,
+                        "TimeToReload": 2.65,
+                        "ArmorDPS": 3070.0,
+                        "ShieldDPS": 3635.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl5",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl5_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl5_scrap2"
+                        ],
+                        "DamageArmor": 6181.0,
+                        "DamageNoArmor": 7622.0,
+                        "TimeToReload": 2.65,
+                        "ArmorDPS": 3070.0,
+                        "ShieldDPS": 3786.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl6",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl6_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl6_scrap2"
+                        ],
+                        "DamageArmor": 6275.0,
+                        "DamageNoArmor": 7622.0,
+                        "TimeToReload": 2.65,
+                        "ArmorDPS": 3117.0,
+                        "ShieldDPS": 3786.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl7",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl7_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl7_scrap2"
+                        ],
+                        "DamageArmor": 6275.0,
+                        "DamageNoArmor": 7622.0,
+                        "TimeToReload": 2.58,
+                        "ArmorDPS": 3147.0,
+                        "ShieldDPS": 3823.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl8",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl8_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl8_scrap2"
+                        ],
+                        "DamageArmor": 6371.0,
+                        "DamageNoArmor": 7622.0,
+                        "TimeToReload": 2.58,
+                        "ArmorDPS": 3195.0,
+                        "ShieldDPS": 3823.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl9",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl9_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl9_scrap2"
+                        ],
+                        "DamageArmor": 6371.0,
+                        "DamageNoArmor": 7898.0,
+                        "TimeToReload": 2.58,
+                        "ArmorDPS": 3195.0,
+                        "ShieldDPS": 3961.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl10",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl10_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl10_scrap2"
+                        ],
+                        "DamageArmor": 6435.0,
+                        "DamageNoArmor": 7898.0,
+                        "TimeToReload": 2.58,
+                        "ArmorDPS": 3228.0,
+                        "ShieldDPS": 3961.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl11",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl11_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl11_scrap2"
+                        ],
+                        "DamageArmor": 6435.0,
+                        "DamageNoArmor": 7898.0,
+                        "TimeToReload": 2.5,
+                        "ArmorDPS": 3258.0,
+                        "ShieldDPS": 3999.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl12",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl12_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl12_scrap2"
+                        ],
+                        "DamageArmor": 6500.0,
+                        "DamageNoArmor": 7898.0,
+                        "TimeToReload": 2.5,
+                        "ArmorDPS": 3291.0,
+                        "ShieldDPS": 3999.0
+                    },
+                    {
+                        "upgrade_cost_ref": "OBJID_UpgradeCost::DA_Module_Weapon_RelicDragoon.0_lvl13",
+                        "scrap_rewards_refs": [
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl13_scrap1",
+                            "OBJID_ScrapReward::DA_Module_Weapon_RelicDragoon.0_lvl13_scrap2"
+                        ],
+                        "DamageArmor": 6500.0,
+                        "DamageNoArmor": 8100.0,
+                        "TimeToReload": 2.5,
+                        "ArmorDPS": 3291.0,
+                        "ShieldDPS": 4101.0
+                    }
+                ]
+            },
+            "module_name": "RelicDragoon"
+        },
+        "name": {
+            "Key": "WPN_name_RelicDragoon",
+            "TableNamespace": "Weapon_name",
+            "en": "Relic Dragoon"
+        },
+        "description": {
+            "Key": "WPN_desc_RelicDragoon",
+            "TableNamespace": "Weapon_description",
+            "en": "Relic version of Dragoon: a heavy long-range plasma cannon. "
+        },
+        "text_tags": [
+            {
+                "Key": "WPN_Type_Sniper",
+                "TableNamespace": "Component_Tags",
+                "en": "Sniper"
+            },
+            {
+                "Key": "WPN_Damage_Electromagnetic",
+                "TableNamespace": "Component_Tags",
+                "en": "Electromagnetic"
+            }
+        ],
+        "faction_ref": "OBJID_Faction::DA_Faction_Freecon.0",
+        "module_classes_refs": [
+            "OBJID_ModuleClass::DA_Module_Class_Tactician.0"
+        ],
+        "module_stats_table_ref": "OBJID_ModuleStatsTable::DA_ModuleStatsTable.0",
+        "module_type_ref": "OBJID_ModuleType::DA_ModuleType_WeaponHeavy.0",
+        "module_group_ref": "OBJID_ModuleGroup::heavy-weapon"
     },
     "DA_Module_Weapon_RelicOrkan.0": {
         "id": "DA_Module_Weapon_RelicOrkan.0",

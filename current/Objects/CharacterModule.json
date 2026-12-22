@@ -15416,6 +15416,398 @@
             "OBJID_Ability::BP_Module_RelicScorpion_Torso.1"
         ]
     },
+    "BP_Module_RelicSiren_Chassis.0": {
+        "id": "BP_Module_RelicSiren_Chassis.0",
+        "movement_type_ref": "OBJID_MovementType::DA_MovementType_TwoLegs_Agile.6",
+        "chassis_animation_ref": "OBJID_ChassisAnimation::ABP_Siren_Chassis.1",
+        "module_scaler": {
+            "module_name": "BP_Module_Siren_Chassis",
+            "default_scalars": {
+                "LegsArmor": 56000.0,
+                "MaxSpeed": 3000.0,
+                "FuelCapacity": 16.0,
+                "HullShare": 6050.0,
+                "PrimaryArmor": 56000.0
+            }
+        },
+        "meshes": [
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_ChassisPelvis.1",
+                "armor_zone": "DA_ArmorZone_Pelvis.0"
+            },
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_ChassisLegR.1",
+                "armor_zone": "DA_ArmorZone_RightLeg.0"
+            },
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_ChassisLegL.1",
+                "armor_zone": "DA_ArmorZone_LeftLeg.0"
+            }
+        ],
+        "abilities_refs": [
+            "OBJID_Ability::BP_Module_RelicSiren_Chassis.1",
+            "OBJID_Ability::BP_Module_RelicSiren_Chassis.2"
+        ]
+    },
+    "BP_Module_RelicSiren_ShoulderL.0": {
+        "id": "BP_Module_RelicSiren_ShoulderL.0",
+        "module_scaler": {
+            "module_name": "BP_Module_Siren_ShoulderL",
+            "default_scalars": {
+                "HullShare": 5500.0,
+                "PrimaryArmor": 33600.0
+            }
+        },
+        "meshes": [
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_ShoulderL.1",
+                "armor_zone": "DA_ArmorZone_LeftShoulder.0"
+            }
+        ]
+    },
+    "BP_Module_RelicSiren_ShoulderR.0": {
+        "id": "BP_Module_RelicSiren_ShoulderR.0",
+        "module_scaler": {
+            "module_name": "BP_Module_Siren_ShoulderL",
+            "default_scalars": {
+                "HullShare": 5500.0,
+                "PrimaryArmor": 33600.0
+            }
+        },
+        "meshes": [
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_ShoulderR.1",
+                "armor_zone": "DA_ArmorZone_RightShoulder.0"
+            }
+        ]
+    },
+    "BP_Module_RelicSiren_Torso.0": {
+        "id": "BP_Module_RelicSiren_Torso.0",
+        "camera_parameters": {
+            "central": {
+                "override_socket_offset": true,
+                "socket_offset": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 160.0
+                },
+                "override_target_offset": true,
+                "target_offset": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -180.0
+                },
+                "arm_length_pitch_modifier": {
+                    "curve_ref": "Curve_CameraArm3P_ArmLengthPitchModifierCentral_Float.0",
+                    "EditorCurveData": {
+                        "Keys": [
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -89.645706,
+                                "Value": -975.0,
+                                "ArriveTangent": 0.0006846115,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0006846115,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -35.0,
+                                "Value": -750.0,
+                                "ArriveTangent": 10.355817,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 10.355817,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -9.9,
+                                "Value": -300.0,
+                                "ArriveTangent": 30.145525,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 30.145525,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 0.12864184,
+                                "Value": 0.0,
+                                "ArriveTangent": 27.660017,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 27.660017,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 16.765944,
+                                "Value": 375.0,
+                                "ArriveTangent": 24.346413,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 24.346413,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 45.0,
+                                "Value": 600.0,
+                                "ArriveTangent": 0.001512,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.001512,
+                                "LeaveTangentWeight": 0.0
+                            }
+                        ]
+                    }
+                },
+                "arm_socket_offset_z_pitch_modifier": {
+                    "curve_ref": "Curve_CameraArm3P_ArmSocketOffsetZPitchModifierCentral_Float.0",
+                    "EditorCurveData": {
+                        "Keys": [
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -90.05383,
+                                "Value": 510.0,
+                                "ArriveTangent": -0.00054041255,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -0.00054041255,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -60.0,
+                                "Value": 340.0,
+                                "ArriveTangent": -15.519844,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -15.519844,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -40.21162,
+                                "Value": 136.0,
+                                "ArriveTangent": -7.890722,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -7.890722,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -14.9,
+                                "Value": 14.0,
+                                "ArriveTangent": -2.1642864,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -2.1642864,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 0.0,
+                                "Value": 0.0,
+                                "ArriveTangent": 0.013951051,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.013951051,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 50.0,
+                                "Value": 170.0,
+                                "ArriveTangent": 0.002667,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.002666,
+                                "LeaveTangentWeight": 0.0
+                            }
+                        ]
+                    }
+                },
+                "target_arm_length": 1280.0
+            },
+            "side": {
+                "override_socket_offset": true,
+                "socket_offset": {
+                    "X": 0.0,
+                    "Y": 810.0,
+                    "Z": -120.0
+                },
+                "override_target_offset": true,
+                "target_offset": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -180.0
+                },
+                "arm_length_pitch_modifier": {
+                    "curve_ref": "Curve_CameraArm3P_ArmLengthPitchModifier_Float.0",
+                    "EditorCurveData": {
+                        "Keys": [
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -75.0,
+                                "Value": -1600.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -30.0,
+                                "Value": -850.0,
+                                "ArriveTangent": 30.774263,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 30.774263,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 0.0,
+                                "Value": 0.0,
+                                "ArriveTangent": 18.995806,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 18.995806,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 20.0,
+                                "Value": 191.53253,
+                                "ArriveTangent": 0.00021235383,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.00021235383,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 45.0,
+                                "Value": -50.0,
+                                "ArriveTangent": -14.72722,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -14.72722,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 80.0,
+                                "Value": -250.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            }
+                        ]
+                    }
+                },
+                "arm_socket_offset_z_pitch_modifier": {
+                    "curve_ref": "Curve_CameraArm3P_ArmSocketOffsetZPitchModifier_Float.0",
+                    "EditorCurveData": {
+                        "Keys": [
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -85.0,
+                                "Value": 450.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -20.0,
+                                "Value": -75.0,
+                                "ArriveTangent": -2.1e-05,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": -2.1e-05,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 0.0,
+                                "Value": 0.0,
+                                "ArriveTangent": 9.529938,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 9.529938,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Cubic",
+                                "TangentMode": "RCTM_User",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 50.0,
+                                "Value": 300.0,
+                                "ArriveTangent": 0.002667,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.002666,
+                                "LeaveTangentWeight": 0.0
+                            }
+                        ]
+                    }
+                },
+                "target_arm_length": 1940.0
+            }
+        },
+        "module_scaler": {
+            "module_name": "BP_Module_Siren_Torso",
+            "default_scalars": {
+                "HullShare": 7150.0,
+                "PrimaryArmor": 56000.0
+            }
+        },
+        "meshes": [
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Robots/RelicSiren/SK_RelicSiren_Torso.1",
+                "armor_zone": "DA_ArmorZone_Torso.0"
+            }
+        ],
+        "abilities_refs": [
+            "OBJID_Ability::BP_Module_RelicSiren_Torso.1"
+        ]
+    },
     "BP_Module_RelicTyr_Chassis.0": {
         "id": "BP_Module_RelicTyr_Chassis.0",
         "movement_type_ref": "OBJID_MovementType::DA_MovementType_TwoLegs_Agile.6",
@@ -19805,8 +20197,6 @@
                     "DamageShield": 3752.0
                 },
                 "AoeDamage": {
-                    "DamageArmor": 1644.0,
-                    "DamageShield": 356.0,
                     "DistToDamage": {
                         "EditorCurveData": {}
                     }
@@ -27324,6 +27714,289 @@
                 "adapter_path": "/Game/Sparrow/Modules/Adapters/BP_Adapter_Standard.0"
             }
         ]
+    },
+    "BP_Weapon_RelicDragoon.0": {
+        "id": "BP_Weapon_RelicDragoon.0",
+        "fire_modes": {
+            "FiringBehavior": {
+                "MovementComponent": {
+                    "InitialSpeed": 240000.0
+                },
+                "DirectDamage": {
+                    "DamageArmor": 6000.0,
+                    "DamageShield": 6000.0
+                },
+                "AoeDamage": {
+                    "DistToDamage": {
+                        "EditorCurveData": {
+                            "Keys": [
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.0,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.6,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 1.0,
+                                    "Value": 0.65,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "TitanChargePerHit": 5.33,
+                "DistanceSettings": {
+                    "InterpMode": "RCIM_Linear",
+                    "CurveData": [
+                        {
+                            "Distance": 0.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "MinDistanceState"
+                        },
+                        {
+                            "Distance": 1.0,
+                            "DirectDamageMultiplier": 1.0,
+                            "DistanceState": "ExpansionDistanceState"
+                        },
+                        {
+                            "Distance": 60000.0,
+                            "DirectDamageMultiplier": 1.0,
+                            "DistanceState": "EffectiveDistanceState"
+                        },
+                        {
+                            "Distance": 120000.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "MaxDistanceState"
+                        },
+                        {
+                            "Distance": 120001.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "DeathDistanceState"
+                        }
+                    ]
+                },
+                "DistanceSettingsCurve": {
+                    "EditorCurveData": {
+                        "Keys": [
+                            {
+                                "InterpMode": "RCIM_Constant",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": -1.0,
+                                "Value": 0.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 0.0,
+                                "Value": 0.05,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 1.0,
+                                "Value": 1.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 60000.0,
+                                "Value": 1.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 120000.0,
+                                "Value": 0.05,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Linear",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 120001.0,
+                                "Value": 0.05,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            },
+                            {
+                                "InterpMode": "RCIM_Constant",
+                                "TangentMode": "RCTM_Auto",
+                                "TangentWeightMode": "RCTWM_WeightedNone",
+                                "Time": 120002.0,
+                                "Value": 0.0,
+                                "ArriveTangent": 0.0,
+                                "ArriveTangentWeight": 0.0,
+                                "LeaveTangent": 0.0,
+                                "LeaveTangentWeight": 0.0
+                            }
+                        ]
+                    }
+                },
+                "TimeBetweenShots": 1.5,
+                "AbilityChargePointsOnHit": 3.53
+            }
+        },
+        "module_scaler": {
+            "module_name": "Dragoon",
+            "default_scalars": {
+                "DirectDamage": {
+                    "DamageArmor": 5875.0,
+                    "DamageShield": 7317.0
+                },
+                "AoeDamage": {
+                    "DistToDamage": {
+                        "EditorCurveData": {
+                            "Keys": [
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.0,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 0.6,
+                                    "Value": 1.0,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                },
+                                {
+                                    "InterpMode": "RCIM_Linear",
+                                    "TangentMode": "RCTM_Auto",
+                                    "TangentWeightMode": "RCTWM_WeightedNone",
+                                    "Time": 1.0,
+                                    "Value": 0.65,
+                                    "ArriveTangent": 0.0,
+                                    "ArriveTangentWeight": 0.0,
+                                    "LeaveTangent": 0.0,
+                                    "LeaveTangentWeight": 0.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "ClipSize": 4,
+                "ProjectileSpeed": 400000.0,
+                "TimeToReload": 2.78,
+                "TimeBetweenShots": 1.35,
+                "DistanceSettings": {
+                    "InterpMode": "RCIM_Linear",
+                    "CurveData": [
+                        {
+                            "Distance": 0.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "MinDistanceState"
+                        },
+                        {
+                            "Distance": 1.0,
+                            "DirectDamageMultiplier": 1.0,
+                            "DistanceState": "ExpansionDistanceState"
+                        },
+                        {
+                            "Distance": 60000.0,
+                            "DirectDamageMultiplier": 1.0,
+                            "DistanceState": "EffectiveDistanceState"
+                        },
+                        {
+                            "Distance": 120000.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "MaxDistanceState"
+                        },
+                        {
+                            "Distance": 120001.0,
+                            "DirectDamageMultiplier": 0.05,
+                            "DistanceState": "DeathDistanceState"
+                        }
+                    ]
+                }
+            }
+        },
+        "meshes": [
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Weapons/RelicDragoon/SK_RelicDragoon.1"
+            },
+            {
+                "component_class": "BP_RobotSkeletalMeshComponent_C",
+                "mesh_path": "/Game/Sparrow/Art/Weapons/RelicDragoon/SK_RelicDragoon_Addition.1"
+            }
+        ],
+        "adapters": [
+            {
+                "mount_way": "Left",
+                "adapter_path": "/Game/Sparrow/Modules/Adapters/BP_Dragoon_Adapter_L.0"
+            },
+            {
+                "mount_way": "Right",
+                "adapter_path": "/Game/Sparrow/Modules/Adapters/BP_Dragoon_Adapter_R.0"
+            },
+            {
+                "mount_way": "Standard",
+                "adapter_path": "/Game/Sparrow/Modules/Adapters/BP_Adapter_Standard.0"
+            }
+        ],
+        "misc": {
+            "ZoomType": "Sniper",
+            "ReloadType": "ReloadWhileFire"
+        }
     },
     "BP_Weapon_RelicOrkan.0": {
         "id": "BP_Weapon_RelicOrkan.0",

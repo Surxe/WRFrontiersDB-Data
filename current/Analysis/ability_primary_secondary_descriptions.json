@@ -69,6 +69,7 @@
             "Garuda's Schlangenfänger": "Feuert ein Modul ab, das beim Aufprall einen Energiekäfig erzeugt und verhindert, dass feindliche Roboter ihn durchqueren. Der Käfig hält {**Primär.x**}s. Gefangene Gegner erleiden eine Strafe von {**Sekundär.x**}% auf Feuerrate und Streuung.",
             "Artemis's Mal des Jägers": "Feuert ein Projektil ab, das bei Treffern einen Gegner enthüllt und den erlittenen Rüstungsschaden {**Sekundär.x**}s lang um 20 % erhöht. Wenn das Ziel zerstört wird, während es betroffen ist, stellen alle Verbündeten, die ihm in den letzten 10 Sekunden Schaden zugefügt haben, an jeder Rüstungszone {**Primär.x**} Rüstung wieder her. Abklingzeit: {CD}.",
             "Phantom's Translokator": "Aktiviere dies, um {**Primär.x**}s lang einen Ort zu markieren. Aktiviere dies erneut, um nach einer Verzögerung von {**Sekundär./**}s zu diesem Ort zu warpen.",
+            "Relic Siren's Kältesturm": "Erzeugt am Zielort einen Eissturm, der Gegner im Bereich verlangsamt. Wenn der Sturm endet, friert er sie für {**Sekundär.x**}s ein und fügt jeder Roboterkomponente {**Primär.x**} Schaden zu. Abklingzeit: {CD}.",
             "Harpy's Napalmbombe": "Feuert ein Projektil ab, das beim Aufprall {**Sekundär.x**} Explosionsschaden und anschließend {**Primär.x**} Feuerschaden über Zeit verursacht.",
             "Fury's Warp-Nachladung": "Füllt nach einer Verzögerung von {**Primär./**}s {**Sekundär.x**}% Munition wieder auf.",
             "Relic Scorpion's Schattenangriff": "Teleportiert den Roboter bis zu {**Primär.x**}m weit. Bei der Wiedererscheinung fügt er allen Gegnern im Bereich 25000 Schildschaden zu. Aktiviert außerdem für {**Sekundär.x**}s eine eingebaute Heckkanone, die 3000 Schaden pro Sekunde verursacht. Abklingzeit: {CD}."
@@ -147,6 +148,7 @@
             "Garuda's Snake Catcher": "Fires a module that deploys an energy cage on impact, preventing enemy robots from passing through it. The cage lasts for {**Primary.x**}s. Enemies trapped inside suffer a {**Secondary.x**}% penalty to rate of fire and weapon spread.",
             "Artemis's Hunter's Mark": "Fires a projectile that reveals an enemy on hit, increasing armor damage taken by 20% for {**Secondary.x**}s. If the target is destroyed while affected, all allies who damaged it within the last 10 seconds restore {**Primary.x**} armor to each armor zone. Cooldown: {CD}.",
             "Phantom's Translocator": "Activate to mark a spot for {**Primary.x**}s. Activate again to warp back to that spot after a {**Secondary./**}s delay.",
+            "Relic Siren's CryoStorm": "Creates a freezing storm at a targeted location, slowing enemies within the area. When the storm ends, it freezes them for {**Secondary.x**}s and deals {**Primary.x**} damage to each robot component. Cooldown: {CD}.",
             "Harpy's Napalm Shell": "Fires a projectile that deals {**Secondary.x**} blast damage on impact, then {**Primary.x**} fire damage over time.",
             "Fury's Warp Reload": "Refills {**Secondary.x**}% of ammo after a {**Primary./**}s delay.",
             "Relic Scorpion's Shadow Strike": "Teleports the robot up to {**Primary.x**}m. Upon reappearing, deals 25000 shield damage to all enemies in the area. Also activates a built-in tail cannon for {**Secondary.x**}s, dealing 3000 damage per second. Cooldown: {CD}."
@@ -225,6 +227,7 @@
             "Garuda's Cazador de serpientes": "Dispara un módulo que despliega una jaula de energía al impactar, impidiendo que los robots enemigos la atraviesen. La jaula dura {**Primario.x**} s. Los enemigos atrapados sufren una penalización de {**Secundario.x**}% a la cadencia de fuego y la dispersión de las armas.",
             "Artemis's Marca del cazador": "Dispara un proyectil que revela a un enemigo al impactar, lo que aumenta el daño de armadura recibido en un 20 % durante {**Secundario.x**} s. Si el objetivo es destruido mientras está afectado, todos los aliados que le hayan infligido daño en los últimos 10 segundos restauran {**Primario.x**} de armadura en cada zona de armadura. Enfriamiento: {CD}.",
             "Phantom's Translocalizador": "Actívalo para marcar un punto durante {**Primario.x**} s. Actívalo de nuevo para volver a teletransportarte hasta él con un retardo de {**Secundario./**} s.",
+            "Relic Siren's Tormenta criogénica": "Crea una tormenta helada en una ubicación seleccionada, ralentizando a los enemigos en el área. Cuando la tormenta termina, los congela durante {**Secundario.x**} s e inflige {**Primario.x**} de daño a cada componente del robot. Tiempo de recarga: {CD}.",
             "Harpy's Caparazón de napalm": "Dispara un proyectil que inflige {**Secundario.x**} de daño de explosión al impactar y {**Primario.x**} de daño de fuego prolongado.",
             "Fury's Recarga de distorsión": "Rellena {**Secundario.x**}% de munición tras un retardo de {**Primario./**} s.",
             "Relic Scorpion's Ataque sombrío": "Teletransporta al robot hasta {**Primario.x**} m. Al reaparecer, inflige 25000 de daño de escudo a todos los enemigos en el área. También activa un cañón de cola integrado durante {**Secundario.x**} s, que inflige 3000 de daño por segundo. Tiempo de recarga: {CD}."
@@ -303,6 +306,7 @@
             "Garuda's Attrape-serpent": "Tire un module qui déploie une cage d’énergie à l’impact, empêchant les robots ennemis de la traverser. La cage dure {**Primaire.x**} s. Les ennemis piégés subissent une pénalité de {**Secondaire.x**} % à la cadence de tir et à la dispersion des armes.",
             "Artemis's Marque du chasseur": "Tire un projectile qui révèle un ennemi à l'impact, augmentant les dégâts d'armure subis de 20 % pendant {**Secondaire.x**} s. Si la cible est détruite alors qu'elle est affectée, tous les alliés l'ayant endommagée au cours des 10 dernières secondes restaurent {**Primaire.x**} points d'armure dans chaque zone d'armure. Temps de recharge : {CD}.",
             "Phantom's Translocuteur": "À activer pour marquer un lieu pendant {**Primaire.x**} s. À activer à nouveau pour vous y téléporter après un délai de {**Secondaire./**} s.",
+            "Relic Siren's Tempête cryo": "Crée une tempête glaciale à un endroit ciblé, ralentissant les ennemis dans la zone. Lorsque la tempête se termine, elle les gèle pendant {**Secondaire.x**} s et inflige {**Primaire.x**} dégâts à chaque composant de robot. Temps de recharge : {CD}.",
             "Harpy's Douille de napalm": "Tire un projectile qui inflige {**Secondaire.x**} points de dégâts d'explosion à l'impact, puis {**Primaire.x**} dégâts de feu au fil du temps.",
             "Fury's Recharge de distorsion": "Régénère {**Secondaire.x**} % des munitions après un délai de {**Primaire./**} s.",
             "Relic Scorpion's Frappe de l'ombre": "Téléporte le robot jusqu'à {**Primaire.x**} m. En réapparaissant, inflige 25000 dégâts de bouclier à tous les ennemis dans la zone. Active également un canon arrière intégré pendant {**Secondaire.x**} s, infligeant 3000 dégâts par seconde. Temps de recharge : {CD}."
@@ -381,6 +385,7 @@
             "Garuda's スネークキャッチャー": "モジュールを発射し、着弾時にエネルギーケージを展開して敵ロボットの通過を防ぐ。ケージは {**メイン.x**}秒 持続する。内部に閉じ込められた敵は射撃速度と武器の拡散が {**サブ.x**}% 低下する。",
             "Artemis's ハンターの印": "命中した敵を露呈させる発射体を発射し、{**サブ.x**}秒の間、受けるアーマーダメージを20%増加させる。効果中にターゲットが破壊された場合、過去10秒以内にダメージを与えたすべての味方は、各アーマーゾーンのアーマーを{**メイン.x**}回復する。クールダウン: {CD}。",
             "Phantom's トランスロケーター": "アクティブにすると{**メイン.x**}秒間その場所をマークする。再度アクティブにすると{**サブ./**}秒後にその場所にワープする。",
+            "Relic Siren's クライオストーム": "指定した場所に凍てつく嵐を発生させ、範囲内の敵を減速させる。嵐が終了すると、敵を{**サブ.x**}秒の間凍結させ、各ロボットパーツに{**メイン.x**}ダメージを与える。クールダウン：{CD}。",
             "Harpy's ナパーム弾": "着弾時に{**サブ.x**}のブラストダメージを与え、時間の経過ととも{**メイン.x**}の火災ダメージを与える発射体を発射する。",
             "Fury's ワープリロード": "{**メイン./**}秒後に{**サブ.x**}%の弾薬が補充される。",
             "Relic Scorpion's シャドウ・ストライク": "ロボットを最大{**メイン.x**}mまでテレポートさせる。再出現時、エリア内のすべての敵に25000のシールドダメージを与える。また、内蔵のテールキャノンが{**サブ.x**}秒の間起動し、毎秒3000ダメージを与える。クールダウン：{CD}。"
@@ -459,6 +464,7 @@
             "Garuda's 스네이크 캐처": "모듈을 발사하여 충돌 시 에너지 감옥을 전개하고 적 로봇의 통과를 막습니다. 감옥은 {**주.x**}초 동안 유지됩니다. 내부에 갇힌 적은 연사 속도와 무기 산포에 {**보조.x**}% 페널티를 받습니다.",
             "Artemis's 사냥꾼의 징표": "적중 시 적을 드러내는 발사체를 발사하여 {**보조.x**}초 동안 받는 아머 피해를 20% 증가시킵니다. 효과가 지속되는 동안 대상이 파괴되면, 지난 10초 내에 피해를 입힌 모든 아군이 각 아머 구역의 아머를 {**주.x**}만큼 회복합니다. 재사용 대기시간: {CD}.",
             "팬텀's 위치전송기": "활성화하면 {**주.x**}초 동안 위치를 표시합니다. 다시 활성화하면 {**보조./**}초 지연 후 해당 위치로 순간이동합니다.",
+            "Relic Siren's 크라이오스톰": "지정한 위치에 빙결 폭풍을 일으켜 범위 내의 적을 감속시킵니다. 폭풍이 끝나면 {**보조.x**}초 동안 적을 빙결시키고 각 로봇 부품에 {**주.x**} 피해를 줍니다. 재사용 대기시간: {CD}.",
             "하피's 네이팜 포탄": "투사체를 발사하여 명중 시 {**보조.x**} 폭발 피해를 입히고, 이후 {**주.x**} 화염 피해를 지속적으로 입힙니다.",
             "퓨리's 워프 재장전": "{**주./**}초 지연 후 탄약의 {**보조.x**}%를 보충합니다.",
             "Relic Scorpion's 섀도 스트라이크": "로봇을 최대 {**주.x**}m까지 순간이동시킵니다. 재등장 시 범위 내의 모든 적에게 25000의 실드 피해를 줍니다. 또한 내장된 테일 캐논이 {**보조.x**}초 동안 활성화되어 초당 3000의 피해를 줍니다. 재사용 대기시간: {CD} resistance."
@@ -537,6 +543,7 @@
             "Garuda's Łowca węży": "Wystrzeliwuje moduł, który przy trafieniu tworzy energetyczną klatkę, uniemożliwiając wrogim robotom przejście. Klatka utrzymuje się przez {**Podstawowy.x**} sek. Uwięzieni w niej wrogowie otrzymują karę {**Drugoplanowy.x**}% do szybkostrzelności i rozrzutu broni.",
             "Artemis's Znak łowcy": "Wystrzeliwuje pocisk, który przy trafieniu ujawnia wroga, zwiększając otrzymywane obrażenia pancerza o 20% przez {**Drugoplanowy.x**} sek. Jeśli cel zostanie zniszczony pod wpływem efektu, wszyscy sojusznicy, którzy zadali mu obrażenia w ciągu ostatnich 10 sekund, odnawiają {**Podstawowy.x**} pancerza w każdej strefie pancerza. Czas odnowienia: {CD}.",
             "Phantom's Translokator": "Aktywuj, żeby oznaczyć miejsce znacznika aktywnego przez {**Podstawowy.x**} sek. Ponowna aktywacja powoduje teleportowanie do wybranego miejsca po opóźnieniu {**Drugoplanowy./**} sek.",
+            "Relic Siren's Krioburza": "Tworzy mroźną burzę we wskazanym miejscu, spowalniając wrogów w obszarze. Gdy burza dobiegnie końca, zamraża ich na {**Drugoplanowy.x**} sek i zadaje {**Podstawowy.x**} obrażeń każdemu komponentowi robota. Czas odnowienia: {CD}.",
             "Harpy's Pocisk z napalmem": "Wystrzeliwuje rakietę, która powoduje {**Drugoplanowy.x**} obrażeń od eksplozji, a następnie (z czasem) również {**Podstawowy.x**} obrażeń od ognia.",
             "Fury's Przeładowanie warp": "Uzupełnia {**Drugoplanowy.x**}% amunicji po opóźnieniu wynoszącym {**Podstawowy./**} sek.",
             "Relic Scorpion's Cienisty cios": "Teleportuje robota na odległość do {**Podstawowy.x**} m. Po ponownym pojawieniu się zadaje 25000 obrażeń tarczy wszystkim wrogom w obszarze. Aktywuje również wbudowane działo ogonowe na {**Drugoplanowy.x**} sek, zadając 3000 obrażeń na sekundę. Czas odnowienia: {CD}."
@@ -615,6 +622,7 @@
             "Garuda's Caçador de Cobras": "Dispara um módulo que, ao impactar, implanta uma jaula de energia que impede a passagem de robôs inimigos. A jaula dura {**Primário.x**}s. Inimigos presos sofrem uma penalidade de {**Secundário.x**}% na cadência de tiro e dispersão das armas.",
             "Artemis's Marca do Caçador": "Dispara um projétil que revela um inimigo ao atingir, aumentando o dano de armadura recebido em 20% por {**Secundário.x**}s. Se o alvo for destruído enquanto estiver afetado, todos os aliados que causaram dano a ele nos últimos 10 segundos restauram {**Primário.x**} de armadura em cada zona de armadura. Recarga: {CD}.",
             "Phantom's Translocador": "Ative para marcar um local por {**Primário.x**}s. Ative novamente para voltar para o local marcado depois de um atraso de {**Secundário./**}s.",
+            "Relic Siren's Tempestade Criogênica": "Cria uma tempestade congelante em um local alvo, desacelerando os inimigos na área. Quando a tempestade termina, congela-os por {**Secundário.x**}s e causa {**Primário.x**} de dano a cada componente de robô. Tempo de recarga: {CD}.",
             "Harpy's Bala de Napalm": "Atira um projétil que causa {**Secundário.x**} de dano de explosão no impacto e {**Primário.x**} de dano de fogo ao longo do tempo.",
             "Fury's Recarregar a Dobra": "Recupera {**Secundário.x**}% da munição após um atraso de {**Primário./**}s.",
             "Relic Scorpion's Ataque das Sombras": "Teleporta o robô em até {**Primário.x**}m. Ao reaparecer, causa 25000 de dano de escudo a todos os inimigos na área. Também ativa um canhão de cauda integrado por {**Secundário.x**}s, causando 3000 de dano por segundo. Tempo de recarga: {CD}."
@@ -693,6 +701,7 @@
             "Garuda's Змеехват": "Выстреливает модуль, который при попадании разворачивает энергетическую клетку и не позволяет вражеским роботам проходить сквозь неё. Клетка действует {**Основное.x**}сек.. Запертые внутри противники получают штраф {**Второстепенное.x**}% к скорострельности и разбросу оружия.",
             "Artemis's Метка охотника": "Выпускает снаряд, который при попадании обнаруживает противника, увеличивая получаемый им урон по броне на 20% в течение {**Второстепенное.x**}сек.. Если цель уничтожена во время действия эффекта, все союзники, наносившие ей урон в последние 10 секунд, восстанавливают {**Основное.x**} брони в каждой зоне бронирования. Перезарядка: {CD}.",
             "Phantom's Транслокатор": "При первой активации отмечает точку на {**Основное.x**}сек.. При второй активации телепортирует к ней через {**Второстепенное./**}сек..",
+            "Relic Siren's Криошторм": "Создает ледяную бурю в указанной точке, замедляя врагов в зоне действия. По окончании бури замораживает их на {**Второстепенное.x**}сек. и наносит {**Основное.x**} урона каждому модулю робота. Перезарядка: {CD}.",
             "Harpy's Напалмовый снаряд": "Выпускает снаряд, наносящий {**Второстепенное.x**} ед. взрывного урона при попадании и {**Основное.x**} ед. периодического урона огнём.",
             "Fury's Варп-перезарядка": "Через {**Основное./**}сек. восполняет {**Второстепенное.x**}% боезапаса.",
             "Relic Scorpion's Удар из тени": "Телепортирует робота на расстояние до {**Основное.x**}м. При появлении наносит 25000 урона щитам всех врагов в зоне поражения. Также активирует встроенное хвостовое орудие на {**Второстепенное.x**}сек., наносящее 3000 урона в секунду. Перезарядка: {CD}."
@@ -771,6 +780,7 @@
             "Garuda's Yılan Avcısı": "Çarpma anında enerji kafesi açan bir modül ateşler ve düşman robotların geçmesini engeller. Kafes {**Birincil.x**}sn sürer. İçeride kalan düşmanlar atış hızı ve silah saçılmasına {**İkincil.x**}% ceza alır.",
             "Artemis's Avcı Nişanı": "Çarptığında bir düşmanı açığa çıkaran bir mermi ateşler ve {**İkincil.x**}sn boyunca alınan zırh hasarını %20 artırır. Hedef bu etkideyken yok edilirse, son 10 saniye içinde ona hasar veren tüm müttefikler her zırh bölgesinde {**Birincil.x**} zırh yeniler. Bekleme süresi: {CD}.",
             "Phantom's Yer Değiştirici": "Etkinleştirince bir noktayı {**Birincil.x**}sn boyunca işaretler. Tekrar etkinleştirince {**İkincil./**}sn gecikme ardından o noktaya ışınlanırsın.",
+            "Relic Siren's Kriyo Fırtına": "Hedeflenen konumda dondurucu bir fırtına oluşturarak alandaki düşmanları yavaşlatır. Fırtına sona erdiğinde düşmanları {**İkincil.x**}sn boyunca dondurur ve her robot parçasına {**Birincil.x**} hasar verir. Bekleme süresi: {CD}.",
             "Harpy's Napalm Fişeği": "Anında {**İkincil.x**} patlama hasarı sonra da süreye yayılan {**Birincil.x**} ateş hasarı veren bir mermi atar.",
             "Fury's Işın Doldurma": "{**Birincil./**}sn gecikme ardından {**İkincil.x**}% cephane doldurur.",
             "Relic Scorpion's Gölge Vuruşu": "Robotu {**Birincil.x**}m mesafeye kadar ışınlar. Yeniden belirdiğinde alandaki tüm düşmanlara 25000 kalkan hasarı verir. Ayrıca entegre kuyruk topunu {**İkincil.x**}sn boyunca etkinleştirerek saniye başına 3000 hasar verir. Bekleme süresi: {CD}."
@@ -849,6 +859,7 @@
             "Garuda's 捕蛇者": "发射一个模块，命中后展开能量牢笼，阻止敌方机器人通过。牢笼持续 {**主.x**}秒。被困其中的敌人射速和武器散布降低 {**副.x**}%。",
             "Artemis's 猎人印记": "发射一枚炮弹，击中时显示敌人，并在 {**副.x**}秒 内使其受到的护甲伤害增加 20%。如果目标在受影响期间被摧毁，所有在过去 10 秒内对其造成伤害的盟友，其每个护甲区域都将恢复 {**主.x**} 点护甲。冷却时间：{CD}。",
             "Phantom's 传送器": "激活后会标记一个地点，持续{**主.x**}秒，再次激活会在{**副./**}秒延迟后传送回该地点。",
+            "Relic Siren's 低温风暴": "在目标位置制造一场冰风暴，使区域内的敌人减速。风暴结束时，将其冻结 {**副.x**}秒，并对每个机器人部件造成 {**主.x**} 伤害。冷却时间：{CD}。",
             "Harpy's 凝固汽油弹": "发射一枚炮弹，命中时造成{**副.x**}点爆炸伤害，随后造成{**主.x**}点持续火焰伤害。",
             "Fury's 曲速装弹": "{**副.x**}%延迟后，补充{**主./**}秒的弹药。",
             "Relic Scorpion's 暗影突袭": "将机器人传送至多{**主.x**}米。重新出现时，对区域内的所有敌人造成25000点护盾伤害。此外还会激活内置尾炮，持续{**副.x**}秒，每秒造成3000点伤害。冷却时间：{CD}。"
@@ -927,6 +938,7 @@
             "Garuda's 捕蛇者": "發射一個模組，命中後展開能量牢籠，阻止敵方機器人通過。牢籠持續 {**主要.x**}秒。被困其中的敵人射速和武器擴散降低 {**次要.x**}%。",
             "Artemis's 獵人印記": "發射一枚砲彈，擊中時顯露敵人，並在 {**次要.x**}秒 內使其受到的裝甲傷害增加 20%。如果目標在受影響期間被摧毀，所有在過去 10 秒內對其造成傷害的盟友，其每個裝甲區域都將恢復 {**主要.x**} 裝甲。冷卻時間：{CD}。",
             "Phantom's 定位傳送": "啟動時會標記傳送點，持續 {**主要.x**}秒。再次啟動就能在延遲 {**次要./**}秒 後回傳至該傳送點。",
+            "Relic Siren's 低溫風暴": "在目標位置製造一場冰風暴，使區域內的敵人減速。風暴結束時，將其凍結 {**次要.x**}秒，並對每個機器人部件造成 {**主要.x**} 傷害。冷卻時間：{CD}。",
             "Harpy's 火海試煉": "發射投射物，命中後造成 {**次要.x**} 傷害，然後持續造成 {**主要.x**} 燃燒傷害。",
             "Fury's 蟲洞填裝": "延遲 {**主要./**}秒 之後，補充 {**次要.x**}% 彈藥。",
             "Relic Scorpion's 暗影突襲": "將機器人傳送至多{**主要.x**}公尺。重新出現時，對區域內的所有敵人造成25000點護盾傷害。此外還會激活內置尾砲，持續{**次要.x**}秒，每秒造成3000點傷害。冷卻時間：{CD}。"
