@@ -36,7 +36,6 @@ OBJECT_TYPES = (
     "PilotPersonality",
     "ModuleCategory",
     "ModuleGroup",
-    "Rarity",
     "CharacterPreset",
     "VirtualBot",
     "Currency",
