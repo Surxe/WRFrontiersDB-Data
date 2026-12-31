@@ -286,7 +286,7 @@
             }
         },
         "default_pawn_ref": "OBJID_Character::BP_Character.0",
-        "misc": {
+        "detail": {
             "PointsPerBeaconsDiff": {
                 "0": 2,
                 "1": 4,
@@ -631,7 +631,7 @@
             "bCanSpawnTitanWhileAlive": false
         },
         "default_pawn_ref": "OBJID_Character::BP_Character.0",
-        "misc": {
+        "detail": {
             "MatchTimeLimitMinutes": 15,
             "KillCamLifetime": 5.0,
             "DropTimeLimitSeconds": 15.0,
@@ -963,7 +963,7 @@
             "PointsForBeaconHold": 10.0
         },
         "default_pawn_ref": "OBJID_Character::BP_Character.0",
-        "misc": {
+        "detail": {
             "WinScore": 1200,
             "MatchTimeLimitMinutes": 15,
             "KillCamLifetime": 5.0,
@@ -1298,7 +1298,7 @@
             "bCanSpawnTitanWhileAlive": false
         },
         "default_pawn_ref": "OBJID_Character::BP_Character.0",
-        "misc": {
+        "detail": {
             "ScorePerTitanKill": 2,
             "InitialRobotBlockTimeSeconds": 150.0,
             "RobotBlockTimeReductionOnMechKillSeconds": 0.0,

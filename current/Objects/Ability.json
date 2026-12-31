@@ -15,7 +15,7 @@
             "Cooldown": 30.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "CastDuration": 0.25,
             "EffectType": "Support",
             "bDeactivateIfOwnerDie": true,
@@ -72,7 +72,7 @@
         "cooldown": {
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Defensive",
             "bDeactivateIfOwnerDie": true,
             "ActiveStateBuffs": {
@@ -90,7 +90,7 @@
     },
     "BP_Ability_Atrophy.2": {
         "id": "BP_Ability_Atrophy.2",
-        "misc": {
+        "detail": {
             "Radius": 8500.0,
             "Height": 6000.0,
             "spawn_actor_action": {
@@ -347,7 +347,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Plants a bomb within {Range}. After a short delay, explosion inflicts {Dmg} damage and knocks back enemies."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 7000.0,
             "SecondaryParameter": 10000.0,
             "EffectType": "Attacking"
@@ -359,7 +359,7 @@
     },
     "BP_Ability_BlockingField.2": {
         "id": "BP_Ability_BlockingField.2",
-        "misc": {
+        "detail": {
             "MaxSpawnDistance": 10000.0,
             "ActorClass": {
                 "Field Width": 1000.0,
@@ -404,7 +404,7 @@
     },
     "BP_Ability_CamouflageWeb.2": {
         "id": "BP_Ability_CamouflageWeb.2",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -444,7 +444,7 @@
     },
     "BP_Ability_CounterAttack.3": {
         "id": "BP_Ability_CounterAttack.3",
-        "misc": {
+        "detail": {
             "DamageFactor": 1.0,
             "SecondaryParameter": 0.3,
             "bStartWithMaxCharges": false,
@@ -482,7 +482,7 @@
     },
     "BP_Ability_DashBlinkedVisible.1": {
         "id": "BP_Ability_DashBlinkedVisible.1",
-        "misc": {
+        "detail": {
             "TeleportDistance": 4000.0,
             "PrimaryParameter": 4000.0,
             "SecondaryParameter": 0.3,
@@ -623,7 +623,7 @@
         "cooldown": {
             "Cooldown": 0.0
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking",
             "PrimaryParameter": 5.0,
             "SecondaryParameter": 1000.0,
@@ -644,7 +644,7 @@
     },
     "BP_Ability_DeployShieldUlt.2": {
         "id": "BP_Ability_DeployShieldUlt.2",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Sphere Radius": 40000.0,
                 "Health": 100000000.0,
@@ -674,7 +674,7 @@
     },
     "BP_Ability_ElectricShield.2": {
         "id": "BP_Ability_ElectricShield.2",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -768,7 +768,7 @@
     },
     "BP_Ability_FloatingJetpack.2": {
         "id": "BP_Ability_FloatingJetpack.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 1.0,
             "JumpTime": 0.5,
@@ -816,7 +816,7 @@
             "Cooldown": 22.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "MaxRegeneratedUnits": 12.0,
             "RestrictActivationWhileAirborne": false,
@@ -835,7 +835,7 @@
     },
     "BP_Ability_GhostTurret.2": {
         "id": "BP_Ability_GhostTurret.2",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -977,7 +977,7 @@
     },
     "BP_Ability_Grounded.2": {
         "id": "BP_Ability_Grounded.2",
-        "misc": {
+        "detail": {
             "TargetBuff": {
                 "ActiveEfficiencyPercent": 0.6,
                 "Lifetime": 1.0,
@@ -1120,7 +1120,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Launches a drone upward. The drone detects enemies within {ActRadius} and fires a projectile at each target. On hit, each projectile deals {Dmg} damage to all robot components."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 5000.0,
             "SecondaryParameter": 20000.0,
             "EffectType": "Attacking",
@@ -1239,7 +1239,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Fires a homing missile that deals {ArmorDmg} damage to all armor segments in the blast area or {HullDmg} to shields."
         },
-        "misc": {
+        "detail": {
             "bStartWithMaxCharges": false,
             "EffectType": "Attacking",
             "PrimaryParameter": 15000.0,
@@ -1285,7 +1285,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "After a {CastDuration} delay, grants unlimited ammo for {Duration}."
         },
-        "misc": {
+        "detail": {
             "bStartWithMaxCharges": false,
             "ChargeTrigger": {
                 "MaxTriggerValue": 1.0,
@@ -1337,7 +1337,7 @@
         "cooldown": {
             "Cooldown": 25.0
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking"
         },
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Abilities/T_InstantReloadingIcon"
@@ -1361,7 +1361,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Reduces all damage taken by {ActEfficiency} for {Duration}. Charge needed: {ChargeDrain}."
         },
-        "misc": {
+        "detail": {
             "bStartWithMaxCharges": false,
             "ChargeTrigger": {
                 "MechKillPoints": 70.0,
@@ -1473,7 +1473,7 @@
                 }
             ]
         },
-        "misc": {
+        "detail": {
             "EffectType": "Support"
         },
         "name": {
@@ -1490,7 +1490,7 @@
     },
     "BP_Ability_MineField.3": {
         "id": "BP_Ability_MineField.3",
-        "misc": {
+        "detail": {
             "DistanceBetweenMines": 3500.0,
             "spawn_actor_action": {
                 "ActorClass": {
@@ -1536,7 +1536,7 @@
     },
     "BP_Ability_PowerUp_OrbitalStrike.0": {
         "id": "BP_Ability_PowerUp_OrbitalStrike.0",
-        "misc": {
+        "detail": {
             "Damage": {
                 "Radius": 6000.0,
                 "DamageArmor": 50000.0,
@@ -1638,7 +1638,7 @@
             "Cooldown": 35.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Support",
             "bDeactivateIfOwnerDie": true,
             "ActiveStateBuffs": {
@@ -1686,7 +1686,7 @@
             "Cooldown": 0.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Support",
             "bDeactivateIfOwnerDie": true,
             "ActiveStateBuffs": {
@@ -1717,7 +1717,7 @@
     },
     "BP_Ability_Repulsor.2": {
         "id": "BP_Ability_Repulsor.2",
-        "misc": {
+        "detail": {
             "ImpulsePower": 500000.0,
             "VerticalImpulsePowerRatio": 0.4,
             "MinVerticalImpulsePower": 70000.0,
@@ -1834,7 +1834,7 @@
     },
     "BP_Ability_SmokeWall.2": {
         "id": "BP_Ability_SmokeWall.2",
-        "misc": {
+        "detail": {
             "CollisionBoxExtent": {
                 "X": 50.0,
                 "Y": 800.0,
@@ -2261,7 +2261,7 @@
             "Cooldown": 22.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "ActiveStateBuffs": {
                 "SpeedIncrement": 1425.0,
@@ -2275,7 +2275,7 @@
     },
     "BP_Ability_Spotlight.3": {
         "id": "BP_Ability_Spotlight.3",
-        "misc": {
+        "detail": {
             "MaxSpeedModifier": {
                 "Value": 1.37
             },
@@ -2327,7 +2327,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "After a {CastDuration} preparation, restores 1 charge and reduces the cooldown of Supply Gear by {ActEfficiency}. Charge needed: {ChargeDrain}."
         },
-        "misc": {
+        "detail": {
             "bStartWithMaxCharges": false,
             "ChargeTrigger": {
                 "MechKillPoints": 70.0,
@@ -2346,7 +2346,7 @@
     },
     "BP_Ability_TensionLink.3": {
         "id": "BP_Ability_TensionLink.3",
-        "misc": {
+        "detail": {
             "DamageBuff": {
                 "DirectDamagePerSecond": {
                     "DamageArmor": 10000.0,
@@ -2392,7 +2392,7 @@
     },
     "BP_Ability_Umbrella.3": {
         "id": "BP_Ability_Umbrella.3",
-        "misc": {
+        "detail": {
             "SpawnLocationOffset": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -2457,7 +2457,7 @@
     },
     "BP_Module_Alpha_Chassis.1": {
         "id": "BP_Module_Alpha_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -2551,7 +2551,7 @@
     },
     "BP_Module_Alpha_Chassis.2": {
         "id": "BP_Module_Alpha_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -2646,7 +2646,7 @@
     },
     "BP_Module_Alpha_ShoulderL.1": {
         "id": "BP_Module_Alpha_ShoulderL.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "CapsuleComponent": {
@@ -2750,7 +2750,7 @@
     },
     "BP_Module_Alpha_ShoulderL_Tutorial.1": {
         "id": "BP_Module_Alpha_ShoulderL_Tutorial.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "CapsuleComponent": {
@@ -2854,7 +2854,7 @@
     },
     "BP_Module_Alpha_ShoulderR.1": {
         "id": "BP_Module_Alpha_ShoulderR.1",
-        "misc": {
+        "detail": {
             "ExplodeCount": 90,
             "ImpactPointsCount": 8,
             "ThinBeamTime": 3.5,
@@ -4649,7 +4649,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Fires a volley of homing missiles, each dealing {ShieldDmg} to shields and {StructDmg} to armor. Cooldown: {CD}."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking",
             "bDeactivateIfOwnerDie": true,
             "bHasIndefiniteDuration": true
@@ -4668,7 +4668,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "AccelerationForce": 10000.0,
@@ -4692,7 +4692,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -4848,7 +4848,7 @@
     },
     "BP_Module_Anansi_Torso.1": {
         "id": "BP_Module_Anansi_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -4889,7 +4889,7 @@
     },
     "BP_Module_Angler_Chassis.1": {
         "id": "BP_Module_Angler_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -4984,7 +4984,7 @@
     },
     "BP_Module_Angler_Chassis.2": {
         "id": "BP_Module_Angler_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -5079,7 +5079,7 @@
     },
     "BP_Module_Angler_Torso.1": {
         "id": "BP_Module_Angler_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "BuffClass": {
@@ -5139,7 +5139,7 @@
     },
     "BP_Module_Ares_Chassis.1": {
         "id": "BP_Module_Ares_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -5234,7 +5234,7 @@
     },
     "BP_Module_Ares_Chassis.2": {
         "id": "BP_Module_Ares_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -5330,7 +5330,7 @@
     "BP_Module_Ares_Torso.1": {
         "id": "BP_Module_Ares_Torso.1",
         "weapon_char_module_ref": "OBJID_CharacterModule::BP_Weapon_RetributionAutoAim.0",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Health": 1.0,
                 "bReplicateMovement": false,
@@ -5375,7 +5375,7 @@
     },
     "BP_Module_Artemis_Chassis.1": {
         "id": "BP_Module_Artemis_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -5470,7 +5470,7 @@
     },
     "BP_Module_Artemis_Chassis.2": {
         "id": "BP_Module_Artemis_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -5565,7 +5565,7 @@
     },
     "BP_Module_Artemis_Torso.1": {
         "id": "BP_Module_Artemis_Torso.1",
-        "misc": {
+        "detail": {
             "scanned": {
                 "icon_path": "/Engine/EditorResources/LightIcons/S_LightSpot"
             },
@@ -5629,7 +5629,7 @@
     },
     "BP_Module_Bulgasari_Chassis.1": {
         "id": "BP_Module_Bulgasari_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -5724,7 +5724,7 @@
     },
     "BP_Module_Bulgasari_Chassis.2": {
         "id": "BP_Module_Bulgasari_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -5819,7 +5819,7 @@
     },
     "BP_Module_Bulgasari_Torso.1": {
         "id": "BP_Module_Bulgasari_Torso.1",
-        "misc": {
+        "detail": {
             "Radius": 3500.0,
             "TimeBetweenLaunch": 0.15,
             "LaunchCount": 6,
@@ -5925,7 +5925,7 @@
     },
     "BP_Module_Bulwark_Chassis.1": {
         "id": "BP_Module_Bulwark_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -6020,7 +6020,7 @@
     },
     "BP_Module_Bulwark_Chassis.2": {
         "id": "BP_Module_Bulwark_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -6115,7 +6115,7 @@
     },
     "BP_Module_Bulwark_Torso.1": {
         "id": "BP_Module_Bulwark_Torso.1",
-        "misc": {
+        "detail": {
             "Radius": 8000.0,
             "TransfusionInterval": 0.15,
             "TransfusionThreshold": 800.0,
@@ -6151,7 +6151,7 @@
     },
     "BP_Module_Cerberus_Chassis.1": {
         "id": "BP_Module_Cerberus_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -6246,7 +6246,7 @@
     },
     "BP_Module_Cerberus_Chassis.2": {
         "id": "BP_Module_Cerberus_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -6341,7 +6341,7 @@
     },
     "BP_Module_Cerberus_ShoulderL_02.1": {
         "id": "BP_Module_Cerberus_ShoulderL_02.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "ShoulderOffsetY": -300.0,
                 "bForwardDamageImpactsToOwner": true
@@ -6368,7 +6368,7 @@
     },
     "BP_Module_Cerberus_ShoulderR_02.1": {
         "id": "BP_Module_Cerberus_ShoulderR_02.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "ShoulderOffsetY": -300.0,
                 "bForwardDamageImpactsToOwner": true
@@ -6395,7 +6395,7 @@
     },
     "BP_Module_Cerberus_Torso.1": {
         "id": "BP_Module_Cerberus_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "AbilityReduceRate": 1.0,
                 "CooldownModifier": 5.0,
@@ -6457,7 +6457,7 @@
     },
     "BP_Module_Cyclops_Chassis.1": {
         "id": "BP_Module_Cyclops_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -6552,7 +6552,7 @@
     },
     "BP_Module_Cyclops_Chassis.2": {
         "id": "BP_Module_Cyclops_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -6647,7 +6647,7 @@
     },
     "BP_Module_Cyclops_Torso.1": {
         "id": "BP_Module_Cyclops_Torso.1",
-        "misc": {
+        "detail": {
             "Damage": {
                 "AoeShape": "ESAoeShapeType::Capsule",
                 "Radius": 500.0,
@@ -6759,7 +6759,7 @@
     },
     "BP_Module_Demeter_Chassis.1": {
         "id": "BP_Module_Demeter_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -6854,7 +6854,7 @@
     },
     "BP_Module_Demeter_Chassis.2": {
         "id": "BP_Module_Demeter_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -6916,7 +6916,7 @@
     },
     "BP_Module_Demeter_Torso.1": {
         "id": "BP_Module_Demeter_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "CountStack": 1,
@@ -6977,7 +6977,7 @@
     },
     "BP_Module_Fenrir_Chassis.1": {
         "id": "BP_Module_Fenrir_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -7072,7 +7072,7 @@
     },
     "BP_Module_Fenrir_Chassis.2": {
         "id": "BP_Module_Fenrir_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -7185,7 +7185,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Sacrifices {HPCostRat} of current armor to increase damage by 25% for 10 seconds. Restores shield and structure for {Vamp} of damage dealt. Cooldown {CD}."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 0.45,
             "SecondaryParameter": 0.6,
             "EffectType": "Attacking",
@@ -7214,7 +7214,7 @@
     },
     "BP_Module_Fury_Chassis.1": {
         "id": "BP_Module_Fury_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -7309,7 +7309,7 @@
     },
     "BP_Module_Fury_Chassis.2": {
         "id": "BP_Module_Fury_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -7427,14 +7427,14 @@
         "cooldown": {
             "Cooldown": 25.0
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking"
         },
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Abilities/T_InstantReloadingIcon"
     },
     "BP_Module_Garuda_Chassis.1": {
         "id": "BP_Module_Garuda_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -7529,7 +7529,7 @@
     },
     "BP_Module_Garuda_Chassis.2": {
         "id": "BP_Module_Garuda_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -7624,7 +7624,7 @@
     },
     "BP_Module_Garuda_Torso.1": {
         "id": "BP_Module_Garuda_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -7777,7 +7777,7 @@
     },
     "BP_Module_Griffin_Chassis.1": {
         "id": "BP_Module_Griffin_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -7872,7 +7872,7 @@
     },
     "BP_Module_Griffin_Chassis.2": {
         "id": "BP_Module_Griffin_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -7967,7 +7967,7 @@
     },
     "BP_Module_Griffin_Torso.1": {
         "id": "BP_Module_Griffin_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Sphere Radius": 6000.0,
                 "BuffAreaComponent": {
@@ -8034,7 +8034,7 @@
     },
     "BP_Module_Grim_Chassis.1": {
         "id": "BP_Module_Grim_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -8129,7 +8129,7 @@
     },
     "BP_Module_Grim_Chassis.2": {
         "id": "BP_Module_Grim_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -8224,7 +8224,7 @@
     },
     "BP_Module_Grim_ShoulderL.1": {
         "id": "BP_Module_Grim_ShoulderL.1",
-        "misc": {
+        "detail": {
             "Swipe Impulse Magnitude": 1000.0,
             "On Collision Buff Duration": 7.0,
             "On Collision AoE Damage": {
@@ -8296,7 +8296,7 @@
     },
     "BP_Module_Grim_ShoulderR.1": {
         "id": "BP_Module_Grim_ShoulderR.1",
-        "misc": {
+        "detail": {
             "Area Radius": 5500.0,
             "ActorClass": {
                 "BuffAreaComponent": {
@@ -8390,7 +8390,7 @@
     },
     "BP_Module_Grim_Torso.1": {
         "id": "BP_Module_Grim_Torso.1",
-        "misc": {
+        "detail": {
             "Mobility Modifier": 0.7,
             "Max Speed Modifier": 0.7,
             "spawn_actor_action": {
@@ -8453,7 +8453,7 @@
     },
     "BP_Module_Harpy_Chassis.1": {
         "id": "BP_Module_Harpy_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -8548,7 +8548,7 @@
     },
     "BP_Module_Harpy_Chassis.2": {
         "id": "BP_Module_Harpy_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -8743,7 +8743,7 @@
         "cooldown": {
             "Cooldown": 15.0
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking",
             "PrimaryParameter": 5000.0,
             "SecondaryParameter": 4000.0
@@ -8752,7 +8752,7 @@
     },
     "BP_Module_Heike_Chassis.1": {
         "id": "BP_Module_Heike_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -8847,7 +8847,7 @@
     },
     "BP_Module_Heike_Chassis.2": {
         "id": "BP_Module_Heike_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -8942,7 +8942,7 @@
     },
     "BP_Module_Heike_Torso.1": {
         "id": "BP_Module_Heike_Torso.1",
-        "misc": {
+        "detail": {
             "Radius": 7400.0,
             "BuffToOwner": {
                 "Modifiers": [
@@ -8991,7 +8991,7 @@
     },
     "BP_Module_Helios_Chassis.1": {
         "id": "BP_Module_Helios_Chassis.1",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 3.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 0.7,
@@ -9086,7 +9086,7 @@
     },
     "BP_Module_Helios_Chassis.2": {
         "id": "BP_Module_Helios_Chassis.2",
-        "misc": {
+        "detail": {
             "MaxSpeedMultiplier": 2.0,
             "MaxAccelerationMultiplier": 10.0,
             "EffectType": "Mobility",
@@ -9108,7 +9108,7 @@
     },
     "BP_Module_Helios_Torso.1": {
         "id": "BP_Module_Helios_Torso.1",
-        "misc": {
+        "detail": {
             "NapalmSpawnAction": {
                 "TimeBetweenShots": 0.75,
                 "ProjectileTypes": [
@@ -9229,7 +9229,7 @@
     },
     "BP_Module_Hitcher_Chassis.1": {
         "id": "BP_Module_Hitcher_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -9324,7 +9324,7 @@
     },
     "BP_Module_Hitcher_Chassis.2": {
         "id": "BP_Module_Hitcher_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -9419,7 +9419,7 @@
     },
     "BP_Module_Hitcher_Torso.1": {
         "id": "BP_Module_Hitcher_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -9470,7 +9470,7 @@
     },
     "BP_Module_Inquisitor_Chassis.1": {
         "id": "BP_Module_Inquisitor_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -9565,7 +9565,7 @@
     },
     "BP_Module_Inquisitor_Chassis.2": {
         "id": "BP_Module_Inquisitor_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -9660,7 +9660,7 @@
     },
     "BP_Module_Inquisitor_Torso.1": {
         "id": "BP_Module_Inquisitor_Torso.1",
-        "misc": {
+        "detail": {
             "StackingBuffClass": {
                 "StackDamagePercent": 0.05,
                 "StackMode": "Reset"
@@ -9731,7 +9731,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "MaxVelocityHorizontal": 3800.0,
@@ -9754,7 +9754,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -9913,7 +9913,7 @@
                 "MaxRange": 50000.0
             }
         },
-        "misc": {
+        "detail": {
             "DistanceRange": {
                 "max": 30000.0
             },
@@ -9963,7 +9963,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "AccelerationForce": 7500.0,
@@ -9988,7 +9988,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -10144,7 +10144,7 @@
     },
     "BP_Module_Kumo_Torso.1": {
         "id": "BP_Module_Kumo_Torso.1",
-        "misc": {
+        "detail": {
             "BuffAreaDistance": 3000.0,
             "CastDuration": 0.7,
             "EffectType": "Mobility"
@@ -10172,7 +10172,7 @@
     },
     "BP_Module_Lancelot_Chassis.1": {
         "id": "BP_Module_Lancelot_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -10267,7 +10267,7 @@
     },
     "BP_Module_Lancelot_Chassis.2": {
         "id": "BP_Module_Lancelot_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -10362,7 +10362,7 @@
     },
     "BP_Module_Lancelot_Torso.1": {
         "id": "BP_Module_Lancelot_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Radius": 7500.0,
                 "BuffAreaComponent": {
@@ -10426,7 +10426,7 @@
     },
     "BP_Module_Loki_Chassis.1": {
         "id": "BP_Module_Loki_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -10521,7 +10521,7 @@
     },
     "BP_Module_Loki_Chassis.2": {
         "id": "BP_Module_Loki_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -10616,7 +10616,7 @@
     },
     "BP_Module_Loki_Torso.1": {
         "id": "BP_Module_Loki_Torso.1",
-        "misc": {
+        "detail": {
             "CloneSpawnLocationOffset": -500.0,
             "bCanBeCanceledWhileActive": true,
             "EffectType": "Defensive",
@@ -10642,7 +10642,7 @@
     },
     "BP_Module_Matriarch_Chassis.1": {
         "id": "BP_Module_Matriarch_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -10736,7 +10736,7 @@
     },
     "BP_Module_Matriarch_Chassis.2": {
         "id": "BP_Module_Matriarch_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -10831,7 +10831,7 @@
     },
     "BP_Module_Matriarch_ShoulderL.1": {
         "id": "BP_Module_Matriarch_ShoulderL.1",
-        "misc": {
+        "detail": {
             "Spread": {
                 "X": 20.0,
                 "Y": 20.0
@@ -10890,7 +10890,7 @@
     },
     "BP_Module_Matriarch_ShoulderR.1": {
         "id": "BP_Module_Matriarch_ShoulderR.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Radius": 8500.0,
                 "BuffAreaComponent": {
@@ -10960,7 +10960,7 @@
     },
     "BP_Module_Matriarch_Torso.1": {
         "id": "BP_Module_Matriarch_Torso.1",
-        "misc": {
+        "detail": {
             "FieldRadius": 6000.0,
             "spawn_actor_action": {
                 "ActorClass": {
@@ -11022,7 +11022,7 @@
     },
     "BP_Module_Mercury_Chassis.1": {
         "id": "BP_Module_Mercury_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -11117,7 +11117,7 @@
     },
     "BP_Module_Mercury_Chassis.2": {
         "id": "BP_Module_Mercury_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -11212,7 +11212,7 @@
     },
     "BP_Module_Mercury_Torso.1": {
         "id": "BP_Module_Mercury_Torso.1",
-        "misc": {
+        "detail": {
             "BlockedAbilities": [
                 {
                     "class_id": "BP_Ability_DashDefault",
@@ -11568,7 +11568,7 @@
     },
     "BP_Module_Mesa_Chassis.1": {
         "id": "BP_Module_Mesa_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -11663,7 +11663,7 @@
     },
     "BP_Module_Mesa_Chassis.2": {
         "id": "BP_Module_Mesa_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -11758,7 +11758,7 @@
     },
     "BP_Module_Mesa_Torso.1": {
         "id": "BP_Module_Mesa_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "Radius": 8500.0,
@@ -11833,7 +11833,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "AccelerationForce": 8800.0,
@@ -11857,7 +11857,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -12013,7 +12013,7 @@
     },
     "BP_Module_Nipper_Torso.1": {
         "id": "BP_Module_Nipper_Torso.1",
-        "misc": {
+        "detail": {
             "DirectDamage": {
                 "DamageArmor": 50000.0,
                 "DamageShield": 50000.0
@@ -12067,7 +12067,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "MaxVelocityHorizontal": 3400.0,
@@ -12090,7 +12090,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -12239,7 +12239,7 @@
     },
     "BP_Module_Norna_ShoulderL.1": {
         "id": "BP_Module_Norna_ShoulderL.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -12389,7 +12389,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Continuously releases a fan of lightning orbs ahead for {Duration}. Each orb deals {Dmg} damage on hit. Cooldown: {CD}."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 1500.0,
             "SecondaryParameter": 1000.0,
             "EffectType": "Attacking",
@@ -12404,7 +12404,7 @@
     },
     "BP_Module_Norna_Torso.1": {
         "id": "BP_Module_Norna_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -12500,7 +12500,7 @@
     },
     "BP_Module_Orochi_Chassis.1": {
         "id": "BP_Module_Orochi_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -12595,7 +12595,7 @@
     },
     "BP_Module_Orochi_Chassis.2": {
         "id": "BP_Module_Orochi_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -12690,7 +12690,7 @@
     },
     "BP_Module_Orochi_Torso.1": {
         "id": "BP_Module_Orochi_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "TimeBetweenLaunch": 0.25,
                 "FlyTime": 1.0,
@@ -12723,7 +12723,7 @@
     },
     "BP_Module_Phantom_Chassis.1": {
         "id": "BP_Module_Phantom_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -12818,7 +12818,7 @@
     },
     "BP_Module_Phantom_Chassis.2": {
         "id": "BP_Module_Phantom_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -12927,7 +12927,7 @@
             "Cooldown": 20.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "bDeactivateIfOwnerDie": true,
             "InitialDuration": 20.0,
@@ -12939,7 +12939,7 @@
     },
     "BP_Module_Pursuer_Chassis.1": {
         "id": "BP_Module_Pursuer_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -13034,7 +13034,7 @@
     },
     "BP_Module_Pursuer_Chassis.2": {
         "id": "BP_Module_Pursuer_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -13129,7 +13129,7 @@
     },
     "BP_Module_Pursuer_Torso.1": {
         "id": "BP_Module_Pursuer_Torso.1",
-        "misc": {
+        "detail": {
             "ReactionToShooting": "TemporarilyRemoveStealth",
             "StealthAfterFireRestoreTimeout": 5.0,
             "EffectType": "Defensive",
@@ -13164,7 +13164,7 @@
     },
     "BP_Module_Ravana_Chassis.1": {
         "id": "BP_Module_Ravana_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -13259,7 +13259,7 @@
     },
     "BP_Module_Ravana_Chassis.2": {
         "id": "BP_Module_Ravana_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -13354,7 +13354,7 @@
     },
     "BP_Module_Ravana_Torso.1": {
         "id": "BP_Module_Ravana_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Damage Reduction Quotient": 0.2,
                 "UndyingLingerTime": 2.0,
@@ -13418,7 +13418,7 @@
     },
     "BP_Module_Raven_Chassis.1": {
         "id": "BP_Module_Raven_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -13513,7 +13513,7 @@
     },
     "BP_Module_Raven_Chassis.2": {
         "id": "BP_Module_Raven_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -13964,7 +13964,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Fires a barrage of missiles dead ahead, each dealing {Dmg} damage with a {ActRadius} blast radius."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 1500.0,
             "SecondaryParameter": 1000.0,
             "EffectType": "Attacking",
@@ -13979,7 +13979,7 @@
     },
     "BP_Module_RelicBulgasari_Chassis.1": {
         "id": "BP_Module_RelicBulgasari_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -14074,7 +14074,7 @@
     },
     "BP_Module_RelicBulgasari_Chassis.2": {
         "id": "BP_Module_RelicBulgasari_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -14169,7 +14169,7 @@
     },
     "BP_Module_RelicBulgasari_Torso.1": {
         "id": "BP_Module_RelicBulgasari_Torso.1",
-        "misc": {
+        "detail": {
             "Damage": {
                 "Radius": 2500.0,
                 "DamageArmor": 17500.0,
@@ -14255,7 +14255,7 @@
     },
     "BP_Module_RelicFenrir_Chassis.1": {
         "id": "BP_Module_RelicFenrir_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -14350,7 +14350,7 @@
     },
     "BP_Module_RelicFenrir_Chassis.2": {
         "id": "BP_Module_RelicFenrir_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -14445,7 +14445,7 @@
     },
     "BP_Module_RelicFenrir_Torso.1": {
         "id": "BP_Module_RelicFenrir_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Duration": 10.0,
                 "bReplicateMovement": false
@@ -14476,7 +14476,7 @@
     },
     "BP_Module_RelicLancelot_Chassis.1": {
         "id": "BP_Module_RelicLancelot_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -14571,7 +14571,7 @@
     },
     "BP_Module_RelicLancelot_Chassis.2": {
         "id": "BP_Module_RelicLancelot_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -14666,7 +14666,7 @@
     },
     "BP_Module_RelicLancelot_Torso.1": {
         "id": "BP_Module_RelicLancelot_Torso.1",
-        "misc": {
+        "detail": {
             "DamageResistance": 0.5,
             "ActorClass": {
                 "ActiveEfficiency": 0.6,
@@ -14712,7 +14712,7 @@
     },
     "BP_Module_RelicScorpion_Chassis.1": {
         "id": "BP_Module_RelicScorpion_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -14807,7 +14807,7 @@
     },
     "BP_Module_RelicScorpion_Chassis.2": {
         "id": "BP_Module_RelicScorpion_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -14902,7 +14902,7 @@
     },
     "BP_Module_RelicScorpion_Torso.1": {
         "id": "BP_Module_RelicScorpion_Torso.1",
-        "misc": {
+        "detail": {
             "ArrivalDamageRadius": 6000.0,
             "PlacementType": "None",
             "CastDuration": 1.9
@@ -14922,7 +14922,7 @@
     },
     "BP_Module_RelicSiren_Chassis.1": {
         "id": "BP_Module_RelicSiren_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -15017,7 +15017,7 @@
     },
     "BP_Module_RelicSiren_Chassis.2": {
         "id": "BP_Module_RelicSiren_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -15112,7 +15112,7 @@
     },
     "BP_Module_RelicSiren_Torso.1": {
         "id": "BP_Module_RelicSiren_Torso.1",
-        "misc": {
+        "detail": {
             "Radius": 6600.0,
             "PlacementType": "None",
             "InitialDuration": 3.9
@@ -15131,7 +15131,7 @@
     },
     "BP_Module_RelicTyr_Chassis.1": {
         "id": "BP_Module_RelicTyr_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -15226,7 +15226,7 @@
     },
     "BP_Module_RelicTyr_Chassis.2": {
         "id": "BP_Module_RelicTyr_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -15398,7 +15398,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Fires a projectile. On hitting an ally, restores {ActEfficiency} of the ally’s maximum armor. Tyr restores armor equal to {Eff} of the amount restored to that ally. Cooldown: {CD}."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 0.25,
             "SecondaryParameter": 0.5,
             "EffectType": "Support",
@@ -15425,7 +15425,7 @@
     },
     "BP_Module_Scorpion_Chassis.1": {
         "id": "BP_Module_Scorpion_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -15520,7 +15520,7 @@
     },
     "BP_Module_Scorpion_Chassis.2": {
         "id": "BP_Module_Scorpion_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -15719,7 +15719,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "A homing projectile deals {Dmg} damage on hit and then {Burning} per second to all modules. Recharges if target is destroyed while active."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 30000.0,
             "SecondaryParameter": 1000.0,
             "EffectType": "Attacking",
@@ -15732,7 +15732,7 @@
     },
     "BP_Module_Siren_Chassis.1": {
         "id": "BP_Module_Siren_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -15827,7 +15827,7 @@
     },
     "BP_Module_Siren_Chassis.2": {
         "id": "BP_Module_Siren_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -16005,14 +16005,14 @@
             "Cooldown": 30.0,
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "EffectType": "Attacking"
         },
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Abilities/T_Glacial"
     },
     "BP_Module_SpiderBig_Chassis.1": {
         "id": "BP_Module_SpiderBig_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -16112,7 +16112,7 @@
     },
     "BP_Module_SpiderBig_Chassis.2": {
         "id": "BP_Module_SpiderBig_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 0.55,
@@ -16185,7 +16185,7 @@
     },
     "BP_Module_Spider_Chassis.1": {
         "id": "BP_Module_Spider_Chassis.1",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 6.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 0.7,
@@ -16255,14 +16255,14 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility"
         },
         "icon_path": "/WRFrontiers/Content/Sparrow/UI/Textures/Abilities/T_Flexibility"
     },
     "BP_Module_Spider_Chassis_V2.1": {
         "id": "BP_Module_Spider_Chassis_V2.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -16362,7 +16362,7 @@
     },
     "BP_Module_Spider_Chassis_V2.2": {
         "id": "BP_Module_Spider_Chassis_V2.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 0.55,
@@ -16445,7 +16445,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Hold to hover over ground for greater speed and maneuverability. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "LevitationHeight": 200.0,
             "MaxVelocityHorizontal": 3400.0,
@@ -16468,7 +16468,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Press to jump. Activate mid-air to double jump. Consumes fuel."
         },
-        "misc": {
+        "detail": {
             "EffectType": "Mobility",
             "GroundAction": {
                 "Duration": 0.4,
@@ -16624,7 +16624,7 @@
                 "MaxTargetNum": 1
             }
         },
-        "misc": {
+        "detail": {
             "ActiveRadius": 15000.0,
             "PrimaryParameter": 10000.0,
             "SecondaryParameter": 10000.0,
@@ -16677,7 +16677,7 @@
         "cooldown": {
             "CooldownPolicy": "StartCooldownAfterEnd"
         },
-        "misc": {
+        "detail": {
             "CastDuration": 1.0,
             "EffectType": "Attacking",
             "bDeactivateIfOwnerDie": true,
@@ -16687,7 +16687,7 @@
     },
     "BP_Module_Spire_Torso.1": {
         "id": "BP_Module_Spire_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "bDestroyActorOnExit": false,
                 "ActorClass": {
@@ -16781,7 +16781,7 @@
     },
     "BP_Module_Typhon_Chassis.1": {
         "id": "BP_Module_Typhon_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -16876,7 +16876,7 @@
     },
     "BP_Module_Typhon_Chassis.2": {
         "id": "BP_Module_Typhon_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -17241,7 +17241,7 @@
             "TableNamespace": "Ability_descripton",
             "en": "Fires homing missiles that force up to 3 enemies to reload, while also slowing their reloads by {JamRelSlow} for {JamDur}."
         },
-        "misc": {
+        "detail": {
             "PrimaryParameter": 3.0,
             "SecondaryParameter": 1.3,
             "CastDuration": 0.3,
@@ -17255,7 +17255,7 @@
     },
     "BP_Module_Tyr_Chassis.1": {
         "id": "BP_Module_Tyr_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -17350,7 +17350,7 @@
     },
     "BP_Module_Tyr_Chassis.2": {
         "id": "BP_Module_Tyr_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -17445,7 +17445,7 @@
     },
     "BP_Module_Tyr_Torso.1": {
         "id": "BP_Module_Tyr_Torso.1",
-        "misc": {
+        "detail": {
             "spawn_actor_action": {
                 "ActorClass": {
                     "TransitionTime": 1.0,
@@ -17517,7 +17517,7 @@
     },
     "BP_Module_Vityaz_Chassis.1": {
         "id": "BP_Module_Vityaz_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -17612,7 +17612,7 @@
     },
     "BP_Module_Vityaz_Chassis.2": {
         "id": "BP_Module_Vityaz_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -17707,7 +17707,7 @@
     },
     "BP_Module_Vityaz_Torso.1": {
         "id": "BP_Module_Vityaz_Torso.1",
-        "misc": {
+        "detail": {
             "ActorClass": {
                 "Sphere Radius": 40000.0,
                 "Health": 100000000.0,
@@ -17750,7 +17750,7 @@
     },
     "BP_Module_Wyrm_Chassis.1": {
         "id": "BP_Module_Wyrm_Chassis.1",
-        "misc": {
+        "detail": {
             "Actions": [
                 {
                     "CanStartOnGround": true,
@@ -17845,7 +17845,7 @@
     },
     "BP_Module_Wyrm_Chassis.2": {
         "id": "BP_Module_Wyrm_Chassis.2",
-        "misc": {
+        "detail": {
             "JumpFuelCost": 2.0,
             "FuelCostToStartAirborne": 2.0,
             "JumpTime": 1.1,
@@ -17940,7 +17940,7 @@
     },
     "BP_Module_Wyrm_Torso.1": {
         "id": "BP_Module_Wyrm_Torso.1",
-        "misc": {
+        "detail": {
             "DistanceRange": {
                 "max": 20000.0
             },
