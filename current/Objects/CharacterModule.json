@@ -7041,6 +7041,7 @@
     "BP_Module_Helios_Chassis.0": {
         "id": "BP_Module_Helios_Chassis.0",
         "movement_type_ref": "OBJID_MovementType::DA_MovementType_Monowheel.5",
+        "chassis_animation_ref": "OBJID_ChassisAnimation::ABP_Helios_Chassis.1",
         "module_scaler": {
             "default_scalars": {
                 "MaxSpeed": 2600.0,

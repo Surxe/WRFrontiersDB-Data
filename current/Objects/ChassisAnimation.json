@@ -25650,6 +25650,208 @@
             }
         }
     },
+    "ABP_Helios_Chassis.1": {
+        "id": "ABP_Helios_Chassis.1",
+        "min_max_pelvis_movement_counter_offset": 60.0,
+        "pelvis_vertical_travel_multiplier": 1.35,
+        "pelvis_spring": {
+            "stiffness": {
+                "X": 9.0,
+                "Y": 9.0,
+                "Z": 14.5
+            },
+            "damping": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 0.72
+            },
+            "mass": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+            },
+            "lean_angle_multiplier": {
+                "X": 0.7,
+                "Y": 0.55,
+                "Z": 1.0
+            }
+        },
+        "pelvis_max_translation_speed": {
+            "X": 100.0,
+            "Y": 100.0,
+            "Z": 240.0
+        },
+        "pelvis_lean_stability_limit_degrees": {
+            "X": 20.0,
+            "Y": 16.0
+        },
+        "pelvis_wheel_follow_alpha": {
+            "X": 0.3,
+            "Y": 0.0,
+            "Z": 0.0
+        },
+        "pelvis_wheel_follow_max_distance": {
+            "X": 18.0,
+            "Y": 0.0,
+            "Z": 0.0
+        },
+        "chassis_spring_stiffness": 6.5,
+        "chassis_spring_damping": 0.68,
+        "chassis_max_distance_from_pelvis": 40.0,
+        "chassis_distance_constraint_soft_zone_fraction": 0.5,
+        "chassis_wheel_follow_alpha": {
+            "X": 0.0,
+            "Y": 0.2,
+            "Z": 0.95
+        },
+        "chassis_wheel_follow_dead_zone": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.5
+        },
+        "chassis_wheel_follow_positive_max_distance": {
+            "X": 8.0,
+            "Y": 10.0,
+            "Z": 18.0
+        },
+        "chassis_wheel_follow_negative_max_distance": {
+            "X": 8.0,
+            "Y": 10.0,
+            "Z": 40.0
+        },
+        "chassis_wheel_follow_soft_zone_fraction": 0.5,
+        "chassis_wheel_follow_stiffness_damping": {
+            "X": 7.5,
+            "Y": 1.0
+        },
+        "chassis_axle_alignment_max_correction_degrees": 3.0,
+        "support_frame_orientation_alpha": 1.0,
+        "support_frame_max_pitch_degrees": 22.0,
+        "support_frame_max_roll_degrees": 28.0,
+        "support_frame_rotation_soft_zone_fraction": 0.2,
+        "wheel_spring_stiffness": 10.0,
+        "wheel_spring_damping": 0.72,
+        "wheel_airborne_droop_distance": 45.0,
+        "max_capsule_angular_speed_degrees_per_second": 0.0,
+        "wheel_radius_override": 225.0,
+        "wheel_max_distance_from_chassis": 50.0,
+        "wheel_distance_constraint_soft_zone_fraction": 0.35,
+        "wheel_minimum_clearance": 20.0,
+        "keep_wheel_track_width_fixed": true,
+        "wheel_overload_lift_compliance": 0.674405,
+        "wheel_overload_lift_max_angle_degrees": 40.0,
+        "wheel_idle_lock_speed_threshold": 5.0,
+        "wheels_distance_min_speed": -15.0,
+        "wheels_distance_max_speed": -15.0,
+        "wheel_additional_pelvis_lean_multiplier": 1.1,
+        "wheel_full_dynamic_lean_speed": 600.0,
+        "turn_arc_max_center_offset": 80.0,
+        "turn_arc_outer_tyre_overshoot": 25.0,
+        "turn_arc_outer_wheel_local_y_offset": 40.0,
+        "turn_entry_steering_yaw_degrees": 10.0,
+        "turn_entry_speed_range": {
+            "X": 150.0,
+            "Y": 700.0
+        },
+        "turn_entry_intent_range": {
+            "X": 0.12,
+            "Y": 0.65
+        },
+        "turn_entry_response_speeds": {
+            "X": 12.0,
+            "Y": 5.0
+        },
+        "brake_carve_speed_range": {
+            "X": 50.0,
+            "Y": 2500.0
+        },
+        "brake_carve_wheel_angles_degrees": {
+            "X": 26.0,
+            "Y": 18.0
+        },
+        "brake_carve_max_total_wheel_yaw_degrees": 30.0,
+        "brake_carve_body_roll_influence": 0.65,
+        "brake_carve_chassis_compression_distance": 22.0,
+        "brake_carve_blend_speeds": {
+            "X": 4.0,
+            "Y": 1.0
+        },
+        "drive_load_start_speed_delta": 100.0,
+        "drive_load_full_speed_delta": 1500.0,
+        "drive_load_spring_stiffness_damping": {
+            "X": 7.0,
+            "Y": 0.85
+        },
+        "drive_load_chassis_compression_distance": 320.0,
+        "drive_load_catch_lift_ratio": 0.819992,
+        "drive_load_chassis_roll_degrees": 3.0,
+        "drive_load_body_pitch_degrees": 20.0,
+        "drive_load_body_compression_alpha": 0.925594,
+        "body_heave_travel": {
+            "X": 30.0,
+            "Y": 15.0,
+            "Z": 25.0
+        },
+        "torso_suspension_transfer_alpha": 0.5,
+        "torso_suspension_transfer_max_distance": 12.0,
+        "body_heave_terrain_response": 5.0,
+        "ground_height_body_travel": {
+            "X": 60.0,
+            "Y": 90.0
+        },
+        "ground_height_wheel_module_travel": {
+            "X": 22.5,
+            "Y": 45.0
+        },
+        "body_heave_airborne_extension": 1.0,
+        "body_heave_full_airborne_speed": 1104.0322,
+        "body_heave_landing_impulse": 30.0,
+        "body_heave_spring_stiffness_damping": {
+            "X": 4.734203,
+            "Y": 0.72
+        },
+        "wing_presentation_alpha": 1.0,
+        "wing_deploy_degrees": {
+            "X": 45.0,
+            "Y": 10.0
+        },
+        "torso_rotation_stiffness_damping": {
+            "X": 14.0,
+            "Y": 0.95
+        },
+        "torso_rotation_from_chassis_influence": 0.75,
+        "override_mesh_movement_response": true,
+        "mesh_movement_response": {
+            "max_offset": {
+                "X": 48.0,
+                "Y": 34.0,
+                "Z": 20.0
+            },
+            "translation_stiffness_damping": {
+                "X": 8.0,
+                "Y": 0.95
+            },
+            "acceleration_response_scale": 1700.0,
+            "grounded_acceleration_tilt_degrees": 15.0,
+            "nitro_acceleration_tilt_degrees": 30.0,
+            "airborne_acceleration_tilt_degrees": 10.0,
+            "grounded_velocity_tilt_degrees": {
+                "X": 4.0,
+                "Y": 6.0
+            },
+            "grounded_velocity_tilt_full_speed": 700.0,
+            "grounded_rotation_stiffness_damping_override": {
+                "X": 7.0,
+                "Y": 1.0
+            },
+            "input_acceleration_influence": {
+                "X": 0.25,
+                "Y": 0.2
+            }
+        },
+        "is_monowheel": true,
+        "rig_id": "CR_Helios_Chassis"
+    },
     "ABP_Hitcher_Chassis.1": {
         "id": "ABP_Hitcher_Chassis.1",
         "rig_id": "CR_Hitcher_Chassis",
